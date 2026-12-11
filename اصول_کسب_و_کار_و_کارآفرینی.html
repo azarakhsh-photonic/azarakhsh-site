@@ -1,0 +1,2667 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="sticker">
+  <title>دنیای رنگارنگ کسب‌وکار و کارآفرینی — پودمان ۷</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..900;1,9..40,400..900&family=Vazirmatn:wght@400..900&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@1.43.0/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* Page and surfaces (Sticker style) */
+      --background: #fef7ff;
+      --surface-container-low: #ffffff;
+      --surface-container: #f8eef8;
+      --surface-container-high: #f2e8f2;
+
+      /* Ink */
+      --on-surface: #2e1a28;
+      --on-surface-variant: #604868;
+
+      /* Rules */
+      --outline: #907898;
+      --outline-variant: #dcc8e0;
+
+      /* Accents */
+      --primary: #c2207f;
+      --on-primary: #ffffff;
+      --primary-container: #f080c0;
+      --on-primary-container: #2e1a28;
+      --secondary: #7c52aa;
+      --on-secondary: #ffffff;
+      --secondary-container: #ece2f8;
+      --tertiary: #0096cc;
+      --tertiary-container: #dcf3fc;
+      --tangerine: #d96a00;
+      --tangerine-container: #ffedd5;
+      --error: #c53030;
+      --on-error: #ffffff;
+
+      /* Semantic */
+      --positive: #15803d;
+      --positive-container: #dcfce7;
+      --warning: #b45309;
+      --warning-container: #fef3c7;
+      --focus: #c2207f;
+
+      /* Data series */
+      --data-1: #c2207f;
+      --data-2: #7c52aa;
+      --data-3: #0096cc;
+      --data-4: #d96a00;
+      --data-context: #c8b8d0;
+
+      /* Fonts */
+      --font-headline: 'Vazirmatn', 'DM Sans', sans-serif;
+      --font-body: 'Vazirmatn', 'DM Sans', sans-serif;
+      --font-label: 'Vazirmatn', 'DM Sans', sans-serif;
+
+      /* Shape */
+      --rounded: 1.25rem;
+      --rounded-lg: 2rem;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --shadow-pink: 0 6px 20px rgb(224 64 160 / 0.18);
+      --shadow-pink-deep: 0 12px 32px rgb(224 64 160 / 0.30);
+      --shadow-grape: 0 6px 20px rgb(124 82 170 / 0.18);
+      --shadow-grape-deep: 0 12px 30px rgb(124 82 170 / 0.28);
+      --shadow-sky: 0 6px 20px rgb(0 150 204 / 0.18);
+      --shadow-tangerine: 0 6px 20px rgb(217 106 0 / 0.18);
+      --pop-scale: scale(1.03);
+      --lift: translateY(-4px);
+      --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+      /* Type scale (Narrative) */
+      --display-size: clamp(2.1rem, 1.3rem + 3vw, 3.6rem);
+      --headline-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.2rem);
+      --subhead-size: clamp(1.15rem, 1.05rem + 0.45vw, 1.4rem);
+      --body-size: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.72rem + 0.12vw, 0.85rem);
+
+      /* Spacing scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 5.5rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+    }
+
+    /* Base reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { overflow-x: clip; margin: 0; padding: 0; }
+    header { position: static !important; }
+
+    body {
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.75;
+      color: var(--on-surface);
+      background-color: var(--background);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      font-size: inherit;
+      letter-spacing: 0;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .page-grid {
+      display: grid;
+      gap: var(--space-2xl);
+      padding: var(--space-lg);
+      max-width: 1140px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Typography helpers */
+    .display {
+      font-family: var(--font-headline);
+      font-weight: 900;
+      font-size: var(--display-size);
+      line-height: 1.2;
+      letter-spacing: 0;
+      margin: 0;
+      color: var(--on-surface);
+    }
+    .display em, h2 em {
+      font-style: normal;
+      color: var(--primary);
+    }
+
+    h2 {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--headline-size);
+      line-height: 1.3;
+      margin: 0 0 var(--space-sm) 0;
+      color: var(--on-surface);
+    }
+
+    h3 {
+      font-family: var(--font-headline);
+      font-weight: 800;
+      font-size: var(--subhead-size);
+      line-height: 1.4;
+      margin: 0 0 var(--space-xs) 0;
+      color: var(--on-surface);
+    }
+
+    p {
+      margin: 0 0 var(--space-md) 0;
+      max-width: 68ch;
+      color: var(--on-surface);
+    }
+    p:last-child { margin-bottom: 0; }
+
+    .lead {
+      font-size: clamp(1.0625rem, 1rem + 0.35vw, 1.25rem);
+      color: var(--on-surface-variant);
+      line-height: 1.8;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--secondary);
+      background: var(--secondary-container);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      margin-bottom: var(--space-sm);
+      letter-spacing: 0;
+      text-transform: none;
+    }
+
+    .kicker.pink {
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .kicker.sky {
+      background: var(--tertiary-container);
+      color: var(--on-surface);
+    }
+    .kicker.tangerine {
+      background: var(--tangerine-container);
+      color: var(--on-surface);
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Cards & Surfaces */
+    .card {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded);
+      box-shadow: var(--shadow-pink);
+      padding: var(--space-lg);
+      transition: transform var(--dur-short) var(--ease-bounce), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .card.sky-shadow { box-shadow: var(--shadow-sky); }
+    .card.grape-shadow { box-shadow: var(--shadow-grape); }
+    .card.tangerine-shadow { box-shadow: var(--shadow-tangerine); }
+    .card.interactive-card { cursor: pointer; }
+    .card.interactive-card:hover { transform: var(--lift); }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .card-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .card-grid .card:nth-child(3n+2) { box-shadow: var(--shadow-sky); }
+    .card-grid .card:nth-child(3n+3) { box-shadow: var(--shadow-grape); }
+
+    /* Hero */
+    .hero-panel {
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-pink-deep);
+      padding: var(--space-2xl) var(--space-xl);
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+      gap: var(--space-xl);
+      align-items: center;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-top: var(--space-lg);
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: var(--label-size);
+    }
+
+    .stat-pill strong {
+      color: var(--primary);
+      font-weight: 900;
+      font-size: 1rem;
+    }
+
+    .hadith-box {
+      margin-top: var(--space-lg);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .hadith-arabic {
+      font-weight: 800;
+      color: var(--primary);
+      font-size: 1.05rem;
+    }
+    .hadith-persian {
+      color: var(--on-surface);
+      font-weight: 600;
+    }
+    .hadith-ref {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+    }
+
+    /* Chapter quick-jump nav */
+    .chapter-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+      padding: var(--space-md);
+      background: var(--surface-container-low);
+      border-radius: var(--rounded-lg);
+      box-shadow: var(--shadow-grape);
+    }
+
+    .nav-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      border: none;
+      font-weight: 700;
+      font-size: var(--label-size);
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .nav-pill:hover {
+      transform: var(--pop-scale);
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .nav-pill.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-pink);
+    }
+
+    /* Buttons & Controls */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: none;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce), box-shadow var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+    }
+    .btn:hover { transform: var(--pop-scale); }
+    .btn:active { transform: scale(0.97); }
+    .btn:disabled {
+      opacity: 0.55;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: var(--on-primary);
+      box-shadow: var(--shadow-pink);
+    }
+    .btn-primary:hover { box-shadow: var(--shadow-pink-deep); }
+
+    .btn-secondary {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      box-shadow: var(--shadow-grape);
+    }
+    .btn-secondary:hover { box-shadow: var(--shadow-grape-deep); }
+
+    .btn-ghost {
+      background: var(--surface-container);
+      color: var(--primary);
+    }
+    .btn-ghost:hover { background: var(--surface-container-high); }
+
+    .btn-warning {
+      background: var(--warning-container);
+      color: var(--on-surface);
+      box-shadow: var(--shadow-tangerine);
+    }
+
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: var(--label-size);
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .chip:hover {
+      transform: var(--pop-scale);
+      background: var(--surface-container);
+    }
+    .chip.selected {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-pink);
+    }
+    .chip.selected-grape {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+      box-shadow: var(--shadow-grape);
+    }
+    .chip.selected-sky {
+      background: var(--tertiary);
+      color: var(--on-primary);
+      border-color: var(--tertiary);
+      box-shadow: var(--shadow-sky);
+    }
+
+    /* Inputs & Form Controls */
+    .field-group {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .field-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    input[type="text"],
+    input[type="number"],
+    select {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 600;
+      transition: box-shadow var(--dur-micro) var(--ease-out), background-color var(--dur-micro) var(--ease-out);
+    }
+    select {
+      padding-inline-end: var(--space-xl);
+    }
+    input[type="text"]:focus,
+    input[type="number"]:focus,
+    select:focus {
+      background: var(--surface-container-low);
+      box-shadow: var(--shadow-pink);
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--primary);
+      min-height: 36px;
+      cursor: pointer;
+    }
+
+    .input-row {
+      display: flex;
+      gap: var(--space-sm);
+      align-items: end;
+    }
+
+    /* Icon Pill Badge */
+    .icon-badge {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--rounded-full);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-bottom: var(--space-sm);
+    }
+    .icon-badge.pink { background: var(--primary-container); color: var(--on-primary-container); }
+    .icon-badge.grape { background: var(--secondary-container); color: var(--secondary); }
+    .icon-badge.sky { background: var(--tertiary-container); color: var(--on-surface); }
+    .icon-badge.tangerine { background: var(--tangerine-container); color: var(--on-surface); }
+    .icon-badge.green { background: var(--positive-container); color: var(--positive); }
+
+    /* Section Header */
+    .section-block {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-lg);
+    }
+
+    .section-header {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+
+    /* Progress Bar (Lollipop style) */
+    .progress-track {
+      width: 100%;
+      height: 16px;
+      border-radius: var(--rounded-full);
+      background: var(--surface-container-high);
+      overflow: hidden;
+      padding: 3px;
+    }
+    .progress-fill {
+      height: 100%;
+      border-radius: var(--rounded-full);
+      background: var(--tertiary);
+      transition: width var(--dur-long) var(--ease-bounce), background-color var(--dur-short) var(--ease-out);
+    }
+    .progress-fill.pink { background: var(--primary); }
+    .progress-fill.grape { background: var(--secondary); }
+
+    /* Story + Contrast Split */
+    .split-asymmetric {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: stretch;
+    }
+
+    /* Traits Mirror Interactive */
+    .trait-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .trait-item {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .trait-actions {
+      display: flex;
+      gap: var(--space-xs);
+      flex-wrap: wrap;
+    }
+    .trait-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: var(--label-size);
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-short) var(--ease-out);
+    }
+    .trait-btn:hover { transform: var(--pop-scale); }
+    .trait-btn.active-have {
+      background: var(--positive);
+      color: var(--on-primary);
+      border-color: var(--positive);
+    }
+    .trait-btn.active-grow {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+    }
+
+    /* Job Sectors Filter */
+    .sector-filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      align-items: center;
+    }
+    .job-pills-cloud {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+    .job-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      color: var(--on-surface);
+      font-weight: 700;
+      font-size: var(--label-size);
+    }
+    .job-pill.sector-industry { background: var(--primary-container); color: var(--on-primary-container); }
+    .job-pill.sector-services { background: var(--secondary-container); color: var(--on-surface); }
+    .job-pill.sector-agriculture { background: var(--tertiary-container); color: var(--on-surface); }
+
+    /* Budget & Wallet Section */
+    .wallet-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .budget-workspace {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: var(--space-xl);
+      align-items: start;
+    }
+
+    .budget-row {
+      display: grid;
+      grid-template-columns: minmax(0, 110px) minmax(0, 1fr) minmax(0, 105px);
+      gap: var(--space-sm);
+      align-items: center;
+      padding: var(--space-sm) 0;
+    }
+
+    .budget-kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+      gap: var(--space-md);
+      margin-bottom: var(--space-lg);
+    }
+
+    .kpi-tile {
+      background: var(--surface-container);
+      border-radius: var(--rounded);
+      padding: var(--space-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-xs);
+    }
+    .kpi-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+    .kpi-value {
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--on-surface);
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-value.pink { color: var(--primary); }
+    .kpi-value.positive { color: var(--positive); }
+    .kpi-value.error { color: var(--error); }
+
+    /* Table Styling (Sticker) */
+    .sticker-table-wrap {
+      overflow-x: auto;
+      border-radius: var(--rounded);
+    }
+    table.sticker-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .sticker-table th {
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      font-size: var(--label-size);
+      font-weight: 800;
+      padding: var(--space-sm) var(--space-md);
+    }
+    .sticker-table td {
+      padding: var(--space-sm) var(--space-md);
+      font-weight: 600;
+    }
+    .sticker-table tbody tr:nth-child(even) {
+      background: var(--surface-container);
+    }
+
+    /* Smart Shopping Checklist */
+    .check-list {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .check-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded-full);
+      background: var(--surface-container);
+      border: 2px solid transparent;
+      cursor: pointer;
+      font-weight: 700;
+      color: var(--on-surface);
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-short) var(--ease-out);
+    }
+    .check-pill:hover { transform: var(--pop-scale); }
+    .check-pill.checked {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--on-surface);
+    }
+
+    .pros-cons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .bullet-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-sm);
+    }
+    .bullet-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: var(--space-sm);
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      font-weight: 600;
+    }
+
+    /* Marketing 6 Factors */
+    .factors-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+      gap: var(--space-md);
+    }
+
+    .factor-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-xs);
+      min-height: 88px;
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      text-align: right;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow-sky);
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+    .factor-btn:hover { transform: var(--lift); }
+    .factor-btn.active {
+      background: var(--primary);
+      color: var(--on-primary);
+      border-color: var(--primary);
+      box-shadow: var(--shadow-pink-deep);
+    }
+
+    /* 6-Step Business Launch Roadmap */
+    .steps-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(155px, 100%), 1fr));
+      gap: var(--space-sm);
+    }
+    .step-node {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--space-xs);
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      text-align: right;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce), box-shadow var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out);
+    }
+    .step-node:hover { transform: var(--lift); }
+    .step-node.active {
+      background: var(--secondary);
+      color: var(--on-secondary);
+      border-color: var(--secondary);
+      box-shadow: var(--shadow-grape-deep);
+    }
+    .step-num {
+      width: 32px;
+      height: 32px;
+      border-radius: var(--rounded-full);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      background: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+    .step-node.active .step-num {
+      background: var(--surface-container-low);
+      color: var(--secondary);
+    }
+
+    /* Quiz */
+    .quiz-options {
+      display: grid;
+      gap: var(--space-sm);
+      margin-top: var(--space-md);
+    }
+    .quiz-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      min-height: 48px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: 2px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      color: var(--on-surface);
+      font-weight: 700;
+      text-align: right;
+      cursor: pointer;
+      transition: transform var(--dur-short) var(--ease-bounce), background-color var(--dur-short) var(--ease-out);
+    }
+    .quiz-option:hover:not(:disabled) {
+      transform: var(--pop-scale);
+      background: var(--surface-container);
+    }
+    .quiz-option.correct {
+      background: var(--positive-container);
+      border-color: var(--positive);
+      color: var(--on-surface);
+    }
+    .quiz-option.wrong {
+      background: var(--warning-container);
+      border-color: var(--error);
+      color: var(--on-surface);
+    }
+
+    .feedback-box {
+      margin-top: var(--space-md);
+      padding: var(--space-md) var(--space-lg);
+      border-radius: var(--rounded);
+      background: var(--surface-container);
+      font-weight: 600;
+    }
+    .feedback-box.positive { background: var(--positive-container); }
+    .feedback-box.warning { background: var(--warning-container); }
+
+    /* SVG chart container */
+    .chart-box {
+      width: 100%;
+      min-height: 280px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    /* Footer */
+    footer {
+      padding: var(--space-xl) var(--space-lg);
+      border-radius: var(--rounded-lg);
+      background: var(--surface-container);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: var(--space-md);
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Container queries */
+    .card-wrapper { container-type: inline-size; }
+    @container (min-width: 520px) {
+      .adaptive-two {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--space-lg);
+      }
+    }
+    @container (max-width: 519px) {
+      .adaptive-two {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+      }
+    }
+
+    /* Mobile breakpoint */
+    @media (max-width: 820px) {
+      .hero-panel {
+        grid-template-columns: 1fr;
+        padding: var(--space-xl) var(--space-lg);
+      }
+      .split-asymmetric,
+      .budget-workspace {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-xl);
+      }
+      .budget-row {
+        grid-template-columns: 1fr;
+        gap: var(--space-xs);
+        padding: var(--space-sm);
+        border-radius: var(--rounded);
+        background: var(--surface-container);
+      }
+      .input-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-grid">
+
+    <!-- HERO SECTION -->
+    <header class="hero-panel">
+      <div>
+        <span class="kicker pink">
+          <i data-lucide="sparkles" aria-hidden="true"></i>
+          پودمان ۷ کتاب کار و فناوری
+        </span>
+        <h1 class="display">دنیای رنگارنگ <em>کسب‌وکار</em> و کارآفرینی</h1>
+        <p class="lead" style="margin-top: var(--space-md);">
+          چطور می‌توان از یک ایدهٔ ساده در خانه یا روستا، یک کسب‌وکار واقعی ساخت، پول ماهانه را هوشمندانه پس‌انداز کرد و در بازارچهٔ مدرسه یا فضای اینترنت با انصاف فروخت؟ این راهنمای تعاملی قدم‌به‌قدم همراه توست.
+        </p>
+
+        <div class="hadith-box">
+          <span class="hadith-arabic">«اَلْعِبادَةُ سَبْعونَ جُزْءاً أَفْضَلُها طَلَبُ الْحَلالِ»</span>
+          <span class="hadith-persian">پیامبر اکرم (ص): «عبادت هفتاد جزء دارد که برترین آن‌ها کسب روزی حلال است.»</span>
+          <span class="hadith-ref">الکافی، جلد ۵، صفحهٔ ۷۸</span>
+        </div>
+
+        <div class="hero-badges">
+          <span class="stat-pill"><strong class="tabular">۴</strong> نوع کسب‌وکار</span>
+          <span class="stat-pill"><strong class="tabular">۴</strong> کیف پول پس‌انداز</span>
+          <span class="stat-pill"><strong class="tabular">۶</strong> گام راه‌اندازی</span>
+          <span class="stat-pill"><strong class="tabular">۵</strong> پرسش آزمونک</span>
+        </div>
+      </div>
+
+      <!-- Custom Playful Sticker Vector Illustration -->
+      <div style="display:flex; justify-content:center; align-items:center;">
+        <svg viewBox="0 0 360 320" width="100%" style="max-width: 340px; height: auto;" aria-hidden="true">
+          <!-- Floating background pill shapes -->
+          <rect x="24" y="26" width="312" height="268" rx="44" fill="var(--surface-container)" />
+          <circle cx="80" cy="84" r="34" fill="var(--primary-container)" opacity="0.7" />
+          <circle cx="288" cy="236" r="40" fill="var(--tertiary-container)" />
+          <rect x="235" y="42" width="76" height="28" rx="14" fill="var(--secondary)" />
+          <rect x="52" y="246" width="96" height="24" rx="12" fill="var(--tertiary)" />
+
+          <!-- Decorative Gift Box / Business Plan Card -->
+          <rect x="96" y="106" width="168" height="126" rx="24" fill="var(--surface-container-low)" stroke="var(--primary)" stroke-width="5" />
+          <rect x="116" y="128" width="128" height="20" rx="10" fill="var(--primary)" />
+          <rect x="170" y="106" width="20" height="126" rx="8" fill="var(--primary-container)" />
+          <!-- Ribbon bow -->
+          <path d="M180 106 C150 74, 126 92, 148 106 Z" fill="var(--secondary)" />
+          <path d="M180 106 C210 74, 234 92, 212 106 Z" fill="var(--secondary)" />
+          <circle cx="180" cy="106" r="10" fill="var(--tangerine)" />
+
+          <!-- Lollipop Growth Chart inside floating badge -->
+          <rect x="44" y="156" width="84" height="74" rx="20" fill="var(--surface-container-low)" stroke="var(--secondary)" stroke-width="4" />
+          <line x1="66" y1="214" x2="66" y2="192" stroke="var(--tertiary)" stroke-width="7" stroke-linecap="round" />
+          <circle cx="66" cy="188" r="5" fill="var(--tertiary)" />
+          <line x1="86" y1="214" x2="86" y2="178" stroke="var(--secondary)" stroke-width="7" stroke-linecap="round" />
+          <circle cx="86" cy="174" r="5" fill="var(--secondary)" />
+          <line x1="106" y1="214" x2="106" y2="168" stroke="var(--primary)" stroke-width="7" stroke-linecap="round" />
+          <circle cx="106" cy="164" r="5" fill="var(--primary)" />
+
+          <!-- Coin / Savings Pill -->
+          <circle cx="278" cy="128" r="32" fill="var(--tangerine-container)" stroke="var(--tangerine)" stroke-width="4" />
+          <circle cx="278" cy="128" r="18" fill="var(--tangerine)" />
+          <path d="M278 119 L278 137 M270 128 L286 128" stroke="var(--on-primary)" stroke-width="4" stroke-linecap="round" />
+        </svg>
+      </div>
+    </header>
+
+    <!-- QUICK JUMP NAVIGATION -->
+    <nav class="chapter-nav" aria-label="فهرست بخش‌های پودمان ۷">
+      <button type="button" class="nav-pill active" onclick="scrollToSection('sec-entrepreneur', this)">۱. کارآفرینی</button>
+      <button type="button" class="nav-pill" onclick="scrollToSection('sec-types', this)">۲. انواع کسب‌وکار و مشاغل</button>
+      <button type="button" class="nav-pill" onclick="scrollToSection('sec-budget', this)">۳. درآمد و پس‌انداز</button>
+      <button type="button" class="nav-pill" onclick="scrollToSection('sec-market', this)">۴. بازار و خرید هوشمند</button>
+      <button type="button" class="nav-pill" onclick="scrollToSection('sec-marketing', this)">۵. فروش و تبلیغات</button>
+      <button type="button" class="nav-pill" onclick="scrollToSection('sec-plan', this)">۶. طرح کسب‌وکار</button>
+      <button type="button" class="nav-pill" onclick="scrollToSection('sec-quiz', this)">۷. آزمونک</button>
+    </nav>
+
+    <!-- SECTION 1: ENTREPRENEURSHIP -->
+    <section id="sec-entrepreneur" class="section-block reveal">
+      <div class="section-header">
+        <span class="kicker">بخش ۱-۷ • کار و کارآفرینی</span>
+        <h2>کارآفرین با دیدن نیازهای جامعه <em>فرصت</em> می‌سازد</h2>
+        <p class="lead">هر تلاش فکری و بدنی برای کسب روزی حلال و تولید کالا یا ارائهٔ خدمت «کار» است؛ اما کارآفرین یک گام جلوتر می‌رود.</p>
+      </div>
+
+      <div class="split-asymmetric">
+        <article class="card">
+          <div class="icon-badge pink"><i data-lucide="fish" aria-hidden="true"></i></div>
+          <h3>داستان واقعی: مزرعهٔ پرورش ماهی و اشتغال‌زایی</h3>
+          <p>
+            پدر دانش‌آموزی که کارشناس دام‌پروری بود، تصمیم گرفت دربارهٔ رشتهٔ تحصیلی خود کاری را راه‌اندازی کند. او با برنامه‌ریزی دقیق، پرورش ماهی را در منطقه اجرا کرد و برای افراد زیادی فرصت شغلی ساخت تا جایی که کارآفرین برتر استان شد.
+          </p>
+          <p>
+            همین نمونه نشان می‌دهد <strong>کارآفرین</strong> کسی است که با خلاقیت، نوآوری و استفاده از منابع موجود، کسب‌وکاری می‌سازد که هم برای خودش درآمد دارد و هم به اطرافیان و اقتصاد جامعه خدمت می‌کند.
+          </p>
+        </article>
+
+        <div style="display:flex; flex-direction:column; gap: var(--space-md);">
+          <div class="card sky-shadow">
+            <h3>کار</h3>
+            <p>هر گونه تلاش و کوشش فکری و بدنی برای کسب روزی حلال و درآمد، با هدف تولید کالا یا ارائهٔ خدمت.</p>
+          </div>
+          <div class="card grape-shadow">
+            <h3>کارآفرین و کارآفرینی</h3>
+            <p><strong>کارآفرین</strong> نیازها و فرصت‌ها را می‌شناسد و شغل می‌آفریند؛ <strong>کارآفرینی</strong> فرایند به ثمر رساندن این تلاش و رسیدن به نتیجهٔ مثبت است.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE 1: Entrepreneur Self-Reflection -->
+      <div class="card grape-shadow">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-md); margin-bottom: var(--space-md);">
+          <div>
+            <span class="kicker sky">خودارزیابی تعاملی • جدول ۱-۷</span>
+            <h3>آینهٔ کارآفرین درون تو</h3>
+            <p style="color:var(--on-surface-variant);">مشخص کن کدام ویژگی‌ها همین الان در تو هست و کدام‌ها را می‌خواهی در خودت پرورش دهی.</p>
+          </div>
+          <div style="min-width: 220px;">
+            <div style="display:flex; justify-content:space-between; font-size:var(--label-size); font-weight:700; margin-bottom:var(--space-xs);">
+              <span>آمادگی کارآفرینی ثبت‌شده</span>
+              <span id="traits-progress-text" class="tabular">۰ از ۶</span>
+            </div>
+            <div class="progress-track">
+              <div id="traits-progress-bar" class="progress-fill" style="width: 0%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="traits-container" class="trait-grid"></div>
+
+        <div style="margin-top: var(--space-lg); display:grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: var(--space-md); align-items: end;">
+          <div class="field-group">
+            <label class="field-label" for="dream-career-input">شغل یا کارآفرینی آیندهٔ مورد علاقهٔ من:</label>
+            <input type="text" id="dream-career-input" placeholder="مثلاً: طراح لباس، پرورش‌دهندهٔ گل، تعمیرکار..." oninput="saveDreamCareer(this.value)">
+          </div>
+          <div id="traits-summary" class="kpi-tile">
+            <span class="kpi-label">خلاصهٔ ارزیابی تو</span>
+            <span id="traits-summary-text" style="font-weight:700; color:var(--on-surface);">روی گزینه‌های بالا کلیک کن تا ویژگی‌هایت دسته‌بندی شوند.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: BUSINESS TYPES & JOB SECTORS -->
+    <section id="sec-types" class="section-block reveal">
+      <div class="section-header">
+        <span class="kicker pink">بخش ۲-۷ • انواع کسب‌وکار و مشاغل</span>
+        <h2>کسب‌وکارها از خانه تا اینترنت شکل می‌گیرند</h2>
+        <p class="lead">بسته به امکانات، محل زندگی و همکاران، می‌توانی یکی از چهار شکل اصلی کسب‌وکار را انتخاب کنی و در سه حوزهٔ صنعت، خدمات یا کشاورزی فعالیت کنی.</p>
+      </div>
+
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon-badge pink"><i data-lucide="home" aria-hidden="true"></i></div>
+          <h3>کسب‌وکار خانگی</h3>
+          <p>کار اقتصادی مجاز در خانه با امکانات و وسایل ساده، بدون نیاز به مغازه یا کارگاه بزرگ.</p>
+          <span class="kicker pink">نمونه: بافتنی دستی، خیاطی</span>
+        </article>
+
+        <article class="card">
+          <div class="icon-badge sky"><i data-lucide="users" aria-hidden="true"></i></div>
+          <h3>کسب‌وکار خانوادگی</h3>
+          <p>همکاری اعضای یک خانواده و خویشاوندان برای تولید و عرضهٔ کالا با تکیه بر تجربهٔ مشترک.</p>
+          <span class="kicker sky">نمونه: پرورش ماهی، نساجی، قالی‌بافی</span>
+        </article>
+
+        <article class="card">
+          <div class="icon-badge grape"><i data-lucide="sprout" aria-hidden="true"></i></div>
+          <h3>کسب‌وکار روستایی</h3>
+          <p>راه‌اندازی کار در روستا با تکیه بر زمین، آب‌وهوا و امکانات طبیعی موجود در منطقه.</p>
+          <span class="kicker">نمونه: پرورش قارچ، زنبورعسل، گوجه‌فرنگی</span>
+        </article>
+
+        <article class="card">
+          <div class="icon-badge tangerine"><i data-lucide="globe" aria-hidden="true"></i></div>
+          <h3>کسب‌وکار اینترنتی</h3>
+          <p>خرید و فروش کالاها یا ارائهٔ خدمات در شبکه‌های اینترنتی که امروزه به‌سرعت در حال گسترش است.</p>
+          <span class="kicker tangerine">نمونه: مشاورهٔ تحصیلی، فروش کتاب، پوشاک، بلیت قطار</span>
+        </article>
+      </div>
+
+      <!-- INTERACTIVE: Job Sectors Explorer (Table 2-7) -->
+      <div class="card sky-shadow">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:var(--space-md); margin-bottom:var(--space-md);">
+          <div>
+            <span class="kicker">کار کلاسی • جدول ۲-۷</span>
+            <h3>کشف مشاغل در ۳ حوزهٔ اصلی</h3>
+            <p style="color:var(--on-surface-variant);">حوزه را انتخاب کن تا شغل‌های نمونهٔ کتاب و مشاغل مرتبط را ببینی یا شغل جدیدی به جدول کلاس اضافه کنی.</p>
+          </div>
+          <div class="sector-filter-bar" role="group" aria-label="فیلتر حوزهٔ شغلی">
+            <button type="button" class="chip selected" data-sector="all" onclick="filterSector('all', this)">همهٔ حوزه‌ها</button>
+            <button type="button" class="chip" data-sector="industry" onclick="filterSector('industry', this)">صنعت</button>
+            <button type="button" class="chip" data-sector="services" onclick="filterSector('services', this)">خدمات</button>
+            <button type="button" class="chip" data-sector="agriculture" onclick="filterSector('agriculture', this)">کشاورزی</button>
+          </div>
+        </div>
+
+        <div id="jobs-cloud" class="job-pills-cloud" style="margin-bottom: var(--space-lg);"></div>
+
+        <div class="input-row">
+          <div class="field-group" style="flex: 2;">
+            <label class="field-label" for="new-job-title">افزودن یک شغل جدید که در شهر یا روستای تو هست:</label>
+            <input type="text" id="new-job-title" placeholder="مثلاً: نانوا، برنامه‌نویس، باغدار پسته">
+          </div>
+          <div class="field-group" style="flex: 1;">
+            <label class="field-label" for="new-job-sector">حوزهٔ کاری:</label>
+            <select id="new-job-sector">
+              <option value="industry">صنعت</option>
+              <option value="services">خدمات</option>
+              <option value="agriculture">کشاورزی</option>
+            </select>
+          </div>
+          <button type="button" class="btn btn-primary" onclick="addCustomJob()">
+            <i data-lucide="plus" aria-hidden="true"></i>
+            افزودن به جدول
+          </button>
+        </div>
+        <p id="job-form-msg" style="font-size: var(--label-size); color: var(--primary); font-weight: 700; margin-top: var(--space-xs); min-height: 1.2em;"></p>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INCOME, SAVINGS & MONTHLY ALLOWANCE -->
+    <section id="sec-budget" class="section-block reveal">
+      <div class="section-header">
+        <span class="kicker sky">بخش ۳-۷ • درآمد و پس‌انداز</span>
+        <h2>پس‌انداز کوچک امروز، سرمایهٔ <em>کسب‌وکار</em> فرداست</h2>
+        <p class="lead">خانواده‌ها برای جلوگیری از مشکلات مالی و ایجاد آرامش، بخشی از درآمد خود را پس‌انداز می‌کنند. تو هم می‌توانی با ۴ کیف پول کاغذی و یک جدول ماهانه پولت را مدیریت کنی.</p>
+      </div>
+
+      <!-- 4 Paper Wallets (Figure 5-7) -->
+      <div class="wallet-grid">
+        <div class="card">
+          <div class="icon-badge pink"><i data-lucide="piggy-bank" aria-hidden="true"></i></div>
+          <h3>کیف پس‌انداز</h3>
+          <p>برای خرید وسایل مهم یا جمع کردن سرمایه برای راه‌اندازی کسب‌وکار آینده.</p>
+        </div>
+        <div class="card sky-shadow">
+          <div class="icon-badge sky"><i data-lucide="book-open" aria-hidden="true"></i></div>
+          <h3>کیف آموزش</h3>
+          <p>برای خرید کتاب، لوازم‌التحریر، شرکت در دوره‌های مهارتی و یادگیری.</p>
+        </div>
+        <div class="card grape-shadow">
+          <div class="icon-badge grape"><i data-lucide="heart-handshake" aria-hidden="true"></i></div>
+          <h3>کیف نیکوکاری</h3>
+          <p>برای کمک به نیازمندان، هدیه دادن و سهیم شدن در کارهای خیر.</p>
+        </div>
+        <div class="card tangerine-shadow">
+          <div class="icon-badge tangerine"><i data-lucide="smile" aria-hidden="true"></i></div>
+          <h3>کیف سرگرمی</h3>
+          <p>برای تفریح، ورزش و سرگرمی‌های سالم بدون آسیب زدن به پس‌انداز.</p>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE 2: Amin & Zahra Comparison + Student Monthly Budget Planner -->
+      <div class="card">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:var(--space-md); margin-bottom:var(--space-lg);">
+          <div>
+            <span class="kicker pink">جدول ۳-۷ تعاملی • برنامه‌ریز پول ماهانه</span>
+            <h3>برنامهٔ مالی تو در مقایسه با امین و زهرا</h3>
+            <p style="color:var(--on-surface-variant);">مبالغ را تغییر بده یا یکی از الگوهای آماده را انتخاب کن تا نمودار مقایسهٔ پس‌انداز و هزینه‌ها زنده تغییر کند.</p>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:var(--space-xs);">
+            <button type="button" class="btn btn-ghost" onclick="loadBudgetPreset('amin')">الگوی امین (<bdi dir="ltr">100,000</bdi>)</button>
+            <button type="button" class="btn btn-ghost" onclick="loadBudgetPreset('zahra')">الگوی زهرا (<bdi dir="ltr">120,000</bdi>)</button>
+            <button type="button" class="btn btn-secondary" onclick="loadBudgetPreset('balanced')">پیشنهاد پس‌انداز بیشتر</button>
+          </div>
+        </div>
+
+        <div class="budget-workspace">
+          <!-- Left column: Controls -->
+          <div>
+            <div class="field-group" style="margin-bottom: var(--space-md); padding: var(--space-md); border-radius: var(--rounded); background: var(--surface-container);">
+              <label class="field-label" for="my-income-input">مجموع پول ماهانه (درآمد من):</label>
+              <div class="input-row">
+                <input type="range" id="my-income-slider" min="50000" max="500000" step="10000" value="120000" oninput="syncIncomeSlider(this.value)">
+                <input type="number" id="my-income-input" min="10000" max="5000000" step="5000" value="120000" style="max-width: 140px;" oninput="syncIncomeNumber(this.value)">
+              </div>
+            </div>
+
+            <div id="budget-sliders-list"></div>
+          </div>
+
+          <!-- Right column: Live KPIs + Lollipop Chart + Comparison Table -->
+          <div>
+            <div class="budget-kpis">
+              <div class="kpi-tile">
+                <span class="kpi-label">درآمد ماهانه</span>
+                <span id="kpi-income" class="kpi-value tabular">۱۲۰٬۰۰۰</span>
+              </div>
+              <div class="kpi-tile">
+                <span class="kpi-label">جمع تقسیم‌بندی</span>
+                <span id="kpi-allocated" class="kpi-value pink tabular">۱۲۰٬۰۰۰</span>
+              </div>
+              <div class="kpi-tile">
+                <span class="kpi-label">سهم پس‌انداز</span>
+                <span id="kpi-savings-pct" class="kpi-value positive tabular">۱۷٪</span>
+              </div>
+              <div class="kpi-tile">
+                <span class="kpi-label">باقیمانده / تراز</span>
+                <span id="kpi-balance" class="kpi-value tabular">۰</span>
+              </div>
+            </div>
+
+            <div class="chart-box" style="padding: var(--space-md); border-radius: var(--rounded); background: var(--surface-container);">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:var(--space-sm); margin-bottom:var(--space-sm);">
+                <strong style="font-size: var(--label-size);">نمودار مقایسهٔ توزیع بودجه (امین، زهرا و تو)</strong>
+                <div style="display:flex; gap:var(--space-md); font-size: var(--label-size); font-weight:700;">
+                  <span style="color:var(--primary);">● برنامهٔ من</span>
+                  <span style="color:var(--secondary);">● زهرا</span>
+                  <span style="color:var(--on-surface-variant);">● امین</span>
+                </div>
+              </div>
+              <svg id="budget-lollipop-svg" viewBox="0 0 540 270" width="100%" style="min-height: 240px; height: auto;" role="img" aria-label="نمودار مقایسهٔ بودجه ماهانه"></svg>
+            </div>
+
+            <div class="sticker-table-wrap" style="margin-top: var(--space-md);">
+              <table class="sticker-table">
+                <thead>
+                  <tr>
+                    <th>نام</th>
+                    <th>درآمد</th>
+                    <th>پس‌انداز</th>
+                    <th>آموزش</th>
+                    <th>سرگرمی</th>
+                    <th>نیکوکاری</th>
+                    <th>رفت‌وآمد</th>
+                    <th>خوراک</th>
+                    <th>پیش‌بینی‌نشده</th>
+                  </tr>
+                </thead>
+                <tbody id="budget-table-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: MARKET, SMART SHOPPING & E-TRUST -->
+    <section id="sec-market" class="section-block reveal">
+      <div class="section-header">
+        <span class="kicker">بخش ۴-۷، ۵-۷ و ۶-۷ • بازار، خرید و فناوری‌های نو</span>
+        <h2>خرید هوشمندانه یعنی <em>کیفیت</em>، نیاز واقعی و امنیت</h2>
+        <p class="lead">برای آنکه زحمات تولیدکنندگان و منابع تولید از بین نروند، باید از مصرف بی‌رویه جلوگیری کنیم و پیش از خرید، ویژگی‌های کالا و امنیت پرداخت را بسنجیم.</p>
+      </div>
+
+      <!-- Online Shopping Pros & Cons -->
+      <div class="pros-cons-grid">
+        <article class="card sky-shadow">
+          <div class="icon-badge green"><i data-lucide="thumbs-up" aria-hidden="true"></i></div>
+          <h3>مزایای خرید اینترنتی</h3>
+          <ul class="bullet-list">
+            <li><i data-lucide="clock" aria-hidden="true"></i> در وقت صرفه‌جویی می‌شود.</li>
+            <li><i data-lucide="layers" aria-hidden="true"></i> تنوع محصولات بسیار زیاد است.</li>
+            <li><i data-lucide="zap" aria-hidden="true"></i> در انرژی و رفت‌وآمد صرفه‌جویی می‌شود.</li>
+          </ul>
+        </article>
+
+        <article class="card grape-shadow">
+          <div class="icon-badge tangerine"><i data-lucide="alert-triangle" aria-hidden="true"></i></div>
+          <h3>معایب و چالش‌های خرید اینترنتی</h3>
+          <ul class="bullet-list">
+            <li><i data-lucide="eye-off" aria-hidden="true"></i> نمی‌توان پیش از خرید، کالاها را از نزدیک بررسی کرد.</li>
+            <li><i data-lucide="shield-alert" aria-hidden="true"></i> برخی مشتریان برای واریز پول اعتماد کافی ندارند.</li>
+            <li><i data-lucide="shield-check" aria-hidden="true"></i> راه‌حل: بررسی <strong>نماد اعتماد الکترونیکی</strong> و پرداخت امن با کارت اعتباری!</li>
+          </ul>
+        </article>
+      </div>
+
+      <!-- INTERACTIVE 3: Smart Buying Inspector (Table 4-7) & Concepts -->
+      <div class="split-asymmetric">
+        <div class="card">
+          <span class="kicker pink">کار کلاسی • جدول ۴-۷</span>
+          <h3>بازرس خرید هوشمند</h3>
+          <p style="color:var(--on-surface-variant);">یک کالا را از اولویت‌های خودت انتخاب کن و ۵ نکتهٔ مهم قبل از خرید و روش پرداخت را بررسی کن.</p>
+
+          <div class="field-group" style="margin-bottom: var(--space-md);">
+            <label class="field-label" for="inspect-item-select">کالای مورد نیاز من:</label>
+            <select id="inspect-item-select" onchange="updateInspectItem()">
+              <option value="کوله‌پشتی مدرسه">کوله‌پشتی مدرسه</option>
+              <option value="کفش ورزشی">کفش ورزشی</option>
+              <option value="کتاب کمک‌درسی">کتاب کمک‌درسی</option>
+              <option value="لوازم هنری و کاردستی">لوازم هنری و کاردستی</option>
+            </select>
+          </div>
+
+          <div id="inspect-checklist" class="check-list"></div>
+
+          <div style="margin-top: var(--space-md); display:flex; flex-wrap:wrap; gap:var(--space-sm); align-items:center;">
+            <span class="field-label" style="width:100%;">روش پرداخت انتخابی:</span>
+            <button type="button" class="chip selected" id="pay-cash-btn" onclick="setPaymentMethod('نقدی / دستگاه کارت‌خوان')">پول نقد یا کارت‌خوان</button>
+            <button type="button" class="chip" id="pay-online-btn" onclick="setPaymentMethod('کارت اعتباری (خرید اینترنتی با نماد اعتماد)')">کارت اعتباری و خرید اینترنتی</button>
+          </div>
+
+          <div id="inspect-result-box" class="feedback-box" style="margin-top: var(--space-md);"></div>
+        </div>
+
+        <div class="card sky-shadow" style="display:flex; flex-direction:column; justify-content:space-between; gap:var(--space-md);">
+          <div>
+            <span class="kicker sky">هم‌اندیشی و فناوری‌های نو</span>
+            <h3>مفاهیم مهم خرید و پرداخت</h3>
+            <p style="color:var(--on-surface-variant);">روی هر مفهوم بزن تا توضیح ساده و کاربردی آن را ببینی.</p>
+
+            <div style="display:flex; flex-wrap:wrap; gap:var(--space-xs); margin-bottom:var(--space-md);" id="commerce-concepts-bar"></div>
+            <div id="commerce-concept-detail" class="feedback-box"></div>
+          </div>
+
+          <!-- E-Trust Badge & ATM Mini Card -->
+          <div style="padding: var(--space-md); border-radius: var(--rounded); background: var(--surface-container); display:flex; align-items:center; gap:var(--space-md);">
+            <div class="icon-badge sky" style="margin-bottom:0;"><i data-lucide="badge-check" aria-hidden="true"></i></div>
+            <div>
+              <strong>نماد اعتماد الکترونیکی (شکل ۸-۷) و خودپرداز</strong>
+              <p style="font-size: var(--label-size); color: var(--on-surface-variant);">هنگام خرید اینترنتی وجود نماد اعتماد را بررسی کن و پرداخت قبوض با خودپرداز یا خرید با کارت‌خوان را با راهنمایی والدین تمرین کن.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: SELLING, MARKETING & PACKAGING -->
+    <section id="sec-marketing" class="section-block reveal">
+      <div class="section-header">
+        <span class="kicker">بخش ۷-۷ و ۸-۷ • فروش، بازاریابی و تبلیغات</span>
+        <h2>فروش موفق یعنی شناخت نیاز مشتری و <em>انصاف</em></h2>
+        <p class="lead">فروشندهٔ خوب با مشتری ارتباط برقرار می‌کند، او را درست راهنمایی می‌کند و کالای باکیفیت را منصفانه می‌فروشد. اما یادت باشد: کیفیت پایین، اثر مثبت تبلیغات را از بین می‌برد.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="card">
+          <div class="icon-badge pink"><i data-lucide="store" aria-hidden="true"></i></div>
+          <h3>فروشنده</h3>
+          <p>کسی که نیاز مشتری را بشناسد، ارتباط خوبی بسازد، درست راهنمایی کند و در بازارچهٔ مدرسه یا بازار واقعی با انصاف بفروشد.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge sky"><i data-lucide="compass" aria-hidden="true"></i></div>
+          <h3>بازاریابی</h3>
+          <p>شناسایی نیازهای مشتریان و پیدا کردن بهترین راه‌ها برای فروش و رساندن کالاها و خدمات به دست آن‌ها.</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge grape"><i data-lucide="megaphone" aria-hidden="true"></i></div>
+          <h3>تبلیغات</h3>
+          <p>جلب توجه و معرفی کالاها و خدمات به مردم؛ اما تنها وقتی پایدار می‌ماند که کیفیت تولید و خدمات بالا باشد.</p>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE 4: 6 Sales Factors (Figure 11-7) & Walnut Packaging -->
+      <div class="card grape-shadow">
+        <span class="kicker pink">شکل ۱۱-۷ و ۱۲-۷ • کارگاه افزایش فروش</span>
+        <h3>۶ عامل طلایی افزایش فروش (با مثال بسته‌بندی گردوی مهرداد)</h3>
+        <p style="color:var(--on-surface-variant);">پدر مهرداد می‌خواهد گردوهای باغش را بسته‌بندی و عرضه کند. روی هر عامل بزن تا ببینی چگونه فروش را بالا می‌برد!</p>
+
+        <div id="sales-factors-grid" class="factors-grid" style="margin-bottom: var(--space-md);"></div>
+
+        <div id="sales-factor-detail" class="feedback-box positive"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: 6-STEP ROADMAP & BUSINESS PLAN SIMULATOR -->
+    <section id="sec-plan" class="section-block reveal">
+      <div class="section-header">
+        <span class="kicker pink">بخش ۹-۷ و ۱۰-۷ • طرح کسب‌وکار</span>
+        <h2>از ایده تا سود ماهانه در <em>۶ گام</em> روشن</h2>
+        <p class="lead">طرح کسب‌وکار نقشهٔ راه یک کارآفرین است. گام‌ها را دنبال کن و سپس طرح جعبه‌های تزئینی امین و زهرا را با ایده‌های دانش‌آموزی شبیه‌سازی کن.</p>
+      </div>
+
+      <!-- 6 Steps Interactive Stepper (Figure 13-7) -->
+      <div class="card">
+        <h3 style="margin-bottom: var(--space-md);">مراحل راه‌اندازی یک کسب‌وکار (شکل ۱۳-۷)</h3>
+        <div id="roadmap-steps" class="steps-strip"></div>
+        <div id="roadmap-detail" class="feedback-box" style="margin-top: var(--space-md);"></div>
+      </div>
+
+      <!-- INTERACTIVE 5: Business Plan & Profit Simulator (Amin & Zahra's Decorative Boxes) -->
+      <div class="card sky-shadow">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:var(--space-md); margin-bottom:var(--space-lg);">
+          <div>
+            <span class="kicker sky">شبیه‌ساز طرح کسب‌وکار • بخش ۱۰-۷</span>
+            <h3>ماشین‌حساب طرح کسب‌وکار و سود ماهانه</h3>
+            <p style="color:var(--on-surface-variant);">طرح نمونهٔ جعبه‌های تزئینی امین و زهرا یا یکی از کسب‌وکارهای پیشنهادی کتاب را انتخاب کن و عددها را تغییر بده.</p>
+          </div>
+          <div style="min-width: 240px;">
+            <label class="field-label" for="business-idea-select">انتخاب ایدهٔ کسب‌وکار دانش‌آموزی:</label>
+            <select id="business-idea-select" onchange="applyBusinessPreset(this.value)">
+              <option value="boxes">ساخت جعبه‌های تزئینی (نمونهٔ امین و زهرا)</option>
+              <option value="plants">پرورش گل و گیاه زینتی</option>
+              <option value="sweets">شیرینی‌پزی و خوراکی خانگی</option>
+              <option value="nuts">بسته‌بندی خشکبار و گردو</option>
+              <option value="dolls">ساخت و فروش عروسک</option>
+              <option value="clothing">طراحی و دوخت وسایل آشپزخانه / لباس</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="budget-kpis">
+          <div class="kpi-tile">
+            <span class="kpi-label">درآمد کل ماهانه (فروش)</span>
+            <span id="bp-revenue" class="kpi-value pink tabular">۱۰٬۰۰۰٬۰۰۰ ریال</span>
+          </div>
+          <div class="kpi-tile">
+            <span class="kpi-label">جمع کل هزینه‌ها</span>
+            <span id="bp-total-cost" class="kpi-value tabular">۴٬۵۰۰٬۰۰۰ ریال</span>
+          </div>
+          <div class="kpi-tile">
+            <span class="kpi-label">سود خالص (درآمد − هزینه)</span>
+            <span id="bp-profit" class="kpi-value positive tabular">۵٬۵۰۰٬۰۰۰ ریال</span>
+          </div>
+          <div class="kpi-tile">
+            <span class="kpi-label">حاشیهٔ سود و اشتغال</span>
+            <span id="bp-margin-meta" class="kpi-value tabular">۵۵٪ • ۲ نفر</span>
+          </div>
+        </div>
+
+        <div class="budget-workspace">
+          <div style="display:flex; flex-direction:column; gap:var(--space-md);">
+            <div class="field-group">
+              <label class="field-label" for="bp-qty-num">ظرفیت تولید ماهانه (تعداد کالا):</label>
+              <div class="input-row">
+                <input type="range" id="bp-qty-slider" min="20" max="600" step="10" value="200" oninput="syncQtySlider(this.value)">
+                <input type="number" id="bp-qty-num" min="1" max="5000" step="10" value="200" style="max-width:130px;" oninput="syncQtyNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="bp-price-num">قیمت فروش هر واحد (ریال):</label>
+              <div class="input-row">
+                <input type="range" id="bp-price-slider" min="10000" max="300000" step="5000" value="50000" oninput="syncPriceSlider(this.value)">
+                <input type="number" id="bp-price-num" min="1000" max="10000000" step="5000" value="50000" style="max-width:130px;" oninput="syncPriceNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="bp-basecost-num">هزینهٔ مواد، ابزار و تجهیزات (ریال در ماه):</label>
+              <div class="input-row">
+                <input type="range" id="bp-basecost-slider" min="500000" max="20000000" step="250000" value="4000000" oninput="syncBaseCostSlider(this.value)">
+                <input type="number" id="bp-basecost-num" min="0" max="100000000" step="100000" value="4000000" style="max-width:130px;" oninput="syncBaseCostNumber(this.value)">
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-label" for="bp-extracost-num">هزینهٔ بسته‌بندی، حمل و تبلیغات (ریال در ماه):</label>
+              <div class="input-row">
+                <input type="range" id="bp-extracost-slider" min="0" max="5000000" step="100000" value="500000" oninput="syncExtraCostSlider(this.value)">
+                <input type="number" id="bp-extracost-num" min="0" max="50000000" step="100000" value="500000" style="max-width:130px;" oninput="syncExtraCostNumber(this.value)">
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:var(--space-md);">
+            <div style="padding: var(--space-md); border-radius: var(--rounded); background: var(--surface-container);">
+              <strong style="display:block; margin-bottom:var(--space-xs);">سهم هزینه در برابر سود از کل درآمد</strong>
+              <svg id="bp-bar-svg" viewBox="0 0 460 110" width="100%" style="min-height: 110px; height: auto;" role="img" aria-label="نمودار سهم هزینه و سود ماهانه"></svg>
+            </div>
+
+            <div id="bp-story-box" class="feedback-box"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: INTERACTIVE QUIZ -->
+    <section id="sec-quiz" class="section-block reveal">
+      <div class="section-header">
+        <span class="kicker">ارزیابی نهایی • آزمونک پودمان ۷</span>
+        <h2>آمادگی <em>کارآفرینی</em> خودت را بسنج</h2>
+        <p class="lead">پنج پرسش کوتاه از مفاهیم اصلی این پودمان؛ با پاسخ دادن به هر پرسش دلیل درست آن را فوراً می‌بینی.</p>
+      </div>
+
+      <div class="card grape-shadow">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-md); margin-bottom:var(--space-md);">
+          <div style="display:flex; align-items:center; gap:var(--space-sm);">
+            <span class="kicker pink" id="quiz-progress-badge" style="margin-bottom:0;">پرسش ۱ از ۵</span>
+            <span class="stat-pill">امتیاز: <strong id="quiz-score-num" class="tabular">۰</strong></span>
+          </div>
+          <button type="button" class="btn btn-ghost" id="quiz-reset-btn" onclick="resetQuiz(this)">شروع دوباره</button>
+        </div>
+
+        <div class="progress-track" style="margin-bottom: var(--space-lg);">
+          <div id="quiz-progress-bar" class="progress-fill pink" style="width: 20%;"></div>
+        </div>
+
+        <div id="quiz-card-body"></div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>منبع محتوا:</strong> برگرفته از پودمان ۷ (کسب‌وکار)، کتاب درسی کار و فناوری پایهٔ هفتم (از بخش‌های کارآفرینی، انواع کسب‌وکار، پس‌انداز، بازار، خرید هوشمند، بازاریابی و طرح کسب‌وکار امین و زهرا).
+      </div>
+      <div style="display:flex; gap:var(--space-sm); align-items:center;">
+        <span id="save-status-pill" class="kicker sky" style="margin-bottom:0;">ذخیره‌سازی خودکار فعال است</span>
+        <button type="button" class="btn btn-ghost" id="reset-all-btn" onclick="resetAllWork(this)">پاک کردن تمرین‌های من</button>
+      </div>
+    </footer>
+
+  </main>
+
+  <api-shim></api-shim>
+  <script>
+    // ---------- Data (using backtick template literals for defensive JS) ----------
+    const TRAITS_DATA = [
+      { id: `creativity`, title: `خلاقیت و نوآوری`, hint: `پیدا کردن روش‌های تازه و بسته‌بندی‌های جذاب` },
+      { id: `needs`, title: `شناسایی نیاز مردم`, hint: `دقت به اینکه جامعه به چه کالا یا خدمتی نیاز دارد` },
+      { id: `teamwork`, title: `کار گروهی`, hint: `همکاری صمیمانه با خانواده و هم‌گروهی‌ها` },
+      { id: `honesty`, title: `انصاف و امانت‌داری`, hint: `فروش کالای باکیفیت با قیمت عادلانه` },
+      { id: `planning`, title: `برنامه‌ریزی و پس‌انداز`, hint: `مدیریت پول ماهانه و داشتن نقشهٔ راه` },
+      { id: `perseverance`, title: `پشتکار و پیگیری`, hint: `رساندن فعالیت کارآفرینی به نتیجهٔ مثبت` }
+    ];
+
+    const INITIAL_JOBS = [
+      { title: `کابینت‌ساز`, sector: `industry`, source: `کتاب` },
+      { title: `تعمیرکار موبایل`, sector: `services`, source: `کتاب` },
+      { title: `پرورش‌دهندهٔ ماهی`, sector: `agriculture`, source: `کتاب` },
+      { title: `بافتنی دستی و خیاطی`, sector: `industry`, source: `کتاب` },
+      { title: `قالی‌بافی و نساجی`, sector: `industry`, source: `کتاب` },
+      { title: `مشاورهٔ تحصیلی اینترنتی`, sector: `services`, source: `کتاب` },
+      { title: `فروش و ارسال کتاب`, sector: `services`, source: `کتاب` },
+      { title: `پرورش‌دهندهٔ قارچ`, sector: `agriculture`, source: `کتاب` },
+      { title: `پرورش‌دهندهٔ زنبورعسل`, sector: `agriculture`, source: `کتاب` },
+      { title: `کشت گوجه‌فرنگی و سبزیجات`, sector: `agriculture`, source: `کتاب` }
+    ];
+
+    const BUDGET_CATEGORIES = [
+      { key: `savings`, label: `پس‌انداز`, amin: 10000, zahra: 20000 },
+      { key: `education`, label: `آموزش`, amin: 20000, zahra: 25000 },
+      { key: `fun`, label: `سرگرمی`, amin: 10000, zahra: 10000 },
+      { key: `charity`, label: `نیکوکاری`, amin: 15000, zahra: 15000 },
+      { key: `transport`, label: `رفت‌وآمد`, amin: 20000, zahra: 20000 },
+      { key: `food`, label: `خوراک`, amin: 15000, zahra: 15000 },
+      { key: `unexpected`, label: `پیش‌بینی‌نشده`, amin: 10000, zahra: 15000 }
+    ];
+
+    const INSPECT_CHECKS = [
+      { id: `price`, label: `قیمت مناسب و مقایسه با بودجهٔ شخصی` },
+      { id: `material`, label: `جنس مرغوب و کیفیت ساخت` },
+      { id: `warranty`, label: `خدمات پس از فروش و ضمانت معتبر` },
+      { id: `standard`, label: `نشان استاندارد کالا` },
+      { id: `expiry`, label: `تاریخ تولید و انقضای مصرف` }
+    ];
+
+    const COMMERCE_CONCEPTS = [
+      {
+        id: `installment`,
+        title: `خرید اقساطی`,
+        desc: `پرداخت بهای کالا در چند مرحله و در زمان‌های مشخص، معمولاً برای کالاهای باقیمت‌تر.`
+      },
+      {
+        id: `discount`,
+        title: `تخفیف در خرید`,
+        desc: `کم کردن بخشی از قیمت کالا توسط فروشنده برای تشویق خریداران یا در خریدهای عمده و نقدی.`
+      },
+      {
+        id: `aftersale`,
+        title: `خدمات پس از فروش`,
+        desc: `پشتیبانی، نصب، تعمیر یا تعویض کالا پس از خرید که خیال مشتری را از کیفیت راحت می‌کند.`
+      },
+      {
+        id: `credit`,
+        title: `خرید نسیه`,
+        desc: `تحویل گرفتن کالا در زمان حال و پرداخت وجه آن در موعد بعدی بر پایهٔ اعتماد میان خریدار و فروشنده.`
+      }
+    ];
+
+    const SALES_FACTORS = [
+      {
+        id: `quality`,
+        title: `کیفیت مناسب کالا و خدمات`,
+        detail: `مهم‌ترین عامل ماندگاری مشتری است. حتی بهترین تبلیغات هم اگر کیفیت گردوها یا محصول پایین باشد، اثرش را از دست می‌دهد.`
+      },
+      {
+        id: `price`,
+        title: `قیمت مناسب`,
+        detail: `قیمتی که هم برای خریدار منصفانه باشد و هم هزینه‌های تولیدکننده را پوشش دهد و سود منطقی بسازد.`
+      },
+      {
+        id: `needs`,
+        title: `تشخیص نیاز مردم`,
+        detail: `دانستن اینکه مردم در چه اندازه‌ای و برای چه مناسبتی (مثلاً بستهٔ کوچک هدیه یا بستهٔ خانوادگی گردو) خرید می‌کنند.`
+      },
+      {
+        id: `intro`,
+        title: `معرفی کالا و تبلیغ`,
+        detail: `معرفی ویژگی‌های محصول (مثل تازگی گردوی بومی و ارگانیک بودن) از راه گفتگو، برچسب زیبا یا معرفی در فضای مجازی.`
+      },
+      {
+        id: `packaging`,
+        title: `خلاقیت در بسته‌بندی`,
+        detail: `در مثال گردوی پدر مهرداد، استفاده از پاکت یا جعبهٔ تمیز، شفاف و مقاوم با نام و مشخصات محصول، ارزش و جذابیت آن را چند برابر می‌کند.`
+      },
+      {
+        id: `timing`,
+        title: `زمان و نحوهٔ ارائه`,
+        detail: `عرضهٔ محصول در زمان مناسب (مثل شب یلدا یا نوروز برای آجیل و خشکبار) و تحویل خوش‌قولانه و محترمانه به مشتری.`
+      }
+    ];
+
+    const ROADMAP_STEPS = [
+      {
+        num: `۱`,
+        title: `تصمیم‌گیری و انتخاب کسب‌وکار`,
+        desc: `بررسی علاقه‌ها، مهارت‌ها و نیاز بازار منطقه و انتخاب یک کسب‌وکار شدنی (مانند ساخت جعبه‌های تزئینی).`
+      },
+      {
+        num: `۲`,
+        title: `انتخاب نام مناسب (نام تجاری)`,
+        desc: `انتخاب نامی خوش‌آوا، به‌یادماندنی و مرتبط با محصول تا مشتریان به‌راحتی کسب‌وکار تو را بشناسند.`
+      },
+      {
+        num: `۳`,
+        title: `انتخاب محل مناسب`,
+        desc: `تعیین اینکه کار در خانه (کسب‌وکار خانگی)، کارگاه روستایی، مغازه یا فضای اینترنت انجام می‌شود.`
+      },
+      {
+        num: `۴`,
+        title: `تعیین تعداد نیروی کار`,
+        desc: `مشخص کردن اینکه چند نفر برای تولید، بسته‌بندی و فروش نیاز است (در طرح امین و زهرا: ۲ نفر).`
+      },
+      {
+        num: `۵`,
+        title: `تأمین مالی کسب‌وکار`,
+        desc: `تأمین سرمایهٔ اولیه از طریق پس‌انداز شخصی، وام یا قرض گرفتن از خانواده.`
+      },
+      {
+        num: `۶`,
+        title: `تهیهٔ مواد، ابزار و تجهیزات`,
+        desc: `خرید هوشمندانه و به‌صرفهٔ ابزار و مواد اولیه (مانند خرید ابزار از مغازهٔ عموی امین و زهرا با قیمت مناسب‌تر).`
+      }
+    ];
+
+    const BUSINESS_PRESETS = {
+      boxes: {
+        label: `ساخت جعبه‌های تزئینی (نمونهٔ امین و زهرا)`,
+        qty: 200,
+        price: 50000,
+        baseCost: 4000000,
+        extraCost: 500000,
+        workers: 2,
+        place: `در خانه (کسب‌وکار خانگی)`,
+        note: `مزیت رقابتی: خلاقیت در طرح، کیفیت بالا، تهیهٔ ابزار ارزان‌تر از مغازهٔ عمو و استفاده از تجربهٔ پسرعمو برای بازار هدیه.`
+      },
+      plants: {
+        label: `پرورش گل و گیاه زینتی`,
+        qty: 120,
+        price: 90000,
+        baseCost: 4800000,
+        extraCost: 800000,
+        workers: 2,
+        place: `حیاط یا گلخانهٔ خانگی`,
+        note: `مناسب برای بازارچهٔ مدرسه و هدیه‌های سبز؛ نیاز به مراقبت منظم و گلدان‌های خلاقانه دارد.`
+      },
+      sweets: {
+        label: `شیرینی‌پزی و خوراکی خانگی`,
+        qty: 150,
+        price: 70000,
+        baseCost: 5200000,
+        extraCost: 900000,
+        workers: 2,
+        place: `آشپزخانهٔ خانه با رعایت بهداشت`,
+        note: `رعایت تاریخ مصرف، بسته‌بندی بهداشتی و کیفیت مواد اولیه کلید اعتماد مشتریان است.`
+      },
+      nuts: {
+        label: `بسته‌بندی خشکبار و گردو`,
+        qty: 180,
+        price: 85000,
+        baseCost: 9500000,
+        extraCost: 1100000,
+        workers: 2,
+        place: `کسب‌وکار روستایی / خانوادگی`,
+        note: `الهام‌گرفته از باغ گردوی پدر مهرداد؛ بسته‌بندی شکیل و بهداشتی فروش محصول بومی را افزایش می‌دهد.`
+      },
+      dolls: {
+        label: `ساخت و فروش عروسک`,
+        qty: 80,
+        price: 120000,
+        baseCost: 3800000,
+        extraCost: 600000,
+        workers: 1,
+        place: `در خانه (کسب‌وکار خانگی)`,
+        note: `طراحی چهره و لباس عروسک‌ها با الهام از فرهنگ بومی، مزیت رقابتی جذابی ایجاد می‌کند.`
+      },
+      clothing: {
+        label: `طراحی و دوخت وسایل آشپزخانه`,
+        qty: 100,
+        price: 110000,
+        baseCost: 4900000,
+        extraCost: 700000,
+        workers: 2,
+        place: `در خانه (کسب‌وکار خانگی)`,
+        note: `استفاده از پارچه‌های باکیفیت و دوخت تمیز باعث معرفی دهان‌به‌دهان محصول توسط خانواده‌ها می‌شود.`
+      }
+    };
+
+    const QUIZ_QUESTIONS = [
+      {
+        q: `پیامبر اکرم (ص) برترین جزء از هفتاد جزء عبادت را چه می‌دانند؟`,
+        options: [
+          `خرید کالاهای متنوع اینترنتی`,
+          `کسب روزی حلال`,
+          `فقط پس‌انداز کردن تمام درآمد`,
+          `تبلیغات گسترده در فضای مجازی`
+        ],
+        answer: 1,
+        explain: `در حدیث شریف کتاب الکافی آمده است: «عبادت هفتاد جزء دارد که برترین آن‌ها کسب روزی حلال است.»`
+      },
+      {
+        q: `کدام گزینه نمونهٔ یک «کسب‌وکار روستایی» در کتاب درسی است؟`,
+        options: [
+          `فروش اینترنتی بلیت قطار`,
+          `تعمیر موبایل در پاساژ`,
+          `پرورش قارچ، پرورش زنبورعسل و کشت سبزی`,
+          `طراحی نرم‌افزار رایانه‌ای`
+        ],
+        answer: 2,
+        explain: `کسب‌وکار روستایی با امکانات موجود در روستا مانند پرورش قارچ، زنبورعسل و کشت میوه و سبزی راه‌اندازی می‌شود.`
+      },
+      {
+        q: `در روش کیف‌پول‌های کاغذی برای پس‌انداز (شکل ۵-۷)، کدام چهار نام روی کیف‌پول‌ها نوشته می‌شود؟`,
+        options: [
+          `خوراک، پوشاک، سفر، ورزش`,
+          `آموزش، نیکوکاری، سرگرمی، پس‌انداز`,
+          `وام، قرض، مالیات، اجاره`,
+          `تلفن، برق، آب، رفت‌وآمد`
+        ],
+        answer: 1,
+        explain: `چهار کیف‌پول نمونهٔ کتاب برای مدیریت پول دانش‌آموزان عبارت‌اند از: آموزش، نیکوکاری، سرگرمی و پس‌انداز.`
+      },
+      {
+        q: `در بخش بازاریابی و تبلیغات چه هشداری دربارهٔ رابطهٔ کیفیت و تبلیغ داده شده است؟`,
+        options: [
+          `تبلیغ زیاد همیشه کمبود کیفیت را جبران می‌کند`,
+          `کیفیت پایین تولید و خدمات، اثر مثبت تبلیغات را از بین می‌برد`,
+          `کالاهای بسته‌بندی‌شده نیازی به کیفیت ندارند`,
+          `فقط قیمت بالا نشانهٔ کیفیت است`
+        ],
+        answer: 1,
+        explain: `اگر کیفیت تولید و خدمات پایین باشد، مشتری ناراضی می‌شود و اثر مثبت تبلیغات از بین می‌رود.`
+      },
+      {
+        q: `در طرح کسب‌وکار امین و زهرا، فرمول محاسبهٔ میزان سود ماهانه چیست؟`,
+        options: [
+          `درآمد + هزینه‌ها = میزان سود`,
+          `تعداد تولید ÷ قیمت فروش = میزان سود`,
+          `هزینه‌ها − درآمد = میزان سود (درآمد منهای هزینه‌ها)`,
+          `پس‌انداز × ۲ = میزان سود`
+        ],
+        answer: 2,
+        explain: `طبق بخش ۱۰-۷ کتاب: میزان سود برابر است با درآمد کل فروش منهای جمع هزینه‌ها.`
+      }
+    ];
+
+    // ---------- Application State ----------
+    let appState = {
+      traits: {},
+      dreamCareer: ``,
+      sectorFilter: `all`,
+      customJobs: [],
+      myIncome: 120000,
+      myBudget: {
+        savings: 20000,
+        education: 25000,
+        fun: 10000,
+        charity: 15000,
+        transport: 20000,
+        food: 15000,
+        unexpected: 15000
+      },
+      inspectItem: `کوله‌پشتی مدرسه`,
+      inspectChecks: [`price`, `material`],
+      paymentMethod: `نقدی / دستگاه کارت‌خوان`,
+      activeConcept: `installment`,
+      activeSalesFactor: `packaging`,
+      activeRoadmapStep: 0,
+      businessPreset: `boxes`,
+      bpQty: 200,
+      bpPrice: 50000,
+      bpBaseCost: 4000000,
+      bpExtraCost: 500000,
+      quizIndex: 0,
+      quizScore: 0,
+      quizAnswers: {}
+    };
+
+    // ---------- Number Formatting Helpers ----------
+    function toPersianNum(num) {
+      const n = Number(num) || 0;
+      return n.toLocaleString('fa-IR');
+    }
+
+    async function persistState() {
+      const pill = document.getElementById('save-status-pill');
+      if (pill) pill.textContent = `در حال ذخیره...`;
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.setAppState === 'function') {
+          await window.notebookAppApi.setAppState(appState);
+        }
+        if (pill) pill.textContent = `ذخیره شد`;
+      } catch (e) {
+        if (pill) pill.textContent = `آماده`;
+      }
+    }
+
+    // ---------- Navigation ----------
+    function scrollToSection(id, btn) {
+      const target = document.getElementById(id);
+      if (target) {
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+      const pills = document.querySelectorAll('.nav-pill');
+      pills.forEach(function (el) {
+        el.classList.remove('active');
+      });
+      if (btn) btn.classList.add('active');
+    }
+
+    // ---------- Section 1: Traits Mirror ----------
+    function renderTraits() {
+      const container = document.getElementById('traits-container');
+      if (!container) return;
+
+      let html = ``;
+      let haveCount = 0;
+      let growCount = 0;
+
+      TRAITS_DATA.forEach(function (trait) {
+        const status = appState.traits[trait.id] || ``;
+        if (status === `have`) haveCount++;
+        if (status === `grow`) growCount++;
+
+        html += `
+          <div class="trait-item">
+            <div>
+              <strong>${trait.title}</strong>
+              <p style="font-size: var(--label-size); color: var(--on-surface-variant); margin-top: var(--space-xs);">${trait.hint}</p>
+            </div>
+            <div class="trait-actions">
+              <button type="button" class="trait-btn ${status === 'have' ? 'active-have' : ''}" onclick="setTraitStatus('${trait.id}', 'have')">هم‌اکنون دارم</button>
+              <button type="button" class="trait-btn ${status === 'grow' ? 'active-grow' : ''}" onclick="setTraitStatus('${trait.id}', 'grow')">باید پرورش دهم</button>
+            </div>
+          </div>
+        `;
+      });
+
+      container.innerHTML = html;
+
+      const totalDone = haveCount + growCount;
+      const pct = Math.round((totalDone / TRAITS_DATA.length) * 100);
+      const progBar = document.getElementById('traits-progress-bar');
+      const progText = document.getElementById('traits-progress-text');
+      const sumText = document.getElementById('traits-summary-text');
+
+      if (progBar) progBar.style.width = `${pct}%`;
+      if (progText) progText.textContent = `${toPersianNum(totalDone)} از ${toPersianNum(TRAITS_DATA.length)}`;
+      if (sumText) {
+        if (totalDone === 0) {
+          sumText.textContent = `روی گزینه‌های بالا کلیک کن تا ویژگی‌هایت دسته‌بندی شوند.`;
+        } else {
+          sumText.textContent = `${toPersianNum(haveCount)} ویژگی مشترک با کارآفرینان داری و برای تقویت ${toPersianNum(growCount)} ویژگی برنامه‌ریزی کرده‌ای.`;
+        }
+      }
+
+      const dreamInput = document.getElementById('dream-career-input');
+      if (dreamInput && dreamInput.value !== (appState.dreamCareer || ``)) {
+        dreamInput.value = appState.dreamCareer || ``;
+      }
+    }
+
+    function setTraitStatus(id, status) {
+      if (appState.traits[id] === status) {
+        delete appState.traits[id];
+      } else {
+        appState.traits[id] = status;
+      }
+      renderTraits();
+      persistState();
+    }
+
+    function saveDreamCareer(val) {
+      appState.dreamCareer = val;
+      persistState();
+    }
+
+    // ---------- Section 2: Job Sectors ----------
+    function renderJobs() {
+      const cloud = document.getElementById('jobs-cloud');
+      if (!cloud) return;
+
+      const allJobs = INITIAL_JOBS.concat(appState.customJobs || []);
+      const filtered = allJobs.filter(function (j) {
+        return appState.sectorFilter === `all` || j.sector === appState.sectorFilter;
+      });
+
+      const sectorNames = {
+        industry: `صنعت`,
+        services: `خدمات`,
+        agriculture: `کشاورزی`
+      };
+
+      let html = ``;
+      filtered.forEach(function (job) {
+        html += `
+          <span class="job-pill sector-${job.sector}">
+            <span>${job.title}</span>
+            <span style="opacity: 0.75;">(${sectorNames[job.sector]})</span>
+          </span>
+        `;
+      });
+
+      cloud.innerHTML = html;
+    }
+
+    function filterSector(sector, btn) {
+      appState.sectorFilter = sector;
+      const buttons = document.querySelectorAll('.sector-filter-bar .chip');
+      buttons.forEach(function (b) {
+        b.classList.remove('selected');
+      });
+      if (btn) btn.classList.add('selected');
+      renderJobs();
+      persistState();
+    }
+
+    function addCustomJob() {
+      const titleInput = document.getElementById('new-job-title');
+      const sectorSelect = document.getElementById('new-job-sector');
+      const msg = document.getElementById('job-form-msg');
+      if (!titleInput || !sectorSelect) return;
+
+      const val = titleInput.value.trim();
+      if (val.length < 2) {
+        if (msg) msg.textContent = `لطفاً نام یک شغل معتبر (حداقل ۲ حرف) بنویس.`;
+        return;
+      }
+
+      if (!Array.isArray(appState.customJobs)) appState.customJobs = [];
+      appState.customJobs.push({
+        title: val,
+        sector: sectorSelect.value,
+        source: `دانش‌آموز`
+      });
+
+      titleInput.value = ``;
+      if (msg) msg.textContent = `شغل «${val}» با موفقیت به جدول اضافه شد!`;
+      renderJobs();
+      persistState();
+    }
+
+    // ---------- Section 3: Monthly Budget & Lollipop SVG ----------
+    function renderBudgetControls() {
+      const list = document.getElementById('budget-sliders-list');
+      if (!list) return;
+
+      const incSlider = document.getElementById('my-income-slider');
+      const incInput = document.getElementById('my-income-input');
+      if (incSlider) incSlider.value = appState.myIncome;
+      if (incInput) incInput.value = appState.myIncome;
+
+      let html = ``;
+      BUDGET_CATEGORIES.forEach(function (cat) {
+        const val = Number(appState.myBudget[cat.key]) || 0;
+        const maxRange = Math.max(appState.myIncome, 150000);
+        html += `
+          <div class="budget-row">
+            <label class="field-label" for="num-${cat.key}" style="color:var(--on-surface);">${cat.label}</label>
+            <input type="range" id="rng-${cat.key}" min="0" max="${maxRange}" step="5000" value="${val}" oninput="syncBudgetSlider('${cat.key}', this.value)">
+            <input type="number" id="num-${cat.key}" min="0" max="5000000" step="5000" value="${val}" oninput="syncBudgetNumber('${cat.key}', this.value)">
+          </div>
+        `;
+      });
+
+      list.innerHTML = html;
+      updateBudgetOutputs();
+    }
+
+    function syncIncomeSlider(val) {
+      appState.myIncome = Number(val) || 0;
+      const numEl = document.getElementById('my-income-input');
+      if (numEl) numEl.value = appState.myIncome;
+      renderBudgetControls();
+      persistState();
+    }
+
+    function syncIncomeNumber(val) {
+      appState.myIncome = Math.max(0, Number(val) || 0);
+      const rngEl = document.getElementById('my-income-slider');
+      if (rngEl) rngEl.value = Math.min(appState.myIncome, Number(rngEl.max));
+      renderBudgetControls();
+      persistState();
+    }
+
+    function syncBudgetSlider(key, val) {
+      appState.myBudget[key] = Number(val) || 0;
+      const numEl = document.getElementById(`num-${key}`);
+      if (numEl) numEl.value = appState.myBudget[key];
+      updateBudgetOutputs();
+      persistState();
+    }
+
+    function syncBudgetNumber(key, val) {
+      appState.myBudget[key] = Math.max(0, Number(val) || 0);
+      const rngEl = document.getElementById(`rng-${key}`);
+      if (rngEl) rngEl.value = Math.min(appState.myBudget[key], Number(rngEl.max));
+      updateBudgetOutputs();
+      persistState();
+    }
+
+    function loadBudgetPreset(preset) {
+      if (preset === `amin`) {
+        appState.myIncome = 100000;
+        BUDGET_CATEGORIES.forEach(function (c) { appState.myBudget[c.key] = c.amin; });
+      } else if (preset === `zahra`) {
+        appState.myIncome = 120000;
+        BUDGET_CATEGORIES.forEach(function (c) { appState.myBudget[c.key] = c.zahra; });
+      } else {
+        appState.myIncome = 150000;
+        appState.myBudget = {
+          savings: 45000,
+          education: 30000,
+          fun: 15000,
+          charity: 15000,
+          transport: 20000,
+          food: 15000,
+          unexpected: 10000
+        };
+      }
+      renderBudgetControls();
+      persistState();
+    }
+
+    function updateBudgetOutputs() {
+      let allocated = 0;
+      BUDGET_CATEGORIES.forEach(function (c) {
+        allocated += Number(appState.myBudget[c.key]) || 0;
+      });
+      const balance = appState.myIncome - allocated;
+      const savingsVal = Number(appState.myBudget.savings) || 0;
+      const savingsPct = appState.myIncome > 0 ? Math.round((savingsVal / appState.myIncome) * 100) : 0;
+
+      const kpiInc = document.getElementById('kpi-income');
+      const kpiAll = document.getElementById('kpi-allocated');
+      const kpiPct = document.getElementById('kpi-savings-pct');
+      const kpiBal = document.getElementById('kpi-balance');
+
+      if (kpiInc) kpiInc.textContent = toPersianNum(appState.myIncome);
+      if (kpiAll) kpiAll.textContent = toPersianNum(allocated);
+      if (kpiPct) kpiPct.textContent = `${toPersianNum(savingsPct)}٪`;
+      if (kpiBal) {
+        kpiBal.textContent = balance >= 0 ? toPersianNum(balance) : `کسری ${toPersianNum(Math.abs(balance))}`;
+        kpiBal.className = `kpi-value tabular ${balance < 0 ? 'error' : balance === 0 ? 'positive' : ''}`;
+      }
+
+      renderBudgetTable();
+      renderBudgetLollipopChart();
+    }
+
+    function renderBudgetTable() {
+      const tbody = document.getElementById('budget-table-body');
+      if (!tbody) return;
+
+      const b = appState.myBudget;
+      tbody.innerHTML = `
+        <tr>
+          <td><strong>امین</strong></td>
+          <td>${toPersianNum(100000)}</td>
+          <td>${toPersianNum(10000)}</td>
+          <td>${toPersianNum(20000)}</td>
+          <td>${toPersianNum(10000)}</td>
+          <td>${toPersianNum(15000)}</td>
+          <td>${toPersianNum(20000)}</td>
+          <td>${toPersianNum(15000)}</td>
+          <td>${toPersianNum(10000)}</td>
+        </tr>
+        <tr>
+          <td><strong>زهرا</strong></td>
+          <td>${toPersianNum(120000)}</td>
+          <td>${toPersianNum(20000)}</td>
+          <td>${toPersianNum(25000)}</td>
+          <td>${toPersianNum(10000)}</td>
+          <td>${toPersianNum(15000)}</td>
+          <td>${toPersianNum(20000)}</td>
+          <td>${toPersianNum(15000)}</td>
+          <td>${toPersianNum(15000)}</td>
+        </tr>
+        <tr style="background: var(--primary-container);">
+          <td><strong>برنامهٔ من</strong></td>
+          <td><strong>${toPersianNum(appState.myIncome)}</strong></td>
+          <td><strong>${toPersianNum(b.savings)}</strong></td>
+          <td>${toPersianNum(b.education)}</td>
+          <td>${toPersianNum(b.fun)}</td>
+          <td>${toPersianNum(b.charity)}</td>
+          <td>${toPersianNum(b.transport)}</td>
+          <td>${toPersianNum(b.food)}</td>
+          <td>${toPersianNum(b.unexpected)}</td>
+        </tr>
+      `;
+    }
+
+    function renderBudgetLollipopChart() {
+      const svg = document.getElementById('budget-lollipop-svg');
+      if (!svg) return;
+
+      let maxVal = 30000;
+      BUDGET_CATEGORIES.forEach(function (c) {
+        const myV = Number(appState.myBudget[c.key]) || 0;
+        if (myV > maxVal) maxVal = myV;
+        if (c.zahra > maxVal) maxVal = c.zahra;
+      });
+
+      const chartLeft = 40;
+      const chartRight = 510;
+      const chartTop = 26;
+      const chartBottom = 216;
+      const chartHeight = chartBottom - chartTop;
+      const groupWidth = (chartRight - chartLeft) / BUDGET_CATEGORIES.length;
+
+      let content = `
+        <line x1="${chartLeft}" y1="${chartBottom}" x2="${chartRight}" y2="${chartBottom}" stroke="var(--outline-variant)" stroke-width="2" />
+        <line x1="${chartLeft}" y1="${chartTop + chartHeight * 0.5}" x2="${chartRight}" y2="${chartTop + chartHeight * 0.5}" stroke="var(--outline-variant)" stroke-width="1.5" stroke-dasharray="5 5" />
+      `;
+
+      BUDGET_CATEGORIES.forEach(function (cat, idx) {
+        const cx = chartLeft + idx * groupWidth + groupWidth * 0.5;
+        const myV = Number(appState.myBudget[cat.key]) || 0;
+
+        const hAmin = Math.max(4, (cat.amin / maxVal) * chartHeight);
+        const hZahra = Math.max(4, (cat.zahra / maxVal) * chartHeight);
+        const hMy = Math.max(4, (myV / maxVal) * chartHeight);
+
+        const yAmin = chartBottom - hAmin;
+        const yZahra = chartBottom - hZahra;
+        const yMy = chartBottom - hMy;
+
+        content += `
+          <!-- Amin (context) -->
+          <line x1="${cx - 12}" y1="${chartBottom}" x2="${cx - 12}" y2="${yAmin}" stroke="var(--data-context)" stroke-width="6" stroke-linecap="round" />
+          <circle cx="${cx - 12}" cy="${yAmin}" r="4.5" fill="var(--data-context)" />
+
+          <!-- Zahra (grape) -->
+          <line x1="${cx}" y1="${chartBottom}" x2="${cx}" y2="${yZahra}" stroke="var(--data-2)" stroke-width="6" stroke-linecap="round" />
+          <circle cx="${cx}" cy="${yZahra}" r="4.5" fill="var(--data-2)" />
+
+          <!-- My Plan (hot pink) -->
+          <line x1="${cx + 12}" y1="${chartBottom}" x2="${cx + 12}" y2="${yMy}" stroke="var(--data-1)" stroke-width="7" stroke-linecap="round" />
+          <circle cx="${cx + 12}" cy="${yMy}" r="5.5" fill="var(--data-1)" />
+
+          <!-- Category label -->
+          <text x="${cx}" y="${chartBottom + 24}" text-anchor="middle" fill="var(--on-surface)" font-size="11" font-weight="700">${cat.label}</text>
+        `;
+      });
+
+      svg.innerHTML = content;
+    }
+
+    // ---------- Section 4: Smart Shopping & Commerce Concepts ----------
+    function renderInspectTool() {
+      const sel = document.getElementById('inspect-item-select');
+      if (sel) sel.value = appState.inspectItem;
+
+      const listEl = document.getElementById('inspect-checklist');
+      if (listEl) {
+        let html = ``;
+        INSPECT_CHECKS.forEach(function (chk) {
+          const isChecked = (appState.inspectChecks || []).indexOf(chk.id) !== -1;
+          html += `
+            <button type="button" class="check-pill ${isChecked ? 'checked' : ''}" onclick="toggleInspectCheck('${chk.id}')">
+              <span>${chk.label}</span>
+              <span style="font-size: var(--label-size);">${isChecked ? 'بررسی شد' : 'بررسی کن'}</span>
+            </button>
+          `;
+        });
+        listEl.innerHTML = html;
+      }
+
+      const cashBtn = document.getElementById('pay-cash-btn');
+      const onlineBtn = document.getElementById('pay-online-btn');
+      if (cashBtn && onlineBtn) {
+        const isOnline = appState.paymentMethod.indexOf('اینترنتی') !== -1;
+        cashBtn.className = `chip ${!isOnline ? 'selected' : ''}`;
+        onlineBtn.className = `chip ${isOnline ? 'selected' : ''}`;
+      }
+
+      const resBox = document.getElementById('inspect-result-box');
+      if (resBox) {
+        const count = (appState.inspectChecks || []).length;
+        if (count === INSPECT_CHECKS.length) {
+          resBox.className = `feedback-box positive`;
+          resBox.textContent = `عالی! برای خرید «${appState.inspectItem}» هر ۵ معیار کیفیت و استاندارد را بررسی کردی و روش پرداخت (${appState.paymentMethod}) هم مشخص است.`;
+        } else {
+          resBox.className = `feedback-box`;
+          resBox.textContent = `تا اینجا ${toPersianNum(count)} مورد از ۵ مورد را برای «${appState.inspectItem}» بررسی کرده‌ای. تمام معیارها را قبل از خرید تیک بزن تا از مصرف بی‌رویه و خرید اشتباه جلوگیری شود.`;
+        }
+      }
+    }
+
+    function updateInspectItem() {
+      const sel = document.getElementById('inspect-item-select');
+      if (!sel) return;
+      appState.inspectItem = sel.value;
+      renderInspectTool();
+      persistState();
+    }
+
+    function toggleInspectCheck(id) {
+      if (!Array.isArray(appState.inspectChecks)) appState.inspectChecks = [];
+      const idx = appState.inspectChecks.indexOf(id);
+      if (idx === -1) {
+        appState.inspectChecks.push(id);
+      } else {
+        appState.inspectChecks.splice(idx, 1);
+      }
+      renderInspectTool();
+      persistState();
+    }
+
+    function setPaymentMethod(method) {
+      appState.paymentMethod = method;
+      renderInspectTool();
+      persistState();
+    }
+
+    function renderCommerceConcepts() {
+      const bar = document.getElementById('commerce-concepts-bar');
+      const detail = document.getElementById('commerce-concept-detail');
+      if (!bar || !detail) return;
+
+      let html = ``;
+      let activeObj = COMMERCE_CONCEPTS[0];
+      COMMERCE_CONCEPTS.forEach(function (c) {
+        const active = c.id === appState.activeConcept;
+        if (active) activeObj = c;
+        html += `<button type="button" class="chip ${active ? 'selected-grape' : ''}" onclick="selectCommerceConcept('${c.id}')">${c.title}</button>`;
+      });
+
+      bar.innerHTML = html;
+      detail.innerHTML = `<strong>${activeObj.title}:</strong> ${activeObj.desc}`;
+    }
+
+    function selectCommerceConcept(id) {
+      appState.activeConcept = id;
+      renderCommerceConcepts();
+      persistState();
+    }
+
+    // ---------- Section 5: Sales Factors ----------
+    function renderSalesFactors() {
+      const grid = document.getElementById('sales-factors-grid');
+      const detail = document.getElementById('sales-factor-detail');
+      if (!grid || !detail) return;
+
+      let html = ``;
+      let activeFactor = SALES_FACTORS[0];
+      SALES_FACTORS.forEach(function (f, i) {
+        const isActive = f.id === appState.activeSalesFactor;
+        if (isActive) activeFactor = f;
+        html += `
+          <button type="button" class="factor-btn ${isActive ? 'active' : ''}" onclick="selectSalesFactor('${f.id}')">
+            <span style="font-size: var(--label-size); opacity: 0.8;">عامل ${toPersianNum(i + 1)}</span>
+            <span>${f.title}</span>
+          </button>
+        `;
+      });
+
+      grid.innerHTML = html;
+      detail.innerHTML = `<strong>${activeFactor.title}:</strong> ${activeFactor.detail}`;
+    }
+
+    function selectSalesFactor(id) {
+      appState.activeSalesFactor = id;
+      renderSalesFactors();
+      persistState();
+    }
+
+    // ---------- Section 6: Roadmap & Business Plan Simulator ----------
+    function renderRoadmap() {
+      const container = document.getElementById('roadmap-steps');
+      const detail = document.getElementById('roadmap-detail');
+      if (!container || !detail) return;
+
+      let html = ``;
+      const activeIdx = Math.min(Math.max(Number(appState.activeRoadmapStep) || 0, 0), ROADMAP_STEPS.length - 1);
+
+      ROADMAP_STEPS.forEach(function (s, idx) {
+        const isActive = idx === activeIdx;
+        html += `
+          <button type="button" class="step-node ${isActive ? 'active' : ''}" onclick="selectRoadmapStep(${idx})">
+            <span class="step-num">${s.num}</span>
+            <strong style="font-size: var(--label-size);">${s.title}</strong>
+          </button>
+        `;
+      });
+
+      container.innerHTML = html;
+      const cur = ROADMAP_STEPS[activeIdx];
+      detail.innerHTML = `<strong>گام ${cur.num} — ${cur.title}:</strong> ${cur.desc}`;
+    }
+
+    function selectRoadmapStep(idx) {
+      appState.activeRoadmapStep = idx;
+      renderRoadmap();
+      persistState();
+    }
+
+    function syncQtySlider(val) {
+      appState.bpQty = Number(val) || 0;
+      const el = document.getElementById('bp-qty-num');
+      if (el) el.value = appState.bpQty;
+      updateBusinessPlanOutputs();
+      persistState();
+    }
+
+    function syncQtyNumber(val) {
+      appState.bpQty = Math.max(0, Number(val) || 0);
+      const el = document.getElementById('bp-qty-slider');
+      if (el) el.value = Math.min(appState.bpQty, Number(el.max));
+      updateBusinessPlanOutputs();
+      persistState();
+    }
+
+    function syncPriceSlider(val) {
+      appState.bpPrice = Number(val) || 0;
+      const el = document.getElementById('bp-price-num');
+      if (el) el.value = appState.bpPrice;
+      updateBusinessPlanOutputs();
+      persistState();
+    }
+
+    function syncPriceNumber(val) {
+      appState.bpPrice = Math.max(0, Number(val) || 0);
+      const el = document.getElementById('bp-price-slider');
+      if (el) el.value = Math.min(appState.bpPrice, Number(el.max));
+      updateBusinessPlanOutputs();
+      persistState();
+    }
+
+    function syncBaseCostSlider(val) {
+      appState.bpBaseCost = Number(val) || 0;
+      const el = document.getElementById('bp-basecost-num');
+      if (el) el.value = appState.bpBaseCost;
+      updateBusinessPlanOutputs();
+      persistState();
+    }
+
+    function syncBaseCostNumber(val) {
+      appState.bpBaseCost = Math.max(0, Number(val) || 0);
+      const el = document.getElementById('bp-basecost-slider');
+      if (el) el.value = Math.min(appState.bpBaseCost, Number(el.max));
+      updateBusinessPlanOutputs();
+      persistState();
+    }
+
+    function syncExtraCostSlider(val) {
+      appState.bpExtraCost = Number(val) || 0;
+      const el = document.getElementById('bp-extracost-num');
+      if (el) el.value = appState.bpExtraCost;
+      updateBusinessPlanOutputs();
+      persistState();
+    }
+
+    function syncExtraCostNumber(val) {
+      appState.bpExtraCost = Math.max(0, Number(val) || 0);
+      const el = document.getElementById('bp-extracost-slider');
+      if (el) el.value = Math.min(appState.bpExtraCost, Number(el.max));
+      updateBusinessPlanOutputs();
+      persistState();
+    }
+
+    function applyBusinessPreset(key) {
+      const p = BUSINESS_PRESETS[key];
+      if (!p) return;
+      appState.businessPreset = key;
+      appState.bpQty = p.qty;
+      appState.bpPrice = p.price;
+      appState.bpBaseCost = p.baseCost;
+      appState.bpExtraCost = p.extraCost;
+      syncBusinessPlanInputs();
+      updateBusinessPlanOutputs();
+      persistState();
+    }
+
+    function syncBusinessPlanInputs() {
+      const sel = document.getElementById('business-idea-select');
+      if (sel) sel.value = appState.businessPreset;
+
+      const pairs = [
+        ['bp-qty-slider', 'bp-qty-num', appState.bpQty],
+        ['bp-price-slider', 'bp-price-num', appState.bpPrice],
+        ['bp-basecost-slider', 'bp-basecost-num', appState.bpBaseCost],
+        ['bp-extracost-slider', 'bp-extracost-num', appState.bpExtraCost]
+      ];
+      pairs.forEach(function (pair) {
+        const s = document.getElementById(pair[0]);
+        const n = document.getElementById(pair[1]);
+        if (s) s.value = Math.min(pair[2], Number(s.max));
+        if (n) n.value = pair[2];
+      });
+    }
+
+    function updateBusinessPlanOutputs() {
+      const revenue = appState.bpQty * appState.bpPrice;
+      const totalCost = appState.bpBaseCost + appState.bpExtraCost;
+      const profit = revenue - totalCost;
+      const margin = revenue > 0 ? Math.round((profit / revenue) * 100) : 0;
+      const preset = BUSINESS_PRESETS[appState.businessPreset] || BUSINESS_PRESETS.boxes;
+
+      const revEl = document.getElementById('bp-revenue');
+      const costEl = document.getElementById('bp-total-cost');
+      const profEl = document.getElementById('bp-profit');
+      const metaEl = document.getElementById('bp-margin-meta');
+      const storyEl = document.getElementById('bp-story-box');
+
+      if (revEl) revEl.textContent = `${toPersianNum(revenue)} ریال`;
+      if (costEl) costEl.textContent = `${toPersianNum(totalCost)} ریال`;
+      if (profEl) {
+        profEl.textContent = profit >= 0 ? `${toPersianNum(profit)} ریال` : `زیان ${toPersianNum(Math.abs(profit))} ریال`;
+        profEl.className = `kpi-value tabular ${profit >= 0 ? 'positive' : 'error'}`;
+      }
+      if (metaEl) metaEl.textContent = `${toPersianNum(margin)}٪ • ${toPersianNum(preset.workers)} نفر`;
+
+      if (storyEl) {
+        storyEl.className = `feedback-box ${profit >= 0 ? 'positive' : 'warning'}`;
+        storyEl.innerHTML = `
+          <strong>${preset.label}</strong> — محل اجرا: ${preset.place}.<br>
+          ${preset.note}
+        `;
+      }
+
+      renderBusinessPlanSvg(revenue, totalCost, profit);
+    }
+
+    function renderBusinessPlanSvg(revenue, totalCost, profit) {
+      const svg = document.getElementById('bp-bar-svg');
+      if (!svg) return;
+
+      const maxScale = Math.max(revenue, totalCost, 1);
+      const trackW = 420;
+      const costW = Math.max(8, Math.round((totalCost / maxScale) * trackW));
+      const profitW = profit > 0 ? Math.max(8, Math.round((profit / maxScale) * trackW)) : 0;
+      const revW = Math.max(8, Math.round((revenue / maxScale) * trackW));
+
+      svg.innerHTML = `
+        <text x="440" y="22" text-anchor="end" fill="var(--on-surface)" font-size="12" font-weight="700">درآمد کل فروش</text>
+        <rect x="20" y="30" width="${trackW}" height="14" rx="7" fill="var(--surface-container-high)" />
+        <rect x="${20 + (trackW - revW)}" y="30" width="${revW}" height="14" rx="7" fill="var(--primary)" />
+
+        <text x="440" y="64" text-anchor="end" fill="var(--on-surface)" font-size="12" font-weight="700">جمع هزینه‌ها در برابر سود خالص</text>
+        <rect x="20" y="72" width="${trackW}" height="18" rx="9" fill="var(--surface-container-high)" />
+        <rect x="${20 + (trackW - costW)}" y="72" width="${costW}" height="18" rx="9" fill="var(--secondary)" />
+        ${profitW > 0 ? `<rect x="${Math.max(20, 20 + (trackW - costW - profitW))}" y="72" width="${Math.min(profitW, trackW - costW)}" height="18" rx="9" fill="var(--tertiary)" />` : ''}
+        <text x="440" y="105" text-anchor="end" fill="var(--on-surface-variant)" font-size="11" font-weight="700">بنفش: هزینه‌ها | آبی فیروزه‌ای: سود خالص</text>
+      `;
+    }
+
+    // ---------- Section 7: Quiz ----------
+    function renderQuiz() {
+      const body = document.getElementById('quiz-card-body');
+      const badge = document.getElementById('quiz-progress-badge');
+      const scoreEl = document.getElementById('quiz-score-num');
+      const progBar = document.getElementById('quiz-progress-bar');
+      if (!body) return;
+
+      const idx = Math.min(Math.max(Number(appState.quizIndex) || 0, 0), QUIZ_QUESTIONS.length - 1);
+      const qObj = QUIZ_QUESTIONS[idx];
+      const chosen = appState.quizAnswers[idx];
+      const hasAnswered = typeof chosen === 'number';
+
+      let totalCorrect = 0;
+      QUIZ_QUESTIONS.forEach(function (q, i) {
+        if (appState.quizAnswers[i] === q.answer) totalCorrect++;
+      });
+      appState.quizScore = totalCorrect;
+
+      if (badge) badge.textContent = `پرسش ${toPersianNum(idx + 1)} از ${toPersianNum(QUIZ_QUESTIONS.length)}`;
+      if (scoreEl) scoreEl.textContent = toPersianNum(totalCorrect);
+      if (progBar) progBar.style.width = `${Math.round(((idx + 1) / QUIZ_QUESTIONS.length) * 100)}%`;
+
+      let optionsHtml = ``;
+      qObj.options.forEach(function (opt, optIdx) {
+        let cls = `quiz-option`;
+        if (hasAnswered) {
+          if (optIdx === qObj.answer) cls += ` correct`;
+          else if (optIdx === chosen) cls += ` wrong`;
+        }
+        optionsHtml += `
+          <button type="button" class="${cls}" ${hasAnswered ? 'disabled' : ''} onclick="answerQuiz(${idx}, ${optIdx})">
+            <span>${opt}</span>
+            <span>${hasAnswered && optIdx === qObj.answer ? 'درست' : hasAnswered && optIdx === chosen ? 'نادرست' : ''}</span>
+          </button>
+        `;
+      });
+
+      const allDone = Object.keys(appState.quizAnswers).length === QUIZ_QUESTIONS.length;
+
+      body.innerHTML = `
+        <h3>${qObj.q}</h3>
+        <div class="quiz-options">${optionsHtml}</div>
+        ${hasAnswered ? `
+          <div class="feedback-box ${chosen === qObj.answer ? 'positive' : 'warning'}">
+            <strong>${chosen === qObj.answer ? 'آفرین، درست است!' : 'دوباره مرور کن:'}</strong> ${qObj.explain}
+          </div>
+        ` : ``}
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:var(--space-sm); margin-top: var(--space-lg);">
+          <button type="button" class="btn btn-ghost" ${idx === 0 ? 'disabled' : ''} onclick="moveQuiz(${idx - 1})">پرسش قبلی</button>
+          ${idx < QUIZ_QUESTIONS.length - 1
+            ? `<button type="button" class="btn btn-primary" onclick="moveQuiz(${idx + 1})">پرسش بعدی</button>`
+            : `<span class="kicker ${allDone ? 'sky' : 'pink'}" style="margin-bottom:0;">${allDone ? `پایان آزمونک! امتیاز نهایی تو: ${toPersianNum(totalCorrect)} از ${toPersianNum(QUIZ_QUESTIONS.length)}` : `به همهٔ پرسش‌ها پاسخ بده تا نتیجهٔ کامل نمایش داده شود`}</span>`
+          }
+        </div>
+      `;
+    }
+
+    function answerQuiz(qIdx, optIdx) {
+      appState.quizAnswers[qIdx] = optIdx;
+      renderQuiz();
+      persistState();
+    }
+
+    function moveQuiz(nextIdx) {
+      appState.quizIndex = nextIdx;
+      renderQuiz();
+      persistState();
+    }
+
+    function resetQuiz(btn) {
+      if (btn && btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `مطمئنی؟ دوباره کلیک کن`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = 'false';
+        btn.textContent = `شروع دوباره`;
+      }
+      appState.quizIndex = 0;
+      appState.quizScore = 0;
+      appState.quizAnswers = {};
+      renderQuiz();
+      persistState();
+    }
+
+    function resetAllWork(btn) {
+      if (btn && btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `تأیید پاک‌سازی کل تمرین‌ها`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = 'false';
+        btn.textContent = `پاک کردن تمرین‌های من`;
+      }
+      appState.traits = {};
+      appState.dreamCareer = ``;
+      appState.customJobs = [];
+      appState.inspectChecks = [`price`, `material`];
+      appState.quizIndex = 0;
+      appState.quizScore = 0;
+      appState.quizAnswers = {};
+      loadBudgetPreset('zahra');
+      applyBusinessPreset('boxes');
+      renderAll();
+      persistState();
+    }
+
+    // ---------- Scroll Reveal Observer ----------
+    function setupRevealObserver() {
+      const els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(function (el) { el.classList.add('visible'); });
+        return;
+      }
+      const obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      els.forEach(function (el) { obs.observe(el); });
+    }
+
+    // ---------- Render & Boot ----------
+    function renderAll() {
+      renderTraits();
+      renderJobs();
+      renderBudgetControls();
+      renderInspectTool();
+      renderCommerceConcepts();
+      renderSalesFactors();
+      renderRoadmap();
+      syncBusinessPlanInputs();
+      updateBusinessPlanOutputs();
+      renderQuiz();
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+    }
+
+    async function initApp() {
+      try {
+        if (window.notebookAppApi && typeof window.notebookAppApi.getAppState === 'function') {
+          const saved = await window.notebookAppApi.getAppState();
+          if (saved && typeof saved === 'object') {
+            appState = Object.assign({}, appState, saved);
+          }
+        }
+      } catch (e) {
+        // Fallback silently to default state
+      }
+
+      renderAll();
+      setupRevealObserver();
+
+      if (window.notebookAppApi && typeof window.notebookAppApi.notifyAppReady === 'function') {
+        window.notebookAppApi.notifyAppReady();
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
