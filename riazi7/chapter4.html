@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#ea580c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>فصل ۴: هندسه و استدلال | بانک نمونه سوالات ریاضی هفتم</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-ch4">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-link" href="index.html">
+        <div class="brand-icon">∑</div>
+        <div class="brand-titles">
+          <div class="brand-title">فصل ۴ • هندسه و استدلال</div>
+          <div class="brand-sub">۱۲ نمونه سوال امتحانی با پاسخ تشریحی</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btn-font-minus" title="کوچک کردن متن" aria-label="کوچک کردن متن">A−</button>
+        <button class="icon-btn" id="btn-font-plus" title="بزرگ کردن متن" aria-label="بزرگ کردن متن">A+</button>
+        <button class="icon-btn" id="btn-theme" title="تغییر تم شب و روز" aria-label="تغییر تم">🌙</button>
+        <button class="icon-btn" id="btn-fullscreen" title="نمایش تمام‌صفحه">⛶ تمام‌صفحه</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<section class="hero">
+  <div class="hero-badge">📕 فصل چهارم • ریاضی پایه هفتم</div>
+  <h1>هندسه و استدلال</h1>
+  <p>۱۲ نمونه سوال امتحانی همراه با اشکال هندسی دقیق شامل روابط پاره‌خط‌ها، زاویه‌ها، چندضلعی‌ها، تبدیلات هندسی و هم‌نهشتی.</p>
+</section>
+
+    <section class="progress-card">
+      <div class="progress-row">
+        <span>میزان تسلط شما در این بخش</span>
+        <span id="page-progress-text">۰٪ تسلط</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="page-progress-fill"></div>
+      </div>
+      <div class="progress-sub" id="page-progress-sub">
+        <span>بلد بودم: <b>۰</b></span>
+        <span>نیاز به مرور: <b>۰</b></span>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="filter-pills">
+        <button type="button" class="pill-btn active" data-filter="all">همه سوالات</button>
+        <button type="button" class="pill-btn" data-filter="review">نیاز به مرور 🔁</button>
+        <button type="button" class="pill-btn" data-filter="unseen">بررسی‌نشده</button>
+        <button type="button" class="pill-btn" data-filter="known">بلد بودم ✅</button>
+      </div>
+      <div class="bulk-actions">
+        <button type="button" class="btn btn-outline" id="btn-open-all">باز کردن پاسخ‌ها</button>
+        <button type="button" class="btn btn-outline" id="btn-close-all">بستن همه</button>
+      </div>
+    </div>
+    <div class="empty-filter" id="empty-filter">هیچ سوالی در این فیلتر وجود ندارد! فیلتر دیگری انتخاب کنید.</div>
+    
+
+    <article class="q-card" data-qid="ch4-1">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۱</span>
+          <span class="q-topic">خط، نیم‌خط و شمارش آن‌ها</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱/۲۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>به سوالات کوتاه زیر پاسخ دهید:</p><ul class='sub-parts'><li><b>الف)</b> از یک نقطه چند خط راست می‌گذرد؟ از دو نقطه مشخص چند خط راست می‌گذرد؟</li><li><b>ب)</b> اگر روی یک خط راست <b>۷ نقطه</b> قرار دهیم، چند <b>نیم‌خط</b> تشکیل می‌شود که سر آن‌ها روی این نقاط باشد؟</li></ul>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>از هر نقطه روی یک خط راست، دقیقاً ۲ نیم‌خط (یکی به سمت راست و یکی به سمت چپ) جدا می‌شود!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) از یک نقطه <b>بی‌شمار</b> خط راست می‌گذرد؛ اما از دو نقطه مشخص <b>فقط یک</b> خط راست می‌گذرد.</li>
+<li>ب) هر نقطه روی خط، سرِ ۲ نیم‌خط است؛ پس برای ۷ نقطه داریم: <span class='math'>7 × 2 = 14</span> نیم‌خط.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) بی‌شمار / یک خط &nbsp;|&nbsp; ب) ۱۴ نیم‌خط</div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> تعداد نیم‌خط‌ها روی خط دارای n نقطه همیشه برابر <span class='math'>2n</span> است.</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-2">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۲</span>
+          <span class="q-topic">روابط بین پاره‌خط‌ها و نقطه وسط</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>در شکل زیر نقطه <b>C</b> وسط پاره‌خط <span class="seg">AB</span>، نقطه <b>D</b> وسط پاره‌خط <span class="seg">AC</span> و نقطه <b>E</b> وسط پاره‌خط <span class="seg">AD</span> است.</p>
+<div class="diagram-box">
+  <svg viewBox="0 0 340 75" width="325" role="img" aria-label="نقاط A, E, D, C, B روی یک پاره‌خط">
+    <line x1="25" y1="40" x2="315" y2="40" stroke="#ea580c" stroke-width="3"/>
+    <circle cx="25" cy="40" r="4.5" fill="#1e293b"/><text x="25" y="25" text-anchor="middle" font-size="13" font-weight="900" fill="var(--svg-text)">A</text>
+    <circle cx="61" cy="40" r="4.5" fill="#ea580c"/><text x="61" y="25" text-anchor="middle" font-size="13" font-weight="900" fill="#ea580c">E</text>
+    <circle cx="97.5" cy="40" r="4.5" fill="#ea580c"/><text x="97.5" y="25" text-anchor="middle" font-size="13" font-weight="900" fill="#ea580c">D</text>
+    <circle cx="170" cy="40" r="4.5" fill="#ea580c"/><text x="170" y="25" text-anchor="middle" font-size="13" font-weight="900" fill="#ea580c">C</text>
+    <circle cx="315" cy="40" r="4.5" fill="#1e293b"/><text x="315" y="25" text-anchor="middle" font-size="13" font-weight="900" fill="var(--svg-text)">B</text>
+    <text x="170" y="65" text-anchor="middle" font-size="11" font-weight="700" fill="var(--text-muted)">C وسط AB ، D وسط AC و E وسط AD است</text>
+  </svg>
+</div><ul class='sub-parts'><li><b>الف)</b> طول <span class="seg">AB</span> چند برابر طول <span class="seg">AE</span> است؟</li><li><b>ب)</b> اگر <span class="seg">AB</span> برابر <b>۲۴ سانتی‌متر</b> باشد، طول پاره‌خط <span class="seg">EB</span> چقدر است؟</li></ul>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>از بزرگ به کوچک نصف کن! نصف ۲۴ می‌شود ۱۲، نصف ۱۲ می‌شود ۶ و نصف ۶ می‌شود ۳.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>چون هر بار پاره‌خط نصف شده است، داریم: <span class="seg">AB</span> = ۲ <span class="seg">AC</span> = ۴ <span class="seg">AD</span> = ۸ <span class="seg">AE</span>.</li>
+<li>الف) پس طول <span class="seg">AB</span> برابر <b>۸ برابر</b> <span class="seg">AE</span> است.</li>
+<li>ب) اگر <span class="seg">AB</span> = ۲۴ باشد، آنگاه <span class="seg">AE</span> = <span class='math'>24 ÷ 8 = 3</span> سانتی‌متر.</li>
+<li>بنابراین طول <span class="seg">EB</span> = <span class="seg">AB</span> − <span class="seg">AE</span> = <span class='math'>24 - 3 = 21</span> سانتی‌متر.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) ۸ برابر &nbsp;|&nbsp; ب) ۲۱ سانتی‌متر</div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> دقت کنید سوال در قسمت (ب) طول EB را خواسته نه AE! همیشه نام دو سر پاره‌خط را با دقت بخوانید.</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-3">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۳</span>
+          <span class="q-topic">نامساوی مثلث و استدلال</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p><b>الف)</b> آیا می‌توان مثلثی با اضلاع <b>۴، ۵ و ۱۰ سانتی‌متر</b> رسم کرد؟ چرا؟</p><p><b>ب)</b> اگر بدانیم <span class='math'><span class="seg">AB</span> = <span class="seg">CD</span></span> و <span class='math'><span class="seg">CD</span> &lt; <span class="seg">EF</span></span>، چه رابطه‌ای بین <span class="seg">AB</span> و <span class="seg">EF</span> نتیجه می‌گیرید؟</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>در هر مثلث، مجموع طول هر دو ضلع باید از ضلع سوم «بیشتر» باشد!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) خیر؛ چون مجموع دو ضلع کوچک‌تر یعنی <span class='math'>4 + 5 = 9</span> از ضلع سوم (۱۰) کمتر است (<span class='math'>9 &lt; 10</span>) و شرط مثلث برقرار نیست.</li>
+<li>ب) با جایگزینی <span class="seg">AB</span> به جای <span class="seg">CD</span> نتیجه می‌گیریم: <span class='math'><span class="seg">AB</span> &lt; <span class="seg">EF</span></span>.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) خیر، چون <span class='math'>4 + 5 &lt; 10</span> &nbsp;|&nbsp; ب) <span class='math'><span class="seg">AB</span> &lt; <span class="seg">EF</span></span></div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> در سوالات استدلالی هندسه، نوشتن دلیل ریاضی کوتاه بخش اصلی نمره است.</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-4">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۴</span>
+          <span class="q-topic">زاویه‌های متمم و مکمل</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>دو زاویه <b>مکمل</b> یکدیگرند و اندازه یکی از آن‌ها <b>۴ برابر</b> دیگری است. اندازه هر دو زاویه را به دست آورید.</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>مجموع دو زاویه مکمل ۱۸۰ درجه است. زاویه کوچک‌تر را <span class='math'>x</span> و بزرگ‌تر را <span class='math'>4x</span> بگیر و معادله بساز!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>زاویه کوچک‌تر = <span class='math'>x</span> و زاویه بزرگ‌تر = <span class='math'>4x</span></li>
+<li>چون مکمل‌اند مجموعشان ۱۸۰ درجه است: <span class='math'>x + 4x = 180° ⇒ 5x = 180°</span></li>
+<li>حل معادله: <span class='math'>x = 180° ÷ 5 = 36°</span></li>
+<li>زاویه دوم: <span class='math'>4 × 36° = 144°</span> (بررسی: <span class='math'>36 + 144 = 180</span>).</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: ۳۶ درجه و ۱۴۴ درجه</div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> یادتان نرود: متمم یعنی مجموع ۹۰ درجه، و مکمل یعنی مجموع ۱۸۰ درجه!</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-5">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۵</span>
+          <span class="q-topic">محاسبه زاویه‌های مجهول در شکل</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>در شکل زیر، دو خط یکدیگر را قطع کرده‌اند و نیم‌خط سبز بر خط قرمز عمود است. اندازه زاویه‌های <span class='math'>x</span> ، <span class='math'>y</span> و <span class='math'>z</span> را با ذکر دلیل پیدا کنید:</p>
+<div class="diagram-box">
+  <svg viewBox="0 0 300 185" width="285" role="img" aria-label="دو خط متقاطع و نیم‌خط عمود">
+    <!-- خط افقی -->
+    <line x1="20" y1="105" x2="280" y2="105" stroke="#dc2626" stroke-width="2.5"/>
+    <!-- خط مایل (زاویه 55 درجه) -->
+    <line x1="78" y1="22" x2="222" y2="175" stroke="#2563eb" stroke-width="2.5"/>
+    <!-- نیم‌خط عمود رو به بالا -->
+    <line x1="150" y1="105" x2="150" y2="18" stroke="#059669" stroke-width="2.5"/>
+    <!-- علامت قائمه -->
+    <rect x="150" y="89" width="16" height="16" fill="none" stroke="#059669" stroke-width="2"/>
+    <!-- کمان‌ها -->
+    <path d="M114,105 A36,36 0 0,1 126,75" fill="none" stroke="#ea580c" stroke-width="2"/>
+    <text x="95" y="96" font-size="13" font-weight="900" fill="#ea580c">۳۵°</text>
+    <path d="M126,75 A36,36 0 0,1 150,69" fill="none" stroke="#7c3aed" stroke-width="2"/>
+    <text x="135" y="62" font-size="14" font-weight="900" fill="#7c3aed">z</text>
+    <path d="M182,105 A32,32 0 0,1 171,129" fill="none" stroke="#2563eb" stroke-width="2"/>
+    <text x="194" y="126" font-size="14" font-weight="900" fill="#2563eb">x</text>
+    <path d="M114,105 A36,36 0 0,0 171,134" fill="none" stroke="#dc2626" stroke-width="2"/>
+    <text x="128" y="152" font-size="14" font-weight="900" fill="#dc2626">y</text>
+  </svg>
+</div>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>به زاویه‌های متقابل به رأس، مکمل (روی خط راست ۱۸۰°) و متمم (کنار زاویه قائمه ۹۰°) دقت کنید!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li><b>زاویه x:</b> با زاویه ۳۵° متقابل به رأس است ← <span class='math'>x = 35°</span></li>
+<li><b>زاویه y:</b> با زاویه ۳۵° مکمل است (روی خط راست قرمز قرار دارند) ← <span class='math'>y = 180° - 35° = 145°</span></li>
+<li><b>زاویه z:</b> همراه با ۳۵° و زاویه قائمه (۹۰°) یک نیم‌صفحه (۱۸۰°) می‌سازد ← <span class='math'>z = 90° - 35° = 55°</span></li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: <span class='math'>x = 35°</span> &nbsp;|&nbsp; <span class='math'>y = 145°</span> &nbsp;|&nbsp; <span class='math'>z = 55°</span></div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> دو زاویه متقابل به رأس همیشه با هم مساوی هستند.</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-6">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۶</span>
+          <span class="q-topic">استدلال تساوی زاویه‌ها</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-hard">چالشی</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>در شکل زیر می‌دانیم زاویه‌های <span class="ang">x<span class="hat">O</span>z</span> و <span class="ang">t<span class="hat">O</span>y</span> هر دو قائمه (۹۰ درجه) هستند. با نوشتن استدلال ثابت کنید: <span class='math'><span class="ang">x<span class="hat">O</span>y</span> = <span class="ang">t<span class="hat">O</span>z</span></span></p>
+<div class="diagram-box">
+  <svg viewBox="0 0 280 175" width="265" role="img" aria-label="اثبات تساوی دو زاویه xOy و tOz">
+    <!-- محورها از O=(120,145) -->
+    <line x1="120" y1="145" x2="255" y2="145" stroke="#ea580c" stroke-width="2.5"/>
+    <line x1="120" y1="145" x2="120" y2="20" stroke="#ea580c" stroke-width="2.5"/>
+    <line x1="120" y1="145" x2="215" y2="50" stroke="#dc2626" stroke-width="2.5"/>
+    <line x1="120" y1="145" x2="35" y2="60" stroke="#dc2626" stroke-width="2.5"/>
+    <!-- علامت قائمه tOy -->
+    <rect x="120" y="127" width="18" height="18" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+    <!-- علامت قائمه xOz -->
+    <polyline points="107,132 120,119 133,132" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+    <text x="115" y="165" font-size="14" font-weight="900" fill="var(--svg-text)">O</text>
+    <text x="260" y="150" font-size="14" font-weight="900" fill="#ea580c">t</text>
+    <text x="120" y="14" text-anchor="middle" font-size="14" font-weight="900" fill="#ea580c">y</text>
+    <text x="223" y="45" font-size="14" font-weight="900" fill="#dc2626">z</text>
+    <text x="25" y="55" font-size="14" font-weight="900" fill="#dc2626">x</text>
+  </svg>
+</div>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>هر دو زاویه ۹۰ درجه یک زاویه مشترک در وسط دارند (<span class="ang">y<span class="hat">O</span>z</span>)! از هر دو ۹۰ درجه، آن زاویه مشترک را کم کن.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>با توجه به شکل و قائمه بودن <span class="ang">x<span class="hat">O</span>z</span> داریم: <span class='math'><span class="ang">x<span class="hat">O</span>y</span> + <span class="ang">y<span class="hat">O</span>z</span> = 90°</span></li>
+<li>همچنین با توجه به قائمه بودن <span class="ang">t<span class="hat">O</span>y</span> داریم: <span class='math'><span class="ang">t<span class="hat">O</span>z</span> + <span class="ang">y<span class="hat">O</span>z</span> = 90°</span></li>
+<li>چون سمت راست هر دو تساوی ۹۰° است، پس: <span class='math'><span class="ang">x<span class="hat">O</span>y</span> + <span class="ang">y<span class="hat">O</span>z</span> = <span class="ang">t<span class="hat">O</span>z</span> + <span class="ang">y<span class="hat">O</span>z</span></span></li>
+<li>با حذف زاویه مشترک <span class="ang">y<span class="hat">O</span>z</span> از دو طرف نتیجه می‌گیریم: <span class='math'><span class="ang">x<span class="hat">O</span>y</span> = <span class="ang">t<span class="hat">O</span>z</span></span>.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: ثابت شد <span class='math'><span class="ang">x<span class="hat">O</span>y</span> = <span class="ang">t<span class="hat">O</span>z</span></span> (متمم‌های یک زاویه مشترک با هم برابرند).</div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> این استدلال یکی از مهم‌ترین سوالات امتحانی فصل ۴ کتاب درسی است!</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-7">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۷</span>
+          <span class="q-topic">انواع مثلث و مجموع زاویه‌ها</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱/۲۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p><b>الف)</b> در یک مثلث اندازه دو زاویه <b>۴۲ درجه</b> و <b>۷۳ درجه</b> است. اندازه زاویه سوم چقدر است و این مثلث از نظر زاویه چه نوع مثلثی است؟</p><p><b>ب)</b> چرا هیچ مثلثی نمی‌تواند دو زاویه راست (۹۰ درجه) داشته باشد؟</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>مجموع سه زاویه داخلی هر مثلث همیشه ۱۸۰ درجه است.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) زاویه سوم = <span class='math'>180° - (42° + 73°) = 180° - 115° = 65°</span>.</li>
+<li>چون هر سه زاویه (۴۲°، ۷۳° و ۶۵°) کوچک‌تر از ۹۰ درجه هستند، این مثلث <b>تندزاویه (حاده‌الزاویه)</b> است.</li>
+<li>ب) چون مجموع دو زاویه راست برابر <span class='math'>90° + 90° = 180°</span> می‌شود و برای زاویه سوم ۰ درجه باقی می‌ماند که غیرممکن است!</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) ۶۵ درجه (هر سه زاویه تند) &nbsp;|&nbsp; ب) چون مجموع دو زاویه به تنهایی ۱۸۰° می‌شود.</div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> به همین دلیل هیچ مثلثی نمی‌تواند دو زاویه باز (بزرگ‌تر از ۹۰°) هم داشته باشد.</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-8">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۸</span>
+          <span class="q-topic">چندضلعی محدب، مقعر و منتظم</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>به چندضلعی‌های زیر توجه کنید و مشخص کنید:</p>
+<div class="diagram-box">
+  <svg viewBox="0 0 360 110" width="340" role="img" aria-label="چندضلعی‌های محدب، مقعر و منتظم">
+    <!-- الف: شش ضلعی منتظم (محدب و منتظم) -->
+    <polygon points="55,20 82,35 82,65 55,80 28,65 28,35" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+    <text x="55" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-text)">شکل (الف)</text>
+    <!-- ب: چندضلعی مقعر (پیکان/ستاره‌ای) -->
+    <polygon points="145,22 215,22 185,52 215,82 145,82" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+    <text x="180" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-text)">شکل (ب)</text>
+    <!-- ج: ذوزنقه (محدب غیرمنتظم) -->
+    <polygon points="275,26 325,26 345,80 255,80" fill="#dbeafe" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="300" y="102" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-text)">شکل (ج)</text>
+  </svg>
+</div><ul class='sub-parts'><li><b>الف)</b> کدام شکل‌ها <b>محدب (کوژ)</b> و کدام شکل <b>مقعر (کاو)</b> است؟ چرا؟</li><li><b>ب)</b> کدام شکل <b>چندضلعی منتظم</b> است؟ (اگر همه اضلاع و زاویه‌هایش مساوی باشند)</li></ul>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>چندضلعی که حداقل یک زاویه داخلی بزرگ‌تر از ۱۸۰ درجه (فرورفتگی به داخل) داشته باشد، مقعر است!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) شکل‌های <b>(الف)</b> و <b>(ج)</b> محدب (کوژ) هستند چون هیچ زاویه بزرگ‌تر از ۱۸۰° ندارند.</li>
+<li>شکل <b>(ب)</b> مقعر (کاو) است زیرا یک زاویه داخلی بزرگ‌تر از ۱۸۰ درجه (فرورفتگی) دارد.</li>
+<li>ب) شکل <b>(الف)</b> (شش‌ضلعی منتظم) چندضلعی منتظم است چون تمام اضلاع و تمام زاویه‌هایش با هم مساوی‌اند.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) محدب: الف و ج، مقعر: ب &nbsp;|&nbsp; ب) شکل الف</div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> دقت کنید: مستطیل همه زاویه‌هایش مساوی است ولی منتظم نیست (چون اضلاعش مساوی نیستند)؛ لوزی هم همه اضلاعش مساوی است ولی منتظم نیست (چون زاویه‌هایش مساوی نیستند). مربع منتظم است!</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-9">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۹</span>
+          <span class="q-topic">تشخیص تبدیلات هندسی روی شبکه</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>در شبکه شطرنجی زیر، نوع تبدیل انجام شده را در هر مورد مشخص کنید (انتقال، تقارن محوری یا دوران):</p>
+<div class="diagram-box">
+  <svg viewBox="0 0 320 200" width="305" role="img" aria-label="تبدیلات هندسی روی شبکه شطرنجی">
+    <!-- شبکه 8 در 5 با گام 36 (شروع 16، 10) -->
+    <g stroke="var(--svg-grid)" stroke-width="1">
+      <line x1="16" y1="10" x2="304" y2="10"/><line x1="16" y1="46" x2="304" y2="46"/>
+      <line x1="16" y1="82" x2="304" y2="82"/><line x1="16" y1="118" x2="304" y2="118"/>
+      <line x1="16" y1="154" x2="304" y2="154"/><line x1="16" y1="190" x2="304" y2="190"/>
+      <line x1="16" y1="10" x2="16" y2="190"/><line x1="52" y1="10" x2="52" y2="190"/>
+      <line x1="88" y1="10" x2="88" y2="190"/><line x1="124" y1="10" x2="124" y2="190"/>
+      <line x1="160" y1="10" x2="160" y2="190"/><line x1="196" y1="10" x2="196" y2="190"/>
+      <line x1="232" y1="10" x2="232" y2="190"/><line x1="268" y1="10" x2="268" y2="190"/>
+      <line x1="304" y1="10" x2="304" y2="190"/>
+    </g>
+    <!-- خط تقارن عمودی روی x=160 -->
+    <line x1="160" y1="4" x2="160" y2="196" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="160" y="198" text-anchor="middle" font-size="10" font-weight="800" fill="#dc2626">خط تقارن d</text>
+    <!-- شکل A (مثلث قائم‌الزاویه) -->
+    <polygon points="52,46 124,46 124,118" fill="#bfdbfe" stroke="#2563eb" stroke-width="2.5"/>
+    <text x="103" y="72" text-anchor="middle" font-size="14" font-weight="900" fill="#1e3a8a">A</text>
+    <!-- شکل B (قرینه A نسبت به خط d) -->
+    <polygon points="268,46 196,46 196,118" fill="#fde68a" stroke="#d97706" stroke-width="2.5"/>
+    <text x="217" y="72" text-anchor="middle" font-size="14" font-weight="900" fill="#92400e">B</text>
+    <!-- شکل C (انتقال A به پایین) -->
+    <polygon points="52,118 124,118 124,190" fill="#bbf7d0" stroke="#059669" stroke-width="2.5"/>
+    <text x="103" y="146" text-anchor="middle" font-size="14" font-weight="900" fill="#065f46">C</text>
+    <!-- شکل D (دوران 90 درجه ساعتگرد B یا 180 درجه A) -> بذار دقیق 180 درجه A حول نقطه (160,118) یا انتقال واضح!
+         قرینه B نسبت به افق y=118؟ نه، دوران 90 درجه ساعتگرد C حول (160,154)؟ بیایید دوران 90 درجه پادساعتگرد شکل A را بگذاریم در سمت راست پایین!
+         نقاط A: (52,46),(124,46),(124,118) (راس قائمه بالا-راست، ضلع افقی بالا، ضلع عمودی راست).
+         اگر 90 درجه ساعتگرد بچرخد: ضلع افقی بالا می‌شود عمودی راست، عمودی راست می‌شود افقی پایین -> راس قائمه پایین-راست: (196,190)-(268,190)-(268,118) -->
+    <polygon points="196,190 268,190 268,118" fill="#fbcfe8" stroke="#be123c" stroke-width="2.5"/>
+    <text x="247" y="172" text-anchor="middle" font-size="14" font-weight="900" fill="#881337">D</text>
+  </svg>
+</div><ul class='sub-parts'><li><b>الف)</b> تبدیل شکل <b>A</b> به شکل <b>B</b></li><li><b>ب)</b> تبدیل شکل <b>A</b> به شکل <b>C</b></li><li><b>ج)</b> تبدیل شکل <b>A</b> به شکل <b>D</b></li></ul>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>در انتقال جهت شکل عوض نمی‌شود؛ در تقارن شکل مثل تصویر آینه نسبت به خط d برعکس می‌شود؛ در دوران شکل حول یک نقطه می‌چرخد.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) <b>A به B:</b> تقارن محوری نسبت به خط قرمز <span class='math'>d</span> (فاصله نقاط از خط d یکسان است و جهت شکل آینه‌ای شده).</li>
+<li>ب) <b>A به C:</b> انتقال (شکل A دقیقاً ۲ واحد بدون چرخش و تغییر جهت به پایین منتقل شده است).</li>
+<li>ج) <b>A به D:</b> دوران ۹۰ درجه در جهت عقربه‌های ساعت (شکل چرخیده و رأس قائمه از بالا-راست به پایین-راست رفته است).</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) تقارن محوری &nbsp;|&nbsp; ب) انتقال &nbsp;|&nbsp; ج) دوران (۹۰° ساعتگرد)</div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> در هر سه تبدیل انتقال، تقارن و دوران، اندازه شکل هیچ تغییری نمی‌کند و شکل جدید با شکل اول هم‌نهشت است.</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-10">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۱۰</span>
+          <span class="q-topic">مفاهیم دوران ۹۰ و ۱۸۰ درجه</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p><b>الف)</b> چرا در دوران <b>۹۰ درجه</b> حتماً باید جهت دوران (در جهت یا خلاف جهت عقربه‌های ساعت) را مشخص کنیم، اما در دوران <b>۱۸۰ درجه</b> نیازی به بیان جهت نیست؟</p><p><b>ب)</b> تفاوت اصلی تصویر حاصل از «انتقال» با «تقارن محوری» چیست؟</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>خودکار خود را روی میز بگذار و یک بار ۱۸۰ درجه ساعتگرد و یک بار ۱۸۰ درجه پادساعتگرد بچرخان؛ چه می‌بینی؟</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) چون دوران ۱۸۰ درجه در جهت عقربه‌های ساعت و خلاف جهت عقربه‌های ساعت، شکل را دقیقاً به یک مکان و وضعیت یکسان می‌رساند؛ اما در دوران ۹۰ درجه، جهت‌های مختلف دو تصویر متفاوت ایجاد می‌کنند.</li>
+<li>ب) در انتقال، شکل حاصل با شکل اولیه هم‌اندازه و <b>هم‌جهت</b> است؛ ولی در تقارن محوری، شکل هم‌اندازه است اما <b>جهت آن تغییر می‌کند</b> (آینه‌ای می‌شود).</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: دوران ۱۸۰° مستقل از جهت است؛ تقارن جهت را برعکس می‌کند اما انتقال جهت را حفظ می‌کند.</div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> این دو پرسش مفهومی بسیار در بخش سوالات تشریحی و صحیح/غلط امتحانات تکرار می‌شوند.</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-11">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۱۱</span>
+          <span class="q-topic">شکل‌های هم‌نهشت و اجزای متناظر</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>در شکل زیر دو مثلث با هم هم‌نهشت‌اند (<span class='math'>△ABC ≅ △DEF</span>). با توجه به اندازه‌های داده شده در مثلث ABC:</p>
+<div class="diagram-box">
+  <svg viewBox="0 0 330 140" width="315" role="img" aria-label="دو مثلث هم‌نهشت ABC و DEF">
+    <!-- مثلث ABC -->
+    <polygon points="30,115 135,115 65,28" fill="#ffedd5" stroke="#ea580c" stroke-width="2.5"/>
+    <text x="18" y="122" font-size="14" font-weight="900" fill="var(--svg-text)">A</text>
+    <text x="140" y="122" font-size="14" font-weight="900" fill="var(--svg-text)">B</text>
+    <text x="65" y="20" text-anchor="middle" font-size="14" font-weight="900" fill="var(--svg-text)">C</text>
+    <text x="48" y="108" font-size="11" font-weight="800" fill="#dc2626">۷۰°</text>
+    <text x="103" y="108" font-size="11" font-weight="800" fill="#2563eb">۴۵°</text>
+    <text x="82" y="131" text-anchor="middle" font-size="11" font-weight="800" fill="#059669">۸ cm</text>
+    <!-- مثلث DEF (قرینه شده) -->
+    <polygon points="300,115 195,115 265,28" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.5"/>
+    <text x="304" y="122" font-size="14" font-weight="900" fill="var(--svg-text)">D</text>
+    <text x="182" y="122" font-size="14" font-weight="900" fill="var(--svg-text)">E</text>
+    <text x="265" y="20" text-anchor="middle" font-size="14" font-weight="900" fill="var(--svg-text)">F</text>
+    <text x="260" y="54" text-anchor="middle" font-size="11" font-weight="800" fill="#7c3aed">؟</text>
+    <text x="247" y="131" text-anchor="middle" font-size="11" font-weight="800" fill="#059669">؟</text>
+  </svg>
+</div><ul class='sub-parts'><li><b>الف)</b> تساوی اضلاع و زاویه‌های متناظر دو مثلث را بنویسید.</li><li><b>ب)</b> طول ضلع <span class="seg">DE</span> و اندازه زاویه <span class="ang"><span class="hat">F</span></span> را به دست آورید.</li></ul>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>به ترتیب حروف در نماد <span class='math'>△ABC ≅ △DEF</span> توجه کن: A متناظر D، حرف B متناظر E و C متناظر F است!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) زاویه‌های متناظر: <span class='math'><span class="ang"><span class="hat">A</span></span> = <span class="ang"><span class="hat">D</span></span></span> ، <span class='math'><span class="ang"><span class="hat">B</span></span> = <span class="ang"><span class="hat">E</span></span></span> ، <span class='math'><span class="ang"><span class="hat">C</span></span> = <span class="ang"><span class="hat">F</span></span></span>.</li>
+<li>ضلع‌های متناظر: <span class='math'><span class="seg">AB</span> = <span class="seg">DE</span></span> ، <span class='math'><span class="seg">BC</span> = <span class="seg">EF</span></span> ، <span class='math'><span class="seg">AC</span> = <span class="seg">DF</span></span>.</li>
+<li>ب) چون <span class="seg">DE</span> متناظر <span class="seg">AB</span> است ← <span class='math'><span class="seg">DE</span> = 8 cm</span>.</li>
+<li>ابتدا زاویه C را در مثلث ABC می‌یابیم: <span class='math'><span class="ang"><span class="hat">C</span></span> = 180° - (70° + 45°) = 65°</span>. پس <span class='math'><span class="ang"><span class="hat">F</span></span> = <span class="ang"><span class="hat">C</span></span> = 65°</span>.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: طول <span class="seg">DE</span> = ۸ سانتی‌متر &nbsp;|&nbsp; اندازه <span class="ang"><span class="hat">F</span></span> = ۶۵ درجه</div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> ترتیب نوشتن حروف در نماد هم‌نهشتی (≅) بسیار مهم است و رئوس متناظر را دقیقاً مشخص می‌کند.</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="ch4-12">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۱۲</span>
+          <span class="q-topic">نیمساز و ساعت (کاربردی)</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۲۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p><b>الف)</b> در شکل فرضی، نیم‌خط <b>Ox</b> نیمساز زاویه <span class="ang">a<span class="hat">O</span>b</span> است. اگر <span class='math'><span class="ang">a<span class="hat">O</span>x</span> = 38°</span> باشد، اندازه زاویه <span class="ang">a<span class="hat">O</span>b</span> چند درجه است؟</p><p><b>ب)</b> برای هر یک از زاویه‌های «راست»، «نیم‌صفحه» و «تند» یک ساعت دقیق (مثلاً ۳:۰۰) مثال بزنید که عقربه‌های ساعت‌شمار و دقیقه‌شمار آن زاویه را بسازند.</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>نیمساز زاویه را دقیقاً به دو قسمت مساوی تقسیم می‌کند. روی صفحه ساعت، ساعت ۳ زاویه ۹۰° و ساعت ۶ زاویه ۱۸۰° می‌سازد!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) چون Ox نیمساز است، دو نیمه با هم مساوی‌اند (<span class='math'>38°</span>)؛ پس کل زاویه برابر است با: <span class='math'><span class="ang">a<span class="hat">O</span>b</span> = 2 × 38° = 76°</span>.</li>
+<li>ب) زاویه راست (۹۰°): ساعت <b>۳:۰۰</b> یا <b>۹:۰۰</b>.</li>
+<li>زاویه نیم‌صفحه (۱۸۰°): ساعت <b>۶:۰۰</b>.</li>
+<li>زاویه تند (کمتر از ۹۰°): ساعت <b>۱:۰۰</b> یا <b>۲:۰۰</b> (همچنین ساعت ۴:۰۰ زاویه باز است).</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) ۷۶ درجه &nbsp;|&nbsp; ب) راست: ۳:۰۰ ، نیم‌صفحه: ۶:۰۰ ، تند: ۲:۰۰</div>
+        <div class="exam-tip">📌 <b>نکته امتحانی:</b> بین هر دو عدد متوالی روی صفحه ساعت دقیقاً ۳۰ درجه زاویه وجود دارد (<span class='math'>360° ÷ 12 = 30°</span>).</div>
+      </div>
+
+      
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+
+    <footer class="site-footer">
+      <div>مجموعه آموزشی و نمونه سوالات امتحانی ریاضی پایه هفتم (نوبت اول)</div>
+      <div class="domain-badge">Azarakhshphotonic.ir</div>
+    </footer>
+  </main>
+
+  <nav class="bottom-nav" aria-label="منوی صفحات">
+    <div class="bottom-nav-inner">
+      <a class="nav-item" href="index.html"><span class="nav-ico">🏠</span><span>خانه</span></a>
+<a class="nav-item" href="chapter1.html"><span class="nav-ico">۱</span><span>فصل ۱</span></a>
+<a class="nav-item" href="chapter2.html"><span class="nav-ico">۲</span><span>فصل ۲</span></a>
+<a class="nav-item" href="chapter3.html"><span class="nav-ico">۳</span><span>فصل ۳</span></a>
+<a class="nav-item active" href="chapter4.html"><span class="nav-ico">۴</span><span>فصل ۴</span></a>
+<a class="nav-item" href="final-exam.html"><span class="nav-ico">📝</span><span>آزمون</span></a>
+    </div>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>
