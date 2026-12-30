@@ -10,11 +10,11 @@
   <title>آزمون جامع نوبت اول (۲۰ نمره) | بانک نمونه سوالات ریاضی هفتم</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="theme-exam">
+<body class="theme-exam" data-page-name="آزمون جامع ۲۰ نمره‌ای">
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand-link" href="index.html">
-        <div class="brand-icon">∑</div>
+        <div class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5L14.4 9.6L21.5 12L14.4 14.4L12 21.5L9.6 14.4L2.5 12L9.6 9.6L12 2.5Z" fill="currentColor" stroke="none"/></svg></div>
         <div class="brand-titles">
           <div class="brand-title">آزمون جامع نوبت اول • ۲۰ نمره</div>
           <div class="brand-sub">فصل‌های ۱ تا ۴ با تایمر و تصحیح خودکار</div>
@@ -24,7 +24,7 @@
         <button class="icon-btn" id="btn-font-minus" title="کوچک کردن متن" aria-label="کوچک کردن متن">A−</button>
         <button class="icon-btn" id="btn-font-plus" title="بزرگ کردن متن" aria-label="بزرگ کردن متن">A+</button>
         <button class="icon-btn" id="btn-theme" title="تغییر تم شب و روز" aria-label="تغییر تم">🌙</button>
-        <button class="icon-btn" id="btn-fullscreen" title="نمایش تمام‌صفحه">⛶ تمام‌صفحه</button>
+        <button class="icon-btn" id="btn-fullscreen" title="نمایش تمام‌صفحه" aria-label="نمایش تمام‌صفحه">⛶</button>
       </div>
     </div>
   </header>
@@ -824,10 +824,13 @@
   <div style="font-size:0.9rem; font-weight:700; opacity:0.92;">🏆 کارنامه خودارزیابی آزمون نوبت اول</div>
   <div class="score-big" id="score-total-val">۰ از ۲۰</div>
   <div id="score-feedback" style="font-size:0.86rem; opacity:0.95;">پس از حل هر سوال، پاسخ تشریحی را ببینید و نمره خود را در پایین هر کارت انتخاب کنید.</div>
+  <button type="button" class="btn-send-score" id="btn-send-score">📤 ارسال نمره و گزارش به دبیر</button>
+  <div class="send-score-status" id="send-score-status"></div>
 </section>
 
     <footer class="site-footer">
-      <div>مجموعه آموزشی و نمونه سوالات امتحانی ریاضی پایه هفتم (نوبت اول)</div>
+      <div class="footer-author">طراحی و تألیف آموزشی: محمدحسن پورصالحی</div>
+      <div class="footer-sub">مجموعه نمونه سوالات امتحانی ریاضی پایه هفتم (نوبت اول)</div>
       <div class="domain-badge">Azarakhshphotonic.ir</div>
     </footer>
   </main>
@@ -843,6 +846,7 @@
     </div>
   </nav>
 
+  <script src="config.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

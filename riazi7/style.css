@@ -1154,3 +1154,403 @@ body.exam-mode-locked .exam-locked-msg.show {
     border: 1px solid #cbd5e1 !important;
   }
 }
+
+
+/* ================= نسخه ۲: نوارهای مینیمال، مخفی‌شونده و سامانه ثبت حضور ================= */
+
+body {
+  padding-top: calc(48px + env(safe-area-inset-top, 0px));
+  padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px));
+}
+
+/* نوار بالای صفحه: باریک، مینیمال و هوشمند (مخفی هنگام اسکرول پایین، ظاهر هنگام اسکرول بالا) */
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 120;
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  padding: max(6px, env(safe-area-inset-top, 6px)) 12px 6px;
+  transform: translateY(0);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease;
+  will-change: transform;
+}
+
+.topbar.topbar-hidden {
+  transform: translateY(-108%);
+}
+
+.topbar-inner {
+  min-height: 34px;
+  gap: 6px;
+}
+
+.brand-link {
+  gap: 8px;
+}
+
+.brand-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+.brand-icon svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.brand-title {
+  font-size: 0.86rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.brand-sub {
+  display: none;
+}
+
+.topbar-actions {
+  gap: 4px;
+}
+
+.icon-btn {
+  height: 30px;
+  min-width: 30px;
+  padding: 0 7px;
+  border-radius: 9px;
+  font-size: 0.76rem;
+}
+
+.container {
+  padding: 12px 12px 22px;
+}
+
+/* نوار پایین گوشی: باریک‌تر و مینیمال‌تر */
+.bottom-nav {
+  padding: 4px 6px calc(4px + env(safe-area-inset-bottom, 0px));
+}
+
+.bottom-nav-inner {
+  gap: 2px;
+}
+
+.nav-item {
+  padding: 4px 2px;
+  gap: 1px;
+  border-radius: 10px;
+  font-size: 0.64rem;
+  position: relative;
+}
+
+.nav-item .nav-ico {
+  font-size: 0.95rem;
+  line-height: 1.1;
+}
+
+.nav-item.active::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 18px;
+  height: 2.5px;
+  border-radius: 99px;
+  background: var(--accent);
+}
+
+/* اعتبار دبیر در هدر صفحه اصلی و فوتر */
+.hero-author {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0.9;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.footer-author {
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 2px;
+  font-size: 0.82rem;
+}
+
+.footer-sub {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+/* نوار وضعیت حضور دانش‌آموز */
+.student-bar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.8rem;
+}
+
+.student-bar-info {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.student-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--success);
+  flex-shrink: 0;
+  box-shadow: 0 0 0 3px var(--success-soft);
+}
+
+.student-dot.pending {
+  background: var(--warn);
+  box-shadow: 0 0 0 3px var(--warn-soft);
+}
+
+.student-bar-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--accent);
+  border-radius: 9px;
+  padding: 4px 10px;
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.student-bar-btn:active {
+  transform: scale(0.95);
+}
+
+/* پنجره ثبت حضور دانش‌آموز (Modal) */
+.checkin-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.checkin-overlay.open {
+  display: flex;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.checkin-modal {
+  width: 100%;
+  max-width: 400px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 20px 18px 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+  text-align: right;
+  animation: modalPop 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes modalPop {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.checkin-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.checkin-modal h2 {
+  margin: 0 0 6px;
+  font-size: 1.08rem;
+  font-weight: 900;
+}
+
+.checkin-modal p {
+  margin: 0 0 14px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.checkin-field {
+  margin-bottom: 12px;
+}
+
+.checkin-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  margin-bottom: 5px;
+  color: var(--text);
+}
+
+.checkin-input {
+  width: 100%;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.checkin-input:focus {
+  border-color: var(--accent);
+}
+
+.class-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.class-chip {
+  flex: 1 1 70px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 11px;
+  padding: 7px 10px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.class-chip.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.checkin-error {
+  display: none;
+  color: var(--danger);
+  font-size: 0.76rem;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.checkin-error.show {
+  display: block;
+}
+
+.checkin-submit {
+  width: 100%;
+  margin-top: 6px;
+  padding: 11px 14px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 13px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+.checkin-submit:active {
+  transform: scale(0.98);
+}
+
+.checkin-skip {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* دکمه ارسال نمره در صفحه آزمون جامع */
+.btn-send-score {
+  margin-top: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  border-radius: 12px;
+  padding: 9px 16px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn-send-score:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.btn-send-score:active {
+  transform: scale(0.97);
+}
+
+.send-score-status {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  min-height: 20px;
+}
+
+@media print {
+  body {
+    padding-top: 0 !important;
+  }
+  .student-bar, .checkin-overlay, .btn-send-score {
+    display: none !important;
+  }
+}

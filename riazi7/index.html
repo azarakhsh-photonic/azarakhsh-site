@@ -10,11 +10,11 @@
   <title>صفحه اصلی | بانک نمونه سوالات ریاضی هفتم</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body class="theme-ch1">
+<body class="theme-ch1" data-page-name="صفحه اصلی">
   <header class="topbar">
     <div class="topbar-inner">
       <a class="brand-link" href="index.html">
-        <div class="brand-icon">∑</div>
+        <div class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5L14.4 9.6L21.5 12L14.4 14.4L12 21.5L9.6 14.4L2.5 12L9.6 9.6L12 2.5Z" fill="currentColor" stroke="none"/></svg></div>
         <div class="brand-titles">
           <div class="brand-title">ریاضی هفتم • نوبت اول</div>
           <div class="brand-sub">بانک نمونه سوالات امتحانی تعاملی</div>
@@ -24,7 +24,7 @@
         <button class="icon-btn" id="btn-font-minus" title="کوچک کردن متن" aria-label="کوچک کردن متن">A−</button>
         <button class="icon-btn" id="btn-font-plus" title="بزرگ کردن متن" aria-label="بزرگ کردن متن">A+</button>
         <button class="icon-btn" id="btn-theme" title="تغییر تم شب و روز" aria-label="تغییر تم">🌙</button>
-        <button class="icon-btn" id="btn-fullscreen" title="نمایش تمام‌صفحه">⛶ تمام‌صفحه</button>
+        <button class="icon-btn" id="btn-fullscreen" title="نمایش تمام‌صفحه" aria-label="نمایش تمام‌صفحه">⛶</button>
       </div>
     </div>
   </header>
@@ -35,6 +35,7 @@
   <div class="hero-badge">📚 ریاضی پایه هفتم • ویژه امتحانات نوبت اول</div>
   <h1>بانک نمونه سوالات امتحانی ریاضی هفتم</h1>
   <p>پوشش کامل فصل‌های ۱ تا ۴ همراه با راهنمایی هوشمند، پاسخ تشریحی گام‌به‌گام، اشکال هندسی دقیق و آزمون جامع ۲۰ نمره‌ای با تایمر و تصحیح خودکار.</p>
+  <div class="hero-author">✦ دبیر و طراح مجموعه: محمدحسن پورصالحی</div>
   <div class="hero-stats">
     <span class="hero-stat">۶۲ سوال استاندارد امتحانی</span>
     <span class="hero-stat">۴ فصل + آزمون ۲۰ نمره‌ای</span>
@@ -137,17 +138,18 @@
 </section>
 
 <section class="info-card">
-  <h3>🎯 روش طلایی مطالعه در این سایت (برای نمره ۲۰)</h3>
+  <h3>✦ نقشه راه «فرمانده نور» برای نمره ۲۰</h3>
   <ul>
     <li><b>ابتدا خودت حل کن:</b> قبل از زدن دکمه «مشاهده پاسخ تشریحی»، یک کاغذ و خودکار کنارت بگذار و سوال را حل کن.</li>
     <li><b>گیر کردی؟ اشاره بگیر:</b> به جای دیدن سریع جواب، اول دکمه «💡 راهنمایی» را بزن تا مغزت فعال شود.</li>
     <li><b>سوالات سخت را جدا کن:</b> هر سوالی را اشتباه حل کردی، دکمه «نیاز به مرور 🔁» را بزن تا شب امتحان فقط همان‌ها را فیلتر و مرور کنی.</li>
-    <li><b>حالت تمام‌صفحه گوشی:</b> دکمه «⛶ تمام‌صفحه» بالای صفحه را بزن تا بدون مزاحمت نوار مرورگر مطالعه کنی.</li>
+    <li><b>حالت تمام‌صفحه گوشی:</b> دکمه «⛶» بالای صفحه را بزن تا بدون مزاحمت نوار مرورگر مطالعه کنی.</li>
   </ul>
 </section>
 
     <footer class="site-footer">
-      <div>مجموعه آموزشی و نمونه سوالات امتحانی ریاضی پایه هفتم (نوبت اول)</div>
+      <div class="footer-author">طراحی و تألیف آموزشی: محمدحسن پورصالحی</div>
+      <div class="footer-sub">مجموعه نمونه سوالات امتحانی ریاضی پایه هفتم (نوبت اول)</div>
       <div class="domain-badge">Azarakhshphotonic.ir</div>
     </footer>
   </main>
@@ -163,6 +165,7 @@
     </div>
   </nav>
 
+  <script src="config.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
