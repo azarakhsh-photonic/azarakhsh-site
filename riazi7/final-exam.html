@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta name="theme-color" content="#be123c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>آزمون جامع نوبت اول (۲۰ نمره) | بانک نمونه سوالات ریاضی هفتم</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-exam" data-page-name="آزمون جامع ۲۰ نمره‌ای">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand-link" href="index.html">
+        <div class="brand-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5L14.4 9.6L21.5 12L14.4 14.4L12 21.5L9.6 14.4L2.5 12L9.6 9.6L12 2.5Z" fill="currentColor" stroke="none"/></svg></div>
+        <div class="brand-titles">
+          <div class="brand-title">آزمون جامع نوبت اول • ۲۰ نمره</div>
+          <div class="brand-sub">فصل‌های ۱ تا ۴ با تایمر و تصحیح خودکار</div>
+        </div>
+      </a>
+      <div class="topbar-actions">
+        <button class="icon-btn" id="btn-font-minus" title="کوچک کردن متن" aria-label="کوچک کردن متن">A−</button>
+        <button class="icon-btn" id="btn-font-plus" title="بزرگ کردن متن" aria-label="بزرگ کردن متن">A+</button>
+        <button class="icon-btn" id="btn-theme" title="تغییر تم شب و روز" aria-label="تغییر تم">🌙</button>
+        <button class="icon-btn" id="btn-fullscreen" title="نمایش تمام‌صفحه" aria-label="نمایش تمام‌صفحه">⛶</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+<section class="hero">
+  <div class="hero-badge">📝 آزمون جامع نوبت اول • ۲۰ نمره استاندارد</div>
+  <h1>شبیه‌ساز امتحان ریاضی هفتم (فصل ۱ تا ۴)</h1>
+  <p>بارم‌بندی مطابق استاندارد آموزش و پرورش: فصل ۱ (۳ نمره) • فصل ۲ (۶ نمره) • فصل ۳ (۶ نمره) • فصل ۴ (۵ نمره).</p>
+</section>
+
+<section class="exam-panel" id="exam-engine">
+  <div class="exam-top-row">
+    <div class="mode-switch" role="group" aria-label="حالت آزمون یا مطالعه">
+      <button type="button" class="mode-btn active" id="mode-study">📖 حالت مطالعه و تصحیح</button>
+      <button type="button" class="mode-btn" id="mode-exam">🔒 حالت آزمون (قفل پاسخ)</button>
+    </div>
+    <div class="timer-box">
+      <span>⏱</span>
+      <span id="timer-display">75:00</span>
+      <button type="button" class="btn btn-outline" id="btn-timer-start" style="padding:4px 9px;">▶ شروع</button>
+      <button type="button" class="btn btn-outline" id="btn-timer-reset" style="padding:4px 8px;">↺</button>
+    </div>
+  </div>
+  <div style="font-size:0.8rem; color:var(--text-muted);">
+    💡 <b>پیشنهاد:</b> ابتدا روی «حالت آزمون» بزن، تایمر را شروع کن و سوالات را روی برگه حل کن؛ در پایان روی «حالت مطالعه و تصحیح» بزن، پاسخ‌ها را ببین و نمره هر سوال را انتخاب کن تا نمره کل از ۲۰ حساب شود!
+  </div>
+</section>
+
+
+    <section class="progress-card">
+      <div class="progress-row">
+        <span>میزان تسلط شما در این بخش</span>
+        <span id="page-progress-text">۰٪ تسلط</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="page-progress-fill"></div>
+      </div>
+      <div class="progress-sub" id="page-progress-sub">
+        <span>بلد بودم: <b>۰</b></span>
+        <span>نیاز به مرور: <b>۰</b></span>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="filter-pills">
+        <button type="button" class="pill-btn active" data-filter="all">همه سوالات</button>
+        <button type="button" class="pill-btn" data-filter="review">نیاز به مرور 🔁</button>
+        <button type="button" class="pill-btn" data-filter="unseen">بررسی‌نشده</button>
+        <button type="button" class="pill-btn" data-filter="known">بلد بودم ✅</button>
+      </div>
+      <div class="bulk-actions">
+        <button type="button" class="btn btn-outline" id="btn-open-all">باز کردن پاسخ‌ها</button>
+        <button type="button" class="btn btn-outline" id="btn-close-all">بستن همه</button>
+      </div>
+    </div>
+    <div class="empty-filter" id="empty-filter">هیچ سوالی در این فیلتر وجود ندارد! فیلتر دیگری انتخاب کنید.</div>
+    
+
+    <article class="q-card" data-qid="fe-1">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۱</span>
+          <span class="q-topic">فصل ۱ • رسم شکل</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>توپی از ارتفاع <b>۳۲ متری</b> زمین رها می‌شود و پس از هر بار برخورد با زمین، نصف ارتفاع قبلی بالا می‌آید. این توپ از لحظه رها شدن تا <b>سومین برخورد با زمین</b> در مجموع چند متر حرکت کرده است؟</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>ارتفاع‌های سقوط و صعود را رسم کن: ۳۲ پایین، ۱۶ بالا و ۱۶ پایین، ۸ بالا و ۸ پایین!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>تا برخورد اول: ۳۲ متر سقوط می‌کند.</li>
+<li>بین برخورد اول تا دوم: ۱۶ متر بالا و ۱۶ متر پایین (<span class='math'>16 + 16 = 32</span> متر).</li>
+<li>بین برخورد دوم تا سوم: ۸ متر بالا و ۸ متر پایین (<span class='math'>8 + 8 = 16</span> متر).</li>
+<li>مجموع مسافت کل: <span class='math'>32 + 16 + 16 + 8 + 8 = 80</span> متر.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: ۸۰ متر</div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-1">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button><button type="button" class="grade-btn" data-val="1.5">۱/۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-2">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۲</span>
+          <span class="q-topic">فصل ۱ • حدس و آزمایش</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>در یک فروشگاه <b>۱۸ دستگاه</b> دوچرخه و سه‌چرخه وجود دارد. اگر تعداد کل چرخ‌های آن‌ها <b>۴۳ چرخ</b> باشد، چند دوچرخه و چند سه‌چرخه در فروشگاه است؟ (با جدول حدس و آزمایش)</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>از ۹ دوچرخه و ۹ سه‌چرخه شروع کن (۴۵ چرخ می‌شود که ۲ چرخ زیاد است!).</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>حدس ۱: ۹ دوچرخه و ۹ سه‌چرخه ← <span class='math'>9×2 + 9×3 = 18 + 27 = 45</span> (۲ چرخ زیاد است، پس سه‌چرخه را ۲ تا کم می‌کنیم).</li>
+<li>حدس ۲: ۱۱ دوچرخه و ۷ سه‌چرخه ← <span class='math'>11×2 + 7×3 = 22 + 21 = 43</span> ✅</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: ۱۱ دوچرخه و ۷ سه‌چرخه</div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-2">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button><button type="button" class="grade-btn" data-val="1.5">۱/۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-3">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۳</span>
+          <span class="q-topic">فصل ۲ • مرتب‌سازی اعداد صحیح</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>عددهای صحیح زیر را از کوچک‌تر به بزرگ‌تر (از چپ به راست) مرتب کنید:</p><div class='math-block'>-15 , +7 , 0 , -4 , +12 , -19</div>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>اعداد منفی بزرگ‌تر از نظر ظاهری، از همه کوچک‌ترند!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>مقایسه اعداد منفی: <span class='math'>-19 &lt; -15 &lt; -4</span></li>
+<li>قرار دادن صفر و اعداد مثبت: <span class='math'>0 &lt; +7 &lt; +12</span></li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: <span class='math'>-19 &lt; -15 &lt; -4 &lt; 0 &lt; +7 &lt; +12</span></div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-3">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.25">۰/۲۵</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-4">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۴</span>
+          <span class="q-topic">فصل ۲ • جمع و تفریق صحیح</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>حاصل عبارت‌های زیر را به دست آورید:</p><ul class='sub-parts'><li><b>الف)</b> <span class='math'>(-9) + (+14) =</span></li><li><b>ب)</b> <span class='math'>(-11) - (-6) =</span></li><li><b>ج)</b> <span class='math'>(-15) + (-8) - (-10) =</span></li></ul>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>ابتدا تفریق‌ها را به جمع با قرینه تبدیل کن.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) <span class='math'>(-9) + (+14) = +5</span></li>
+<li>ب) <span class='math'>(-11) + (+6) = -5</span></li>
+<li>ج) <span class='math'>(-15) + (-8) + (+10) = -23 + 10 = -13</span></li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) ۵+ &nbsp;|&nbsp; ب) ۵− &nbsp;|&nbsp; ج) ۱۳−</div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-4">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button><button type="button" class="grade-btn" data-val="1.5">۱/۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-5">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۵</span>
+          <span class="q-topic">فصل ۲ • ضرب، تقسیم و ترکیبی</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>حاصل عبارت‌های زیر را محاسبه کنید:</p><ul class='sub-parts'><li><b>الف)</b> <span class='math'>(-7) × (+6) =</span></li><li><b>ب)</b> <span class='math'>(-48) ÷ (-6) =</span></li><li><b>ج)</b> <span class='math'>(-3 - 5) × (12 ÷ (-4)) =</span></li></ul>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>در قسمت (ج) ابتدا حاصل هر دو پرانتز را جداگانه حساب کن و سپس در هم ضرب کن.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) مختلف‌العلامت ← <span class='math'>-42</span></li>
+<li>ب) هم‌علامت ← <span class='math'>+8</span></li>
+<li>ج) پرانتز اول: <span class='math'>-8</span>، پرانتز دوم: <span class='math'>-3</span> ← حاصل‌ضرب: <span class='math'>(-8) × (-3) = +24</span></li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) ۴۲− &nbsp;|&nbsp; ب) ۸+ &nbsp;|&nbsp; ج) ۲۴+</div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-5">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button><button type="button" class="grade-btn" data-val="1.5">۱/۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-6">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۶</span>
+          <span class="q-topic">فصل ۲ • مسئله دما و میانگین</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۲ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>دمای شهر <b>الف</b> برابر <b>۴ درجه زیر صفر</b> است. دمای شهر <b>ب</b>، ۷ درجه گرم‌تر از شهر الف و دمای شهر <b>ج</b>، ۳ برابر دمای شهر الف است.</p><ul class='sub-parts'><li><b>الف)</b> دمای شهرهای ب و ج را با عدد علامت‌دار بنویسید.</li><li><b>ب)</b> میانگین دمای دو شهر <b>الف</b> و <b>ج</b> چند درجه است؟</li></ul>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>دمای الف = ۴−. «۷ درجه گرم‌تر» یعنی به علاوه ۷، و «۳ برابر» یعنی ضرب در ۳.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) دمای شهر ب = <span class='math'>-4 + 7 = +3</span> درجه.</li>
+<li>دمای شهر ج = <span class='math'>3 × (-4) = -12</span> درجه.</li>
+<li>ب) میانگین الف و ج = <span class='math'>((-4) + (-12)) ÷ 2 = (-16) ÷ 2 = -8</span> درجه.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) شهر ب: ۳+ ، شهر ج: ۱۲− &nbsp;|&nbsp; ب) میانگین: ۸− درجه</div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-6">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.5">۱/۵</button><button type="button" class="grade-btn" data-val="2.0">۲/۰</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-7">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۷</span>
+          <span class="q-topic">فصل ۳ • الگوی عددی</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>در الگوی عددی <span class='math'>5 , 9 , 13 , 17 , ...</span> :</p><ul class='sub-parts'><li><b>الف)</b> جمله <span class='math'>n</span>ام الگو را بنویسید.</li><li><b>ب)</b> جمله پانزدهم این الگو چه عددی است؟</li></ul>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>عددها ۴ تا ۴ تا زیاد می‌شوند؛ پس جمله nام با ۴n شروع می‌شود.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) اختلاف عددها ۴ است ← <span class='math'>4n</span>؛ برای <span class='math'>n=1</span> مقدار ۴ به دست می‌آید که ۱ واحد تا ۵ کم دارد ← جمله <span class='math'>n</span>ام: <span class='math'>4n + 1</span>.</li>
+<li>ب) به ازای <span class='math'>n = 15</span>: <span class='math'>4 × 15 + 1 = 60 + 1 = 61</span>.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) <span class='math'>4n + 1</span> &nbsp;|&nbsp; ب) ۶۱</div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-7">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button><button type="button" class="grade-btn" data-val="1.5">۱/۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-8">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۸</span>
+          <span class="q-topic">فصل ۳ • ساده‌کردن عبارت جبری</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>عبارت جبری زیر را به ساده‌ترین صورت ممکن بنویسید:</p><div class='math-block'>5(x - 2y) - 2(2x - 3y)</div>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>مراقب ضرب ۲− در ۳y− باش که حاصلش ۶y+ می‌شود!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>باز کردن پرانتزها: <span class='math'>5x - 10y - 4x + 6y</span></li>
+<li>جمع جملات متشابه: <span class='math'>(5x - 4x) + (-10y + 6y) = x - 4y</span></li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: <span class='math'>x - 4y</span></div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-8">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button><button type="button" class="grade-btn" data-val="1.5">۱/۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-9">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۹</span>
+          <span class="q-topic">فصل ۳ • مقدار عددی عبارت جبری</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>مقدار عددی عبارت <span class='math'>3a - 2(b - 4)</span> را به ازای <span class='math'>a = -2</span> و <span class='math'>b = 7</span> محاسبه کنید.</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>اول داخل پرانتز <span class='math'>(7 - 4)</span> را حساب کن.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>جایگذاری: <span class='math'>3(-2) - 2(7 - 4)</span></li>
+<li>محاسبه: <span class='math'>-6 - 2(3) = -6 - 6 = -12</span></li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: ۱۲−</div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-9">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button><button type="button" class="grade-btn" data-val="1.5">۱/۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-10">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۱۰</span>
+          <span class="q-topic">فصل ۳ • حل معادله</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>معادله‌های زیر را حل کنید:</p><ul class='sub-parts two-col'><li><b>الف)</b> <span class='math'>3x - 8 = 13</span></li><li><b>ب)</b> <span class='math'>4x + 5 = x - 7</span></li></ul>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>معلوم‌ها را یک طرف و مجهول‌ها را طرف دیگر ببر و در آخر بر ضریب x تقسیم کن.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) <span class='math'>3x = 13 + 8 ⇒ 3x = 21 ⇒ x = 7</span></li>
+<li>ب) <span class='math'>4x - x = -7 - 5 ⇒ 3x = -12 ⇒ x = -4</span></li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) <span class='math'>x = 7</span> &nbsp;|&nbsp; ب) <span class='math'>x = -4</span></div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-10">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button><button type="button" class="grade-btn" data-val="1.5">۱/۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-11">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۱۱</span>
+          <span class="q-topic">فصل ۴ • خط و پاره‌خط</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p><b>الف)</b> اگر روی یک خط راست <b>۶ نقطه</b> قرار دهیم، چند نیم‌خط به وجود می‌آید؟</p><p><b>ب)</b> نقطه <b>M</b> وسط پاره‌خط <span class="seg">AB</span> است. اگر <span class='math'><span class="seg">AB</span> = 16 cm</span> باشد، طول <span class="seg">AM</span> چقدر است؟</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>از هر نقطه روی خط ۲ نیم‌خط جدا می‌شود؛ نقطه وسط پاره‌خط را نصف می‌کند.</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف) تعداد نیم‌خط‌ها: <span class='math'>6 × 2 = 12</span> نیم‌خط.</li>
+<li>ب) چون M وسط AB است: <span class='math'><span class="seg">AM</span> = 16 ÷ 2 = 8 cm</span>.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) ۱۲ نیم‌خط &nbsp;|&nbsp; ب) ۸ سانتی‌متر</div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-11">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.25">۰/۲۵</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-12">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۱۲</span>
+          <span class="q-topic">فصل ۴ • زاویه‌های مکمل</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۲۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>دو زاویه مکمل‌اند و اندازه یکی <b>۲ برابر</b> دیگری است. اندازه هر دو زاویه را به دست آورید.</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>معادله <span class='math'>x + 2x = 180°</span> را حل کن!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>زاویه اول = <span class='math'>x</span> و زاویه دوم = <span class='math'>2x</span></li>
+<li>مجموع دو زاویه مکمل: <span class='math'>x + 2x = 180° ⇒ 3x = 180° ⇒ x = 60°</span></li>
+<li>زاویه دوم: <span class='math'>2 × 60° = 120°</span></li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: ۶۰ درجه و ۱۲۰ درجه</div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-12">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-13">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۱۳</span>
+          <span class="q-topic">فصل ۴ • زاویه‌های شکل</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-med">متوسط</span>
+          <span class="badge-baram">۱/۲۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p>در شکل زیر اندازه زاویه‌های <span class='math'>a</span> ، <span class='math'>b</span> و <span class='math'>c</span> را به دست آورید:</p>
+<div class="diagram-box">
+  <svg viewBox="0 0 280 155" width="265" role="img" aria-label="شکل سوال ۱۳ آزمون جامع">
+    <line x1="20" y1="90" x2="260" y2="90" stroke="#be123c" stroke-width="2.5"/>
+    <line x1="80" y1="22" x2="200" y2="148" stroke="#2563eb" stroke-width="2.5"/>
+    <line x1="140" y1="90" x2="140" y2="16" stroke="#059669" stroke-width="2.5"/>
+    <rect x="140" y="74" width="16" height="16" fill="none" stroke="#059669" stroke-width="2"/>
+    <text x="90" y="80" font-size="13" font-weight="900" fill="#ea580c">۴۰°</text>
+    <text x="122" y="54" font-size="14" font-weight="900" fill="#7c3aed">a</text>
+    <text x="184" y="112" font-size="14" font-weight="900" fill="#2563eb">b</text>
+    <text x="120" y="132" font-size="14" font-weight="900" fill="#be123c">c</text>
+  </svg>
+</div>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>زاویه b متقابل به رأس با ۴۰°، زاویه c مکمل ۴۰° و زاویه a متمم ۴۰° است!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li><span class='math'>b = 40°</span> (متقابل به رأس با زاویه ۴۰°)</li>
+<li><span class='math'>c = 180° - 40° = 140°</span> (مکمل زاویه ۴۰° روی خط راست)</li>
+<li><span class='math'>a = 90° - 40° = 50°</span> (زیرا <span class='math'>40° + a + 90° = 180°</span>)</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: <span class='math'>a = 50°</span> &nbsp;|&nbsp; <span class='math'>b = 40°</span> &nbsp;|&nbsp; <span class='math'>c = 140°</span></div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-13">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+    <article class="q-card" data-qid="fe-14">
+      <div class="q-header">
+        <div class="q-header-right">
+          <span class="q-num">سوال ۱۴</span>
+          <span class="q-topic">فصل ۴ • تبدیلات و هم‌نهشتی</span>
+        </div>
+        <div class="q-badges">
+          <span class="badge-diff diff-easy">ساده</span>
+          <span class="badge-baram">۱/۵ نمره</span>
+        </div>
+      </div>
+
+      <div class="q-body">
+        <p><b>الف)</b> در جاهای خالی کلمه مناسب بنویسید:</p><ul class='sub-parts'><li>۱) در تبدیل <b>انتقال</b>، شکل جدید با شکل اولیه هم‌اندازه و ............... است.</li><li>۲) چندضلعی‌ای که حداقل یک زاویه داخلی بزرگ‌تر از ۱۸۰ درجه داشته باشد، ............... نام دارد.</li></ul><p style='margin-top:8px;'><b>ب)</b> اگر دو مثلث <span class='math'>△MNP ≅ △XYZ</span> هم‌نهشت باشند، کدام ضلع با <span class="seg">NP</span> و کدام زاویه با <span class="ang"><span class="hat">M</span></span> برابر است؟</p>
+      </div>
+
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-answer">✅ مشاهده پاسخ تشریحی</button>
+      </div>
+      <div class="exam-locked-msg">🔒 در «حالت آزمون» هستید! ابتدا سوال را روی کاغذ حل کنید؛ سپس برای تصحیح به «حالت مطالعه و تصحیح» بروید.</div>
+
+      <div class="hint-box">
+        <div class="hint-title">💡 اشاره برای شروع حل:</div>
+        <div>به ترتیب حروف MNP و XYZ نگاه کن!</div>
+      </div>
+
+      <div class="answer-box">
+        <div class="answer-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="steps">
+          <li>الف-۱) <b>هم‌جهت</b></li>
+<li>الف-۲) <b>مقعر (کاو)</b></li>
+<li>ب) طبق ترتیب رئوس متناظر: <span class='math'><span class="seg">NP</span> = <span class="seg">YZ</span></span> و <span class='math'><span class="ang"><span class="hat">M</span></span> = <span class="ang"><span class="hat">X</span></span></span>.</li>
+        </ol>
+        <div class="final-ans">🎯 پاسخ نهایی: الف) ۱: هم‌جهت، ۲: مقعر &nbsp;|&nbsp; ب) <span class="seg">YZ</span> و <span class="ang"><span class="hat">X</span></span></div>
+        
+      </div>
+
+      
+        <div class="grade-row" data-qid="fe-14">
+          <span>نمره خودت از این سوال:</span>
+          <div class="grade-btns"><button type="button" class="grade-btn" data-val="0">۰</button><button type="button" class="grade-btn" data-val="0.5">۰/۵</button><button type="button" class="grade-btn" data-val="0.75">۰/۷۵</button><button type="button" class="grade-btn" data-val="1.0">۱/۰</button><button type="button" class="grade-btn" data-val="1.25">۱/۲۵</button><button type="button" class="grade-btn" data-val="1.5">۱/۵</button></div>
+        </div>
+
+      <div class="self-check">
+        <span>وضعیت یادگیری این سوال:</span>
+        <div class="check-btns">
+          <button type="button" class="chk-btn known">بلد بودم ✅</button>
+          <button type="button" class="chk-btn review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+    </article>
+
+<section class="score-summary">
+  <div style="font-size:0.9rem; font-weight:700; opacity:0.92;">🏆 کارنامه خودارزیابی آزمون نوبت اول</div>
+  <div class="score-big" id="score-total-val">۰ از ۲۰</div>
+  <div id="score-feedback" style="font-size:0.86rem; opacity:0.95;">پس از حل هر سوال، پاسخ تشریحی را ببینید و نمره خود را در پایین هر کارت انتخاب کنید.</div>
+  <button type="button" class="btn-send-score" id="btn-send-score">📤 ارسال نمره و گزارش به دبیر</button>
+  <div class="send-score-status" id="send-score-status"></div>
+</section>
+
+    <footer class="site-footer">
+      <div class="footer-author">طراحی و تألیف آموزشی: محمدحسن پورصالحی</div>
+      <div class="footer-sub">مجموعه نمونه سوالات امتحانی ریاضی پایه هفتم (نوبت اول)</div>
+      <div class="domain-badge">Azarakhshphotonic.ir</div>
+    </footer>
+  </main>
+
+  <nav class="bottom-nav" aria-label="منوی صفحات">
+    <div class="bottom-nav-inner">
+      <a class="nav-item" href="index.html"><span class="nav-ico">🏠</span><span>خانه</span></a>
+<a class="nav-item" href="chapter1.html"><span class="nav-ico">۱</span><span>فصل ۱</span></a>
+<a class="nav-item" href="chapter2.html"><span class="nav-ico">۲</span><span>فصل ۲</span></a>
+<a class="nav-item" href="chapter3.html"><span class="nav-ico">۳</span><span>فصل ۳</span></a>
+<a class="nav-item" href="chapter4.html"><span class="nav-ico">۴</span><span>فصل ۴</span></a>
+<a class="nav-item active" href="final-exam.html"><span class="nav-ico">📝</span><span>آزمون</span></a>
+    </div>
+  </nav>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

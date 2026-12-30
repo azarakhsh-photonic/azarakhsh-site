@@ -1,0 +1,1556 @@
+/* طراحی موبایل‌محور و تمام‌صفحه برای نمونه سوالات امتحانی ریاضی هفتم */
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css');
+
+:root {
+  --bg: #f1f5f9;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --border: #e2e8f0;
+  --text: #0f172a;
+  --text-muted: #475569;
+  --accent: #2563eb;
+  --accent-soft: #eff6ff;
+  --accent-border: #bfdbfe;
+  --success: #059669;
+  --success-soft: #ecfdf5;
+  --success-border: #a7f3d0;
+  --warn: #d97706;
+  --warn-soft: #fffbeb;
+  --warn-border: #fde68a;
+  --danger: #e11d48;
+  --danger-soft: #fff1f2;
+  --danger-border: #fecdd3;
+  --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  --shadow-lg: 0 10px 28px rgba(15, 23, 42, 0.10);
+  --radius: 18px;
+  --radius-sm: 12px;
+  --svg-stroke: #1e293b;
+  --svg-grid: #cbd5e1;
+  --svg-bg: #ffffff;
+  --svg-text: #0f172a;
+  --font-scale: 1;
+}
+
+[data-theme="dark"] {
+  --bg: #0b1120;
+  --surface: #131c31;
+  --surface-2: #1a2640;
+  --border: #263554;
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --accent-soft: rgba(37, 99, 235, 0.18);
+  --accent-border: rgba(96, 165, 250, 0.35);
+  --success-soft: rgba(5, 150, 105, 0.16);
+  --success-border: rgba(52, 211, 153, 0.35);
+  --warn-soft: rgba(217, 119, 6, 0.16);
+  --warn-border: rgba(251, 191, 36, 0.35);
+  --danger-soft: rgba(225, 29, 72, 0.16);
+  --danger-border: rgba(251, 113, 133, 0.35);
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 12px 30px rgba(0, 0, 0, 0.45);
+  --svg-stroke: #e2e8f0;
+  --svg-grid: #334155;
+  --svg-bg: #0f172a;
+  --svg-text: #f8fafc;
+}
+
+/* رنگ اختصاصی هر فصل */
+body.theme-ch1 { --accent: #2563eb; }
+body.theme-ch2 { --accent: #059669; }
+body.theme-ch3 { --accent: #7c3aed; }
+body.theme-ch4 { --accent: #ea580c; }
+body.theme-exam { --accent: #be123c; }
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+  font-size: calc(16px * var(--font-scale));
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+  font-family: 'Vazirmatn', 'Vazir', Tahoma, sans-serif;
+  font-feature-settings: "ss01";
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.85;
+  padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* نوار بالای صفحه (Sticky Top App Bar) */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  padding: max(10px, env(safe-area-inset-top, 10px)) 14px 10px;
+}
+
+.topbar-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--accent);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.brand-titles {
+  min-width: 0;
+}
+
+.brand-title {
+  font-size: 0.96rem;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.3;
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.icon-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 11px;
+  height: 36px;
+  min-width: 36px;
+  padding: 0 9px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.icon-btn:active {
+  transform: scale(0.94);
+}
+
+.icon-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+/* ظرف اصلی صفحه (تمام‌صفحه در گوشی، خوانا در تبلت و دسکتاپ) */
+.container {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 14px 12px 24px;
+}
+
+/* بنر بالای هر صفحه */
+.hero {
+  background: linear-gradient(135deg, var(--accent) 0%, color-mix(in srgb, var(--accent) 72%, #0f172a) 100%);
+  color: #ffffff;
+  border-radius: 22px;
+  padding: 20px 18px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.10);
+  top: -50px;
+  left: -40px;
+  pointer-events: none;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 4px 11px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.hero h1 {
+  margin: 0 0 6px;
+  font-size: 1.32rem;
+  font-weight: 900;
+  line-height: 1.45;
+}
+
+.hero p {
+  margin: 0;
+  font-size: 0.88rem;
+  opacity: 0.94;
+  line-height: 1.75;
+}
+
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.hero-stat {
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  border-radius: 12px;
+  padding: 6px 11px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+/* کارت پیشرفت */
+.progress-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+}
+
+.progress-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent), var(--success));
+  border-radius: 999px;
+  transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.progress-sub {
+  margin-top: 8px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+/* کارت‌های صفحه اصلی */
+.chapter-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 600px) {
+  .chapter-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .chapter-card.featured {
+    grid-column: 1 / -1;
+  }
+}
+
+.chapter-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.18s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.chapter-card:active {
+  transform: scale(0.985);
+}
+
+.chapter-card:hover {
+  border-color: var(--card-accent, var(--accent));
+  box-shadow: var(--shadow-lg);
+}
+
+.chapter-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.chapter-num {
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--card-accent, var(--accent)) 14%, transparent);
+  color: var(--card-accent, var(--accent));
+  display: grid;
+  place-items: center;
+  font-weight: 900;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.chapter-meta {
+  flex: 1;
+}
+
+.chapter-meta h2 {
+  margin: 0 0 3px;
+  font-size: 1.04rem;
+  font-weight: 800;
+}
+
+.chapter-meta p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.chapter-pill {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 9px;
+  border-radius: 999px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.chapter-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+}
+
+.chapter-go {
+  color: var(--card-accent, var(--accent));
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* نوار فیلتر و کنترل‌ها */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.pill-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.pill-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.bulk-actions {
+  display: flex;
+  gap: 6px;
+}
+
+/* کارت سوال */
+.q-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 15px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+  transition: border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.q-card.status-known {
+  border-right: 4px solid var(--success);
+}
+
+.q-card.status-review {
+  border-right: 4px solid var(--danger);
+}
+
+.q-card.hidden-by-filter {
+  display: none;
+}
+
+.q-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.q-header-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.q-num {
+  background: var(--accent);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 3px 10px;
+  border-radius: 10px;
+}
+
+.q-topic {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.q-badges {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.badge-baram {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 9px;
+}
+
+.badge-diff {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 9px;
+}
+
+.diff-easy { background: var(--success-soft); color: var(--success); }
+.diff-med  { background: var(--warn-soft); color: var(--warn); }
+.diff-hard { background: var(--danger-soft); color: var(--danger); }
+
+.q-body {
+  font-size: 0.96rem;
+  line-height: 1.95;
+  margin-bottom: 12px;
+}
+
+.q-body p {
+  margin: 0 0 8px;
+}
+
+.q-body p:last-child {
+  margin-bottom: 0;
+}
+
+.sub-parts {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+  display: grid;
+  gap: 8px;
+}
+
+.sub-parts li {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 8px 12px;
+  font-size: 0.92rem;
+}
+
+.sub-parts.two-col {
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+
+/* جدول داخل سوالات */
+.math-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin: 10px 0;
+}
+
+.math-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.86rem;
+  text-align: center;
+  background: var(--surface-2);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.math-table th, .math-table td {
+  border: 1px solid var(--border);
+  padding: 7px 8px;
+}
+
+.math-table th {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 800;
+}
+
+/* باکس اشکال هندسی SVG */
+.diagram-box {
+  background: var(--svg-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 10px;
+  margin: 12px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow-x: auto;
+}
+
+.diagram-box svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.diagram-caption {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-top: 6px;
+}
+
+/* تایپوگرافی دقیق ریاضی در متن فارسی */
+.math {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  font-weight: 700;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1px 7px;
+  margin: 0 2px;
+  font-size: 0.95em;
+  vertical-align: middle;
+}
+
+.math-inline {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  font-weight: 700;
+  padding: 0 2px;
+}
+
+.math-block {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 14px;
+  margin: 8px 0;
+  font-weight: 800;
+  font-size: 1.02rem;
+}
+
+/* کسر ریاضی */
+.frac {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 3px;
+  line-height: 1.15;
+  font-size: 0.88em;
+}
+
+.frac .num {
+  border-bottom: 1.7px solid currentColor;
+  padding: 0 4px 1px;
+}
+
+.frac .den {
+  padding: 1px 4px 0;
+}
+
+/* طول پاره‌خط (خط بالا) */
+.seg {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  border-top: 1.8px solid currentColor;
+  padding-top: 1px;
+  line-height: 1.1;
+  font-weight: 800;
+  margin: 0 2px;
+}
+
+/* علامت زاویه (کلاهک روی راس) */
+.ang {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  font-weight: 800;
+  margin: 0 2px;
+}
+
+.ang .hat {
+  position: relative;
+  display: inline-block;
+}
+
+.ang .hat::before {
+  content: "⌃";
+  position: absolute;
+  top: -0.68em;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.9em;
+  line-height: 1;
+}
+
+/* دکمه‌های تعاملی زیر سوال */
+.q-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: transform 0.14s ease, filter 0.18s ease, background 0.2s ease;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.btn-answer {
+  flex: 1 1 170px;
+  background: var(--accent);
+  color: #ffffff;
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--accent) 28%, transparent);
+}
+
+.btn-answer.open {
+  background: var(--success);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--success) 28%, transparent);
+}
+
+.btn-hint {
+  flex: 0 1 auto;
+  background: var(--warn-soft);
+  color: var(--warn);
+  border: 1px solid var(--warn-border);
+}
+
+.btn-outline {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  font-size: 0.8rem;
+}
+
+/* جعبه راهنمایی و پاسخ تشریحی */
+.hint-box, .answer-box {
+  display: none;
+  margin-top: 12px;
+  border-radius: 14px;
+  padding: 13px 14px;
+  animation: slideDown 0.24s ease;
+}
+
+.hint-box.show, .answer-box.show {
+  display: block;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hint-box {
+  background: var(--warn-soft);
+  border: 1px solid var(--warn-border);
+  font-size: 0.88rem;
+}
+
+.hint-title {
+  font-weight: 800;
+  color: var(--warn);
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.answer-box {
+  background: var(--success-soft);
+  border: 1px solid var(--success-border);
+  font-size: 0.92rem;
+}
+
+.answer-title {
+  font-weight: 900;
+  color: var(--success);
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.steps {
+  margin: 0;
+  padding-right: 18px;
+}
+
+.steps li {
+  margin-bottom: 6px;
+}
+
+.final-ans {
+  margin-top: 10px;
+  padding: 9px 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--success);
+  border-radius: 11px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.exam-tip {
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
+  padding: 7px 10px;
+  border-radius: 9px;
+}
+
+/* خودارزیابی دانش‌آموز */
+.self-check {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.check-btns {
+  display: flex;
+  gap: 6px;
+}
+
+.chk-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 10px;
+  padding: 5px 10px;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.chk-btn.known.active {
+  background: var(--success);
+  color: #fff;
+  border-color: var(--success);
+}
+
+.chk-btn.review.active {
+  background: var(--danger);
+  color: #fff;
+  border-color: var(--danger);
+}
+
+/* پنل ویژه آزمون جامع */
+.exam-panel {
+  background: var(--surface);
+  border: 1.5px solid var(--accent-border);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  margin-bottom: 14px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.exam-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.timer-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 7px 13px;
+  border-radius: 12px;
+  font-weight: 900;
+  font-size: 1.05rem;
+  direction: ltr;
+}
+
+.mode-switch {
+  display: flex;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 3px;
+  gap: 3px;
+}
+
+.mode-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 800;
+  padding: 6px 12px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.mode-btn.active {
+  background: var(--accent);
+  color: #fff;
+}
+
+.exam-locked-msg {
+  display: none;
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid var(--danger-border);
+  border-radius: 10px;
+  padding: 8px 11px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  margin-top: 8px;
+}
+
+body.exam-mode-locked .exam-locked-msg.show {
+  display: block;
+}
+
+/* نمره‌دهی خودکار آزمون جامع */
+.grade-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+  font-size: 0.82rem;
+}
+
+.grade-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.grade-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 8px;
+  padding: 4px 9px;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.grade-btn.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.score-summary {
+  background: linear-gradient(135deg, #059669 0%, #0f766e 100%);
+  color: #fff;
+  border-radius: 20px;
+  padding: 18px;
+  margin-top: 18px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.score-big {
+  font-size: 2.1rem;
+  font-weight: 900;
+  margin: 4px 0;
+}
+
+/* کارت راهنمای مطالعه و فوتر */
+.info-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-top: 14px;
+  box-shadow: var(--shadow);
+}
+
+.info-card h3 {
+  margin: 0 0 8px;
+  font-size: 0.98rem;
+  font-weight: 800;
+}
+
+.info-card ul {
+  margin: 0;
+  padding-right: 18px;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+
+.info-card li {
+  margin-bottom: 6px;
+}
+
+.site-footer {
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 22px;
+  padding: 14px 10px;
+  border-top: 1px solid var(--border);
+}
+
+.domain-badge {
+  direction: ltr;
+  unicode-bidi: isolate;
+  display: inline-block;
+  font-weight: 800;
+  color: var(--accent);
+  margin-top: 4px;
+}
+
+/* نوار ناوبری پایین گوشی (Bottom Navigation Bar) */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: color-mix(in srgb, var(--surface) 94%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-top: 1px solid var(--border);
+  padding: 6px 6px calc(6px + env(safe-area-inset-bottom, 0px));
+}
+
+.bottom-nav-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 3px;
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 6px 2px;
+  border-radius: 12px;
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  transition: background 0.18s ease, color 0.18s ease;
+}
+
+.nav-item .nav-ico {
+  font-size: 1.12rem;
+  line-height: 1;
+}
+
+.nav-item.active {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 900;
+}
+
+.empty-filter {
+  display: none;
+  text-align: center;
+  padding: 28px 16px;
+  background: var(--surface);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  color: var(--text-muted);
+  font-weight: 700;
+}
+
+.empty-filter.show {
+  display: block;
+}
+
+/* حالت چاپ تمیز */
+@media print {
+  .topbar, .bottom-nav, .toolbar, .q-actions, .self-check, .exam-panel, .grade-row {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+    padding-bottom: 0 !important;
+  }
+  .q-card {
+    break-inside: avoid;
+    box-shadow: none !important;
+    border: 1px solid #cbd5e1 !important;
+  }
+}
+
+
+/* ================= نسخه ۲: نوارهای مینیمال، مخفی‌شونده و سامانه ثبت حضور ================= */
+
+body {
+  padding-top: calc(48px + env(safe-area-inset-top, 0px));
+  padding-bottom: calc(60px + env(safe-area-inset-bottom, 0px));
+}
+
+/* نوار بالای صفحه: باریک، مینیمال و هوشمند (مخفی هنگام اسکرول پایین، ظاهر هنگام اسکرول بالا) */
+.topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 120;
+  background: color-mix(in srgb, var(--surface) 90%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+  padding: max(6px, env(safe-area-inset-top, 6px)) 12px 6px;
+  transform: translateY(0);
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), background 0.25s ease;
+  will-change: transform;
+}
+
+.topbar.topbar-hidden {
+  transform: translateY(-108%);
+}
+
+.topbar-inner {
+  min-height: 34px;
+  gap: 6px;
+}
+
+.brand-link {
+  gap: 8px;
+}
+
+.brand-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 9px;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+.brand-icon svg {
+  width: 16px;
+  height: 16px;
+  display: block;
+}
+
+.brand-title {
+  font-size: 0.86rem;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.brand-sub {
+  display: none;
+}
+
+.topbar-actions {
+  gap: 4px;
+}
+
+.icon-btn {
+  height: 30px;
+  min-width: 30px;
+  padding: 0 7px;
+  border-radius: 9px;
+  font-size: 0.76rem;
+}
+
+.container {
+  padding: 12px 12px 22px;
+}
+
+/* نوار پایین گوشی: باریک‌تر و مینیمال‌تر */
+.bottom-nav {
+  padding: 4px 6px calc(4px + env(safe-area-inset-bottom, 0px));
+}
+
+.bottom-nav-inner {
+  gap: 2px;
+}
+
+.nav-item {
+  padding: 4px 2px;
+  gap: 1px;
+  border-radius: 10px;
+  font-size: 0.64rem;
+  position: relative;
+}
+
+.nav-item .nav-ico {
+  font-size: 0.95rem;
+  line-height: 1.1;
+}
+
+.nav-item.active::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 18px;
+  height: 2.5px;
+  border-radius: 99px;
+  background: var(--accent);
+}
+
+/* اعتبار دبیر در هدر صفحه اصلی و فوتر */
+.hero-author {
+  margin-top: 10px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  opacity: 0.9;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.13);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.footer-author {
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 2px;
+  font-size: 0.82rem;
+}
+
+.footer-sub {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+/* نوار وضعیت حضور دانش‌آموز */
+.student-bar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 9px 12px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.8rem;
+}
+
+.student-bar-info {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  flex-wrap: wrap;
+}
+
+.student-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--success);
+  flex-shrink: 0;
+  box-shadow: 0 0 0 3px var(--success-soft);
+}
+
+.student-dot.pending {
+  background: var(--warn);
+  box-shadow: 0 0 0 3px var(--warn-soft);
+}
+
+.student-bar-btn {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--accent);
+  border-radius: 9px;
+  padding: 4px 10px;
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 800;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.student-bar-btn:active {
+  transform: scale(0.95);
+}
+
+/* پنجره ثبت حضور دانش‌آموز (Modal) */
+.checkin-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(15, 23, 42, 0.58);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.checkin-overlay.open {
+  display: flex;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.checkin-modal {
+  width: 100%;
+  max-width: 400px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  padding: 20px 18px 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+  text-align: right;
+  animation: modalPop 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes modalPop {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.checkin-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  border: 1px solid var(--accent-border);
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.checkin-modal h2 {
+  margin: 0 0 6px;
+  font-size: 1.08rem;
+  font-weight: 900;
+}
+
+.checkin-modal p {
+  margin: 0 0 14px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.checkin-field {
+  margin-bottom: 12px;
+}
+
+.checkin-label {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  margin-bottom: 5px;
+  color: var(--text);
+}
+
+.checkin-input {
+  width: 100%;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.checkin-input:focus {
+  border-color: var(--accent);
+}
+
+.class-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.class-chip {
+  flex: 1 1 70px;
+  border: 1.5px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  border-radius: 11px;
+  padding: 7px 10px;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.class-chip.active {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.checkin-error {
+  display: none;
+  color: var(--danger);
+  font-size: 0.76rem;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.checkin-error.show {
+  display: block;
+}
+
+.checkin-submit {
+  width: 100%;
+  margin-top: 6px;
+  padding: 11px 14px;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 13px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 6px 16px color-mix(in srgb, var(--accent) 30%, transparent);
+}
+
+.checkin-submit:active {
+  transform: scale(0.98);
+}
+
+.checkin-skip {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  background: transparent;
+  border: none;
+  color: var(--text-muted);
+  font-family: inherit;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* دکمه ارسال نمره در صفحه آزمون جامع */
+.btn-send-score {
+  margin-top: 12px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.55);
+  border-radius: 12px;
+  padding: 9px 16px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn-send-score:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.btn-send-score:active {
+  transform: scale(0.97);
+}
+
+.send-score-status {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  min-height: 20px;
+}
+
+@media print {
+  body {
+    padding-top: 0 !important;
+  }
+  .student-bar, .checkin-overlay, .btn-send-score {
+    display: none !important;
+  }
+}
