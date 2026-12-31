@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1e3a8a">
+  <title>فصل ۳ - استدلال و اثبات در هندسه | ریاضی پایه نهم</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="chapter3" data-page-title="ریاضی نهم - فصل ۳ - استدلال و اثبات در هندسه">
+
+  <header class="top-bar" id="topBar">
+    <div class="top-bar-inner">
+      <a class="brand-link" href="index.html">
+        <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M12 1.5L14.6 9.4L22.5 12L14.6 14.6L12 22.5L9.4 14.6L1.5 12L9.4 9.4L12 1.5Z"/>
+</svg>
+        <span>فصل ۳ • استدلال و اثبات در هندسه</span>
+      </a>
+      <div class="top-controls">
+        <button type="button" class="ctrl-btn" id="btnFontDec" title="کوچک کردن متن" aria-label="کوچک کردن متن">A-</button>
+        <button type="button" class="ctrl-btn" id="btnFontInc" title="بزرگ کردن متن" aria-label="بزرگ کردن متن">A+</button>
+        <button type="button" class="ctrl-btn" id="btnTheme" title="تغییر حالت شب و روز" aria-label="تغییر حالت شب و روز">🌙</button>
+        <button type="button" class="ctrl-btn" id="btnFullscreen" title="تمام‌صفحه" aria-label="تمام‌صفحه">⛶</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="page-banner">
+      <h1>فصل ۳: استدلال و اثبات در هندسه</h1>
+      <p>۱۲ سوال منتخب از دروس استدلال، آشنایی با اثبات، هم‌نهشتی مثلث‌ها، حل مسئله و شکل‌های متشابه</p>
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;margin-bottom:5px;">
+        <span id="chapterProgressLabel">۰ از ۱۲ سوال تسلط یافتید (۰٪)</span>
+        <span>۱۲ سوال استاندارد</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="chapterProgressFill"></div></div>
+    </section>
+
+    <div class="filter-bar" role="tablist" aria-label="فیلتر مرور شب امتحان">
+      <button type="button" class="filter-chip active" data-filter="all">همه سوالات <span class="chip-count" id="cntAll">۱۲</span></button>
+      <button type="button" class="filter-chip" data-filter="review">🔁 مرور شب امتحان <span class="chip-count" id="cntReview">۰</span></button>
+      <button type="button" class="filter-chip" data-filter="pending">⏳ حل‌نشده <span class="chip-count" id="cntPending">۱۲</span></button>
+      <button type="button" class="filter-chip" data-filter="mastered">✅ بلد بودم <span class="chip-count" id="cntMastered">۰</span></button>
+    </div>
+
+    <div class="empty-filter" id="emptyFilterMsg">سوالی در این فیلتر وجود ندارد. برای دیدن همه سوالات روی «همه سوالات» بزنید.</div>
+
+    
+    <article class="q-card" data-qid="ch3_q1">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱</span>
+          <span class="q-topic">درس ۱ • استدلال، خطای اندازه‌گیری و مثال نقض</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) معلم از دانش‌آموزان خواست ثابت کنند در مثلث متساوی‌الساقین زاویه‌های مجاور به قاعده برابرند. احمد با نقاله دو زاویه را اندازه گرفت و دید برابرند. چرا روش احمد «اثبات ریاضی» نیست؟</p>
+     <p>ب) شخصی با رسم دو مثلث حاده‌الزاویه ادعا کرد: «محل برخورد ارتفاع‌های هر مثلث درون مثلث قرار دارد.» با توجه به شکل زیر، درستی این ادعا را بررسی کنید:</p><div class="figure-box">
+<svg viewBox="0 0 310 140" width="310" aria-label="مثلث منفرجه‌الزاویه با ارتفاع بیرونی">
+  <polygon points="120,108 265,108 62,32" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <line x1="42" y1="108" x2="120" y2="108" stroke="var(--svg-muted)" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <line x1="62" y1="32" x2="62" y2="108" stroke="var(--svg-rose)" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="62" y="98" width="10" height="10" fill="none" stroke="var(--svg-rose)" stroke-width="1.5"/>
+  <text x="58" y="24" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="120" y="126" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-text)">B (منفرجه)</text>
+  <text x="270" y="124" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-text)">C</text>
+  <text x="56" y="124" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-rose)">H</text>
+</svg>
+<div class="figure-caption">مثال نقض: ارتفاع AH در مثلث منفرجه‌الزاویه بیرون مثلث قرار می‌گیرد</div>
+</div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در ریاضی، اندازه‌گیری همواره با خطای ابزار و خطای دید همراه است و فقط برای یک شکل خاص است، نه همه شکل‌ها. برای رد یک ادعای کلی، یک مثال نقض کافی است.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) اولاً اندازه‌گیری با نقاله همیشه تقریبی است و ممکن است خطای دید یا ابزار داشته باشد. ثانیاً او فقط یک مثلث خاص را بررسی کرده، در حالی که اثبات باید برای <strong>همه</strong> مثلث‌های متساوی‌الساقین معتبر باشد.</li>
+          <li>ب) ادعای این شخص <strong>نادرست</strong> است. مثلث منفرجه‌الزاویه (شکل بالا) یک <strong>مثال نقض</strong> برای این ادعاست؛ زیرا ارتفاع وارد بر دو ضلع مجاور به زاویه منفرجه بیرون از مثلث قرار می‌گیرد و محل برخورد امتداد ارتفاع‌ها بیرون مثلث است.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> برای اثبات یک قضیه، هزار مثال هم کافی نیست؛ اما برای <strong>رد کردن</strong> یک ادعا، آوردن حتی یک مثال نقض معتبر کافی است.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q2">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۲</span>
+          <span class="q-topic">درس ۲ • فرض، حکم و تعمیم در هندسه</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) برای گزاره زیر، <strong>فرض</strong> و <strong>حکم</strong> را به زبان ریاضی بنویسید:</p>
+     <p>«در مستطیل <span class="math">ABCD</span>، قطرها با یکدیگر برابرند.»</p>
+     <p>ب) ثابت کرده‌ایم در مثلث متساوی‌الساقین <span class="math">ABC</span> (<span class="math">AB = AC</span>)، نیمساز زاویه رأس <span class="math">A</span> میانه ضلع مقابل نیز هست. آیا می‌توان این نتیجه را به نیمساز زاویه <span class="math">B</span> نیز تعمیم داد؟ چرا؟</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> فرض همان اطلاعات داده‌شده در صورت مسئله است و حکم همان چیزی است که باید ثابت شود. برای تعمیم یک اثبات، تمام ویژگی‌های به‌کاررفته در اثبات باید در حالت جدید هم وجود داشته باشند.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) <strong>فرض:</strong> چهارضلعی <span class="math">ABCD</span> مستطیل است (یعنی اضلاع مقابل برابر و موازی و همه زوایا <span class="math">90°</span> هستند).</li>
+          <li><strong>حکم:</strong> <span class="math">AC = BD</span>.</li>
+          <li>ب) <strong>خیر</strong>، قابل تعمیم نیست؛ زیرا در اثبات نیمساز زاویه A از برابری دو ضلع مجاور آن یعنی دو ساق (AB = AC) استفاده کردیم. اما دو ضلع مجاور زاویه B (یعنی AB و BC) در حالت کلی با هم برابر نیستند.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> در مربع، هر دو قطر دقیقاً شرایط یکسانی دارند؛ پس اثبات نیمساز بودن قطر AC قابل تعمیم به قطر BD هست، ولی در مثلث متساوی‌الساقین این تقارن فقط برای رأس A برقرار است.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q3">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۳</span>
+          <span class="q-topic">درس ۲ • اثبات مجموع زوایای داخلی مثلث</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>با توجه به شکل زیر که در آن خط <span class="math">d</span> از رأس <span class="math">A</span> به موازات ضلع <span class="math">BC</span> رسم شده است، ثابت کنید مجموع زاویه‌های داخلی هر مثلث برابر <span class="math">180°</span> است.</p><div class="figure-box">
+<svg viewBox="0 0 330 150" width="330" aria-label="اثبات مجموع زوایای داخلی مثلث با خط موازی">
+  <line x1="30" y1="34" x2="300" y2="34" stroke="var(--svg-rose)" stroke-width="2.2"/>
+  <polygon points="140,34 55,126 270,126" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <text x="140" y="24" text-anchor="middle" font-size="14" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="292" y="26" font-size="13" font-weight="800" fill="var(--svg-rose)">d</text>
+  <text x="45" y="138" font-size="14" font-weight="800" fill="var(--svg-text)">B</text>
+  <text x="272" y="138" font-size="14" font-weight="800" fill="var(--svg-text)">C</text>
+  <!-- کمان زوایا در رأس A -->
+  <path d="M 110,34 A 30,30 0 0,0 120,56" fill="none" stroke="var(--svg-amber)" stroke-width="2"/>
+  <path d="M 124,52 A 24,24 0 0,0 158,50" fill="none" stroke="var(--svg-blue)" stroke-width="2"/>
+  <path d="M 162,48 A 28,28 0 0,0 168,34" fill="none" stroke="var(--svg-green)" stroke-width="2"/>
+  <text x="103" y="54" font-size="12" font-weight="800" fill="var(--svg-amber)">۱</text>
+  <text x="140" y="68" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-blue)">۲</text>
+  <text x="176" y="52" font-size="12" font-weight="800" fill="var(--svg-green)">۳</text>
+  <!-- کمان B و C -->
+  <path d="M 80,126 A 25,25 0 0,0 72,108" fill="none" stroke="var(--svg-amber)" stroke-width="2"/>
+  <path d="M 244,126 A 26,26 0 0,1 251,112" fill="none" stroke="var(--svg-green)" stroke-width="2"/>
+</svg>
+<div class="figure-caption">خط d از رأس A به موازات ضلع BC رسم شده است (d ∥ BC)</div>
+</div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> از خاصیت دو خط موازی و خط مورب استفاده کنید تا زوایای B و C را به کنار زاویه A₂ منتقل کنید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>چون <span class="math">d ∥ BC</span> و خط <span class="math">AB</span> مورب است، دو زاویه متناوب داخلی برابرند: <span class="math"><span class="ang">A</span><sub>1</sub> = <span class="ang">B</span></span>.</li>
+          <li>چون <span class="math">d ∥ BC</span> و خط <span class="math">AC</span> مورب است، داریم: <span class="math"><span class="ang">A</span><sub>3</sub> = <span class="ang">C</span></span>.</li>
+          <li>از طرفی سه زاویه <span class="math"><span class="ang">A</span><sub>1</sub></span>، <span class="math"><span class="ang">A</span><sub>2</sub></span> و <span class="math"><span class="ang">A</span><sub>3</sub></span> روی یک خط راست (<span class="math">d</span>) قرار دارند، پس مجموعشان <span class="math">180°</span> است: <span class="math"><span class="ang">A</span><sub>1</sub> + <span class="ang">A</span><sub>2</sub> + <span class="ang">A</span><sub>3</sub> = 180°</span>.</li>
+          <li>با جای‌گذاری <span class="math"><span class="ang">B</span></span> و <span class="math"><span class="ang">C</span></span> نتیجه می‌گیریم: <span class="math"><span class="ang">B</span> + <span class="ang">A</span><sub>2</sub> + <span class="ang">C</span> = 180°</span> (حکم ثابت شد).</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> در این اثبات هیچ فرض خاصی روی نوع مثلث (مثل متساوی‌الاضلاع بودن) نگذاشتیم؛ پس برای همه مثلث‌ها معتبر است.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q4">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۴</span>
+          <span class="q-topic">درس ۲ • چندضلعی محدب و مقعر و اعتبار استدلال</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) با توجه به تعریف چندضلعی محدب، کدام‌یک از دو شکل زیر مقعر است؟ چرا؟ اگر دانش‌آموزی برای شکل (۲) بگوید «چون پاره‌خط <span class="math">MN</span> کامل درون آن است، پس محدب است»، آیا استدلال او کافی است؟</p><div class="figure-box">
+<svg viewBox="0 0 330 135" width="330" aria-label="مقایسه چندضلعی مقعر و محدب">
+  <!-- مقعر -->
+  <polygon points="35,20 130,20 130,112 85,68 35,112" fill="var(--svg-rose-fill)" stroke="var(--svg-rose)" stroke-width="2.2"/>
+  <circle cx="52" cy="86" r="3.5" fill="var(--svg-text)"/>
+  <circle cx="114" cy="86" r="3.5" fill="var(--svg-text)"/>
+  <line x1="52" y1="86" x2="114" y2="86" stroke="var(--svg-text)" stroke-width="1.6" stroke-dasharray="4 2"/>
+  <text x="48" y="78" font-size="12" font-weight="800" fill="var(--svg-text)">P</text>
+  <text x="114" y="78" font-size="12" font-weight="800" fill="var(--svg-text)">Q</text>
+  <text x="82" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-muted)">شکل (۱)</text>
+
+  <!-- محدب -->
+  <polygon points="215,20 275,20 302,68 245,114 190,68" fill="var(--svg-green-fill)" stroke="var(--svg-green)" stroke-width="2.2"/>
+  <circle cx="218" cy="70" r="3.5" fill="var(--svg-text)"/>
+  <circle cx="274" cy="70" r="3.5" fill="var(--svg-text)"/>
+  <line x1="218" y1="70" x2="274" y2="70" stroke="var(--svg-text)" stroke-width="1.6"/>
+  <text x="215" y="62" font-size="12" font-weight="800" fill="var(--svg-text)">N</text>
+  <text x="274" y="62" font-size="12" font-weight="800" fill="var(--svg-text)">M</text>
+  <text x="246" y="128" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--svg-muted)">شکل (۲)</text>
+</svg>
+</div>
+     <p>ب) درستی استدلال زیر را بررسی کنید:</p>
+     <p>«هر مستطیل یک متوازی‌الاضلاع است؛ چهارضلعی <span class="math">ABCD</span> متوازی‌الاضلاع است؛ پس <span class="math">ABCD</span> مستطیل است.»</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> چندضلعی محدب است اگر پاره‌خط واصل «هر دو نقطه دلخواه» درون آن کامل در آن قرار گیرد؛ بنابراین برای اثبات محدب بودن، بررسی فقط یک جفت نقطه کافی نیست.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) شکل (۱) <strong>مقعر</strong> است؛ زیرا نقاط P و Q درون آن هستند ولی بخشی از پاره‌خط PQ از چندضلعی بیرون می‌افتد (مثال نقض برای محدب بودن).</li>
+          <li>استدلال دانش‌آموز برای شکل (۲) <strong>کافی نیست</strong>؛ اگرچه شکل (۲) محدب است، اما بررسی فقط دو نقطه خاص M و N نمی‌تواند تضمین کند که برای <strong>همه</strong> جفت نقاط درون شکل این شرط برقرار است.</li>
+          <li>ب) استدلال <strong>نادرست</strong> است؛ عکس یک جمله درست لزوماً درست نیست. ممکن است ABCD یک لوزی یا متوازی‌الاضلاع با زوایای غیرقائمه باشد که مستطیل نیست.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> مراقب مغالطه برعکس کردن گزاره‌ها باشید: هر مربع مستطیل است، اما هر مستطیلی مربع نیست!</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q5">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۵</span>
+          <span class="q-topic">درس ۳ • حالت‌های هم‌نهشتی و اجزای متناظر</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) دو مثلث زیر با یکدیگر هم‌نهشت هستند. مقادیر مجهول <span class="math">x</span> و <span class="math">y</span> را بیابید.</p><div class="figure-box">
+<svg viewBox="0 0 340 140" width="340" aria-label="دو مثلث هم‌نهشت">
+  <polygon points="30,112 155,112 85,28" fill="var(--svg-amber-fill)" stroke="var(--svg-amber)" stroke-width="2.2"/>
+  <text x="48" y="66" font-size="13" font-weight="800" fill="var(--svg-text)">۳</text>
+  <text x="58" y="105" font-size="12" font-weight="700" fill="var(--svg-amber)">۴۰°</text>
+  <text x="115" y="105" font-size="12" font-weight="700" fill="var(--svg-amber)">۴۰°</text>
+
+  <polygon points="185,32 310,32 248,116" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <text x="289" y="84" font-size="13" font-weight="800" fill="var(--svg-text)">۳</text>
+  <text x="206" y="84" font-size="13" font-weight="800" fill="var(--svg-rose)">x = ؟</text>
+  <text x="210" y="50" font-size="12" font-weight="700" fill="var(--svg-blue)">۴۰°</text>
+  <text x="248" y="96" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--svg-rose)">y = ؟</text>
+</svg>
+<div class="figure-caption">دو مثلث هم‌نهشت هستند؛ مقادیر x و y را بیابید</div>
+</div>
+     <p>ب) پنج حالت هم‌نهشتی مثلث‌ها (سه حالت کلی و دو حالت ویژه مثلث‌های قائم‌الزاویه) را نام ببرید.</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در مثلث اول دو زاویه برابر ۴۰° هستند، پس مثلث متساوی‌الساقین است و مجموع سه زاویه ۱۸۰° می‌شود.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) در مثلث سمت چپ، دو زاویه مساوی <span class="math">40°</span> هستند؛ پس دو ضلع مقابل آن‌ها نیز برابرند (متساوی‌الساقین به ساق ۳). از هم‌نهشتی دو مثلث نتیجه می‌شود: <span class="math">x = 3</span>.</li>
+          <li>مجموع زوایای داخلی مثلث <span class="math">180°</span> است، پس زاویه رأس سوم برابر است با: <span class="math">y = 180° - (40° + 40°) = 100°</span>.</li>
+          <li>ب) سه حالت کلی هم‌نهشتی مثلث‌ها: <strong>(ض ض ض)</strong>، <strong>(ض ز ض)</strong> و <strong>(ز ض ز)</strong>. دو حالت ویژه مثلث‌های قائم‌الزاویه: <strong>وتر و یک ضلع (و ض)</strong> و <strong>وتر و یک زاویه حاده (و ز)</strong>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> دقت کنید سه زاویه برابر (ز ز ز) حالت هم‌نهشتی نیست! سه زاویه برابر فقط باعث «تشابه» مثلث‌ها می‌شود.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q6">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۶</span>
+          <span class="q-topic">درس ۳ • اثبات برابری اضلاع مقابل متوازی‌الاضلاع</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>در متوازی‌الاضلاع <span class="math">ABCD</span> قطر <span class="math">BD</span> را رسم کرده‌ایم. با استفاده از هم‌نهشتی مثلث‌ها ثابت کنید ضلع‌های مقابل متوازی‌الاضلاع با هم برابرند (<span class="math">AB = CD</span> و <span class="math">AD = BC</span>).</p><div class="figure-box">
+<svg viewBox="0 0 320 145" width="320" aria-label="متوازی‌الاضلاع ABCD با قطر BD">
+  <polygon points="80,28 280,28 240,120 40,120" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <line x1="40" y1="120" x2="280" y2="28" stroke="var(--svg-rose)" stroke-width="2.2" stroke-dasharray="6 3"/>
+  <text x="72" y="22" font-size="14" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="286" y="24" font-size="14" font-weight="800" fill="var(--svg-text)">B</text>
+  <text x="248" y="135" font-size="14" font-weight="800" fill="var(--svg-text)">C</text>
+  <text x="28" y="133" font-size="14" font-weight="800" fill="var(--svg-text)">D</text>
+  <text x="228" y="43" font-size="12" font-weight="800" fill="var(--svg-rose)">۱</text>
+  <text x="258" y="60" font-size="12" font-weight="800" fill="var(--svg-amber)">۲</text>
+  <text x="90" y="114" font-size="12" font-weight="800" fill="var(--svg-rose)">۱</text>
+  <text x="64" y="98" font-size="12" font-weight="800" fill="var(--svg-amber)">۲</text>
+</svg>
+<div class="figure-caption">متوازی‌الاضلاع ABCD با قطر رسم‌شده BD</div>
+</div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> از تعریف متوازی‌الاضلاع (موازی بودن اضلاع مقابل) و مورب BD استفاده کنید تا به حالت هم‌نهشتی (ز ض ز) برسید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li><strong>فرض:</strong> <span class="math">AB ∥ CD</span> و <span class="math">AD ∥ BC</span>. &nbsp;|&nbsp; <strong>حکم:</strong> <span class="math">AB = CD</span> و <span class="math">AD = BC</span>.</li>
+          <li>چون <span class="math">AB ∥ CD</span> و <span class="math">BD</span> مورب است، داریم: <span class="math"><span class="ang">B</span><sub>1</sub> = <span class="ang">D</span><sub>1</sub></span>.</li>
+          <li>چون <span class="math">AD ∥ BC</span> و <span class="math">BD</span> مورب است، داریم: <span class="math"><span class="ang">B</span><sub>2</sub> = <span class="ang">D</span><sub>2</sub></span>.</li>
+          <li>ضلع <span class="math">BD = BD</span> در دو مثلث مشترک است. پس به حالت <strong>(ز ض ز)</strong> داریم: <span class="math">△ABD ≅ △CDB</span>.</li>
+          <li>از تساوی اجزای متناظر دو مثلث هم‌نهشت نتیجه می‌گیریم: <span class="math">AB = CD</span> و <span class="math">AD = BC</span> (همچنین <span class="math"><span class="ang">A</span> = <span class="ang">C</span></span>).</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> چرا در این اثبات نمی‌توانیم از (ض ض ض) استفاده کنیم؟ چون برابری اضلاع مقابل همان «حکم» مسئله است و در اثبات هرگز نباید از حکم به عنوان فرض استفاده کرد!</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q7">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۷</span>
+          <span class="q-topic">درس ۳ • هم‌نهشتی در لوزی</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>در شکل زیر، <span class="math">ABCD</span> یک لوزی است و نقطه‌های <span class="math">M</span> و <span class="math">N</span> وسط‌های اضلاع <span class="math">CD</span> و <span class="math">CB</span> هستند. ثابت کنید <span class="math">△ADM ≅ △ABN</span> و سپس نتیجه بگیرید <span class="math">AM = AN</span>.</p><div class="figure-box">
+<svg viewBox="0 0 240 185" width="240" aria-label="لوزی ABCD با نقاط وسط M و N">
+  <polygon points="120,18 202,92 120,168 38,92" fill="var(--svg-amber-fill)" stroke="var(--svg-amber)" stroke-width="2.2"/>
+  <line x1="120" y1="18" x2="79" y2="130" stroke="var(--svg-blue)" stroke-width="2"/>
+  <line x1="120" y1="18" x2="161" y2="130" stroke="var(--svg-blue)" stroke-width="2"/>
+  <circle cx="79" cy="130" r="3.5" fill="var(--svg-blue)"/>
+  <circle cx="161" cy="130" r="3.5" fill="var(--svg-blue)"/>
+  <text x="120" y="13" text-anchor="middle" font-size="14" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="212" y="96" font-size="14" font-weight="800" fill="var(--svg-text)">B</text>
+  <text x="120" y="182" text-anchor="middle" font-size="14" font-weight="800" fill="var(--svg-text)">C</text>
+  <text x="22" y="96" font-size="14" font-weight="800" fill="var(--svg-text)">D</text>
+  <text x="62" y="142" font-size="13" font-weight="800" fill="var(--svg-blue)">M</text>
+  <text x="169" y="142" font-size="13" font-weight="800" fill="var(--svg-blue)">N</text>
+</svg>
+<div class="figure-caption">لوزی ABCD که M وسط CD و N وسط CB است</div>
+</div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در لوزی هر چهار ضلع با هم برابرند (پس نصف‌هایشان هم برابر است) و زاویه‌های روبه‌رو نیز با هم مساوی‌اند.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li><strong>فرض:</strong> <span class="math">ABCD</span> لوزی است، <span class="math">DM = MC</span> و <span class="math">BN = NC</span>. &nbsp;|&nbsp; <strong>حکم:</strong> <span class="math">△ADM ≅ △ABN</span> و <span class="math">AM = AN</span>.</li>
+          <li>چون همه اضلاع لوزی برابرند: <span class="math">AD = AB</span> و <span class="math">CD = CB</span>.</li>
+          <li>چون M و N وسط‌های دو ضلع برابرند، نصف‌های آن‌ها هم برابر است: <span class="math">DM = BN</span>.</li>
+          <li>در لوزی (که نوعی متوازی‌الاضلاع است) زاویه‌های روبه‌رو برابرند: <span class="math"><span class="ang">D</span> = <span class="ang">B</span></span>.</li>
+          <li>بنابراین در دو مثلث <span class="math">ADM</span> و <span class="math">ABN</span> به حالت <strong>(ض ز ض)</strong> داریم <span class="math">△ADM ≅ △ABN</span> و در نتیجه <span class="math">AM = AN</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> در نوشتن نام دو مثلث هم‌نهشت، ترتیب رئوس متناظر را رعایت کنید (A با A، D با B و M با N).</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q8">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۸</span>
+          <span class="q-topic">درس ۴ • حل مسئله با مثلث‌های قائم‌الزاویه</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>در شکل زیر نقطه <span class="math">M</span> وسط پاره‌خط <span class="math">AB</span> است (<span class="math">MA = MB</span>) و از دو نقطه <span class="math">A</span> و <span class="math">B</span> عمودهای <span class="math">AH</span> و <span class="math">BH′</span> را بر خط <span class="math">d</span> رسم کرده‌ایم. ثابت کنید <span class="math">AH = BH′</span>.</p><div class="figure-box">
+<svg viewBox="0 0 330 155" width="330" aria-label="دو مثلث قائم‌الزاویه در طرفین خط d">
+  <line x1="25" y1="78" x2="305" y2="78" stroke="var(--svg-axis)" stroke-width="2.4"/>
+  <text x="296" y="70" font-size="13" font-weight="800" fill="var(--svg-axis)">d</text>
+  <polygon points="82,78 165,78 82,22" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2"/>
+  <polygon points="248,78 165,78 248,134" fill="var(--svg-green-fill)" stroke="var(--svg-green)" stroke-width="2"/>
+  <rect x="82" y="68" width="10" height="10" fill="none" stroke="var(--svg-blue)" stroke-width="1.5"/>
+  <rect x="238" y="78" width="10" height="10" fill="none" stroke="var(--svg-green)" stroke-width="1.5"/>
+  <circle cx="165" cy="78" r="3.8" fill="var(--svg-rose)"/>
+  <text x="72" y="20" font-size="13" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="76" y="96" font-size="13" font-weight="800" fill="var(--svg-blue)">H</text>
+  <text x="165" y="66" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-rose)">M</text>
+  <text x="252" y="146" font-size="13" font-weight="800" fill="var(--svg-text)">B</text>
+  <text x="246" y="68" font-size="13" font-weight="800" fill="var(--svg-green)">H′</text>
+</svg>
+<div class="figure-caption">نقطه M وسط AB است و AH و BH′ بر خط d عمودند</div>
+</div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> دو مثلث قائم‌الزاویه AMH و BMH′ دارای وترهای برابر (طبق فرض) و دو زاویه متقابل به رأس در نقطه M هستند.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li><strong>فرض:</strong> <span class="math">MA = MB</span> و <span class="math"><span class="ang">H</span> = <span class="ang">H′</span> = 90°</span>. &nbsp;|&nbsp; <strong>حکم:</strong> <span class="math">AH = BH′</span>.</li>
+          <li>در دو مثلث قائم‌الزاویه <span class="math">△AMH</span> و <span class="math">△BMH′</span>:</li>
+          <li>۱) وترها برابرند: <span class="math">MA = MB</span> (طبق فرض).</li>
+          <li>۲) زوایای حاده در رأس M متقابل به رأس هستند، پس برابرند: <span class="math"><span class="ang">M</span><sub>1</sub> = <span class="ang">M</span><sub>2</sub></span>.</li>
+          <li>بنابراین به حالت <strong>وتر و یک زاویه حاده (و ز)</strong> داریم <span class="math">△AMH ≅ △BMH′</span> و از تساوی اجزای متناظر نتیجه می‌شود <span class="math">AH = BH′</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> هرگاه دو خط یکدیگر را قطع کردند، بلافاصله به دنبال زوایای «متقابل به رأس» بگردید که همیشه برابرند.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q9">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۹</span>
+          <span class="q-topic">درس ۲ • اثبات قضیه نیمساز زاویه</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>با توجه به شکل زیر ثابت کنید هر نقطه مانند <span class="math">P</span> که روی نیمساز زاویه <span class="math">O</span> قرار دارد، از دو ضلع آن زاویه به یک فاصله است (<span class="math">PH = PK</span>).</p><div class="figure-box">
+<svg viewBox="0 0 320 145" width="320" aria-label="نقطه روی نیمساز زاویه">
+  <line x1="40" y1="75" x2="285" y2="24" stroke="var(--svg-stroke)" stroke-width="2.2"/>
+  <line x1="40" y1="75" x2="285" y2="126" stroke="var(--svg-stroke)" stroke-width="2.2"/>
+  <line x1="40" y1="75" x2="290" y2="75" stroke="var(--svg-rose)" stroke-width="2" stroke-dasharray="5 3"/>
+  <circle cx="215" cy="75" r="4" fill="var(--svg-rose)"/>
+  <line x1="215" y1="75" x2="208" y2="40" stroke="var(--svg-blue)" stroke-width="2"/>
+  <line x1="215" y1="75" x2="208" y2="110" stroke="var(--svg-blue)" stroke-width="2"/>
+  <text x="24" y="80" font-size="14" font-weight="800" fill="var(--svg-text)">O</text>
+  <text x="225" y="71" font-size="13" font-weight="800" fill="var(--svg-rose)">P</text>
+  <text x="206" y="31" font-size="13" font-weight="800" fill="var(--svg-blue)">H</text>
+  <text x="206" y="128" font-size="13" font-weight="800" fill="var(--svg-blue)">K</text>
+  <text x="92" y="70" font-size="11.5" font-weight="800" fill="var(--svg-amber)">۱</text>
+  <text x="92" y="90" font-size="11.5" font-weight="800" fill="var(--svg-amber)">۲</text>
+</svg>
+<div class="figure-caption">نقطه P روی نیمساز زاویه O قرار دارد و PH و PK بر دو ضلع زاویه عمودند</div>
+</div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> فاصله یک نقطه از یک خط همان طول عمود وارد بر خط است؛ پس دو مثلث OPH و OPK قائم‌الزاویه‌اند و وتر مشترک OP دارند.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li><strong>فرض:</strong> <span class="math">OP</span> نیمساز زاویه O است (<span class="math"><span class="ang">O</span><sub>1</sub> = <span class="ang">O</span><sub>2</sub></span>) و <span class="math"><span class="ang">H</span> = <span class="ang">K</span> = 90°</span>. &nbsp;|&nbsp; <strong>حکم:</strong> <span class="math">PH = PK</span>.</li>
+          <li>در دو مثلث قائم‌الزاویه <span class="math">△OPH</span> و <span class="math">△OPK</span>:</li>
+          <li>۱) وتر مشترک: <span class="math">OP = OP</span>.</li>
+          <li>۲) یک زاویه حاده برابر: <span class="math"><span class="ang">O</span><sub>1</sub> = <span class="ang">O</span><sub>2</sub></span> (چون OP نیمساز است).</li>
+          <li>پس به حالت <strong>وتر و یک زاویه حاده (و ز)</strong> دو مثلث هم‌نهشت‌اند (<span class="math">△OPH ≅ △OPK</span>) و در نتیجه <span class="math">PH = PK</span>. چون نقطه P دلخواه روی نیمساز بود، این حکم برای همه نقاط نیمساز برقرار است.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> تفاوت دو قضیه مهم: اثبات «عمودمنصف» با حالت (ض ز ض) انجام می‌شود، اما اثبات «نیمساز زاویه» با حالت (و ز) انجام می‌گیرد.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q10">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۰</span>
+          <span class="q-topic">درس ۳ و ۴ • مماس‌های دایره و وترها</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) از نقطه <span class="math">M</span> خارج از دایره به مرکز <span class="math">O</span>، دو مماس <span class="math">MA</span> و <span class="math">MB</span> را بر دایره رسم کرده‌ایم. ثابت کنید <span class="math">MA = MB</span>.</p><div class="figure-box">
+<svg viewBox="0 0 320 155" width="320" aria-label="دو مماس از نقطه خارج دایره">
+  <circle cx="105" cy="78" r="54" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <circle cx="105" cy="78" r="3.5" fill="var(--svg-text)"/>
+  <circle cx="268" cy="78" r="3.8" fill="var(--svg-rose)"/>
+  <!-- نقاط تماس تقریب دقیق: cos(t)=54/163 ≈ 0.3313 => dx=17.9, dy=50.9 -->
+  <line x1="268" y1="78" x2="123" y2="27" stroke="var(--svg-rose)" stroke-width="2.2"/>
+  <line x1="268" y1="78" x2="123" y2="129" stroke="var(--svg-rose)" stroke-width="2.2"/>
+  <line x1="105" y1="78" x2="123" y2="27" stroke="var(--svg-green)" stroke-width="1.8"/>
+  <line x1="105" y1="78" x2="123" y2="129" stroke="var(--svg-green)" stroke-width="1.8"/>
+  <line x1="105" y1="78" x2="268" y2="78" stroke="var(--svg-muted)" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text x="90" y="83" font-size="14" font-weight="800" fill="var(--svg-text)">O</text>
+  <text x="276" y="83" font-size="14" font-weight="800" fill="var(--svg-rose)">M</text>
+  <text x="122" y="19" font-size="14" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="122" y="146" font-size="14" font-weight="800" fill="var(--svg-text)">B</text>
+</svg>
+<div class="figure-caption">MA و MB دو مماس رسم‌شده از نقطه M بر دایره به مرکز O هستند</div>
+</div>
+     <p>ب) در یک دایره اگر دو وتر برابر باشند، درباره کمان‌های نظیر آن‌ها چه نتیجه‌ای می‌گیریم؟</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> شعاع دایره در نقطه تماس بر خط مماس عمود است (زاویه ۹۰°). از نقطه O به M وصل کنید تا دو مثلث قائم‌الزاویه با وتر مشترک ساخته شود.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) شعاع‌های <span class="math">OA</span> و <span class="math">OB</span> در نقاط تماس بر مماس‌ها عمودند، پس <span class="math"><span class="ang">A</span> = <span class="ang">B</span> = 90°</span>.</li>
+          <li>در دو مثلث قائم‌الزاویه <span class="math">△OAM</span> و <span class="math">△OBM</span>: وتر مشترک <span class="math">OM = OM</span> و ضلع‌های <span class="math">OA = OB</span> (هر دو شعاع یک دایره‌اند).</li>
+          <li>بنابراین به حالت <strong>وتر و یک ضلع (و ض)</strong> داریم <span class="math">△OAM ≅ △OBM</span> و در نتیجه <span class="math">MA = MB</span>.</li>
+          <li>ب) در یک دایره اگر دو وتر برابر باشند، کمان‌های نظیر آن‌ها نیز با هم برابرند (و برعکس).</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> نکته کلیدی در مسائل دایره: همه شعاع‌های یک دایره با هم برابرند و شعاع بر مماس در نقطه تماس عمود است!</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q11">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۱</span>
+          <span class="q-topic">درس ۵ • شکل‌های متشابه و مقیاس نقشه</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) به هر یک از پرسش‌های زیر با ذکر دلیل پاسخ دهید (بله / خیر):</p>
+     <ul class="sub-list">
+       <li>۱) آیا هر دو مربع با هم متشابه‌اند؟</li>
+       <li>۲) آیا هر دو لوزی با هم متشابه‌اند؟</li>
+       <li>۳) آیا هر دو شکل هم‌نهشت، متشابه نیز هستند؟ (در این صورت نسبت تشابه چقدر است؟)</li>
+     </ul>
+     <p>ب) در نقشه‌ای با مقیاس <span class="math">1 : 100,000</span>، فاصله دو میدان روی نقشه <span class="math">4/5</span> سانتی‌متر است. فاصله واقعی این دو میدان چند کیلومتر است؟</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> دو چندضلعی متشابه‌اند اگر هم همه زوایای متناظر برابر باشند و هم نسبت اضلاع متناظر یکسان باشد.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>۱) <strong>بله؛</strong> در هر دو مربع، همه زاویه‌ها ۹۰° (برابر) و نسبت اضلاع متناظر یک عدد ثابت است.</li>
+          <li>۲) <strong>خیر؛</strong> هرچند اضلاع هر لوزی با هم برابرند و نسبت اضلاع ثابت می‌شود، اما زاویه‌های دو لوزی ممکن است با هم برابر نباشند.</li>
+          <li>۳) <strong>بله؛</strong> هر دو شکل هم‌نهشت با هم متشابه‌اند و نسبت تشابه آن‌ها برابر <strong>۱</strong> است.</li>
+          <li>ب) فاصله واقعی به سانتی‌متر: <span class="math">4/5 × 100,000 = 450,000</span> سانتی‌متر. برای تبدیل به کیلومتر بر <span class="math">100,000</span> تقسیم می‌کنیم: <span class="math">4/5</span> کیلومتر.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> شکل‌های همیشه متشابه: همه مربع‌ها، همه مثلث‌های متساوی‌الاضلاع، همه دایره‌ها و همه چندضلعی‌های منتظم هم‌ضلع.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch3_q12">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۲</span>
+          <span class="q-topic">درس ۵ • تشابه مثلث‌ها و محاسبه ضلع مجهول</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) در شکل زیر ابتدا مقادیر <span class="math">x</span> و <span class="math">y</span> را به کمک قضیه فیثاغورس بیابید، سپس بررسی کنید آیا دو مثلث <span class="math">ABO</span> و <span class="math">A′B′O</span> متشابه‌اند؟ (نسبت تشابه را بنویسید)</p><div class="figure-box">
+<svg viewBox="0 0 350 150" width="350" aria-label="دو مثلث قائم‌الزاویه متشابه ABO و A'B'O">
+  <polygon points="45,98 205,98 45,22" fill="var(--svg-amber-fill)" stroke="var(--svg-amber)" stroke-width="2.2"/>
+  <polygon points="205,98 285,98 285,136" fill="var(--svg-rose-fill)" stroke="var(--svg-rose)" stroke-width="2.2"/>
+  <rect x="45" y="88" width="10" height="10" fill="none" stroke="var(--svg-amber)" stroke-width="1.5"/>
+  <rect x="275" y="98" width="10" height="10" fill="none" stroke="var(--svg-rose)" stroke-width="1.5"/>
+  <text x="36" y="20" font-size="13" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="32" y="106" font-size="13" font-weight="800" fill="var(--svg-text)">B</text>
+  <text x="205" y="88" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-text)">O</text>
+  <text x="292" y="96" font-size="13" font-weight="800" fill="var(--svg-text)">B′</text>
+  <text x="292" y="144" font-size="13" font-weight="800" fill="var(--svg-text)">A′</text>
+  <text x="32" y="64" font-size="13" font-weight="800" fill="var(--svg-amber)">۶</text>
+  <text x="125" y="114" font-size="13" font-weight="800" fill="var(--svg-amber)">۸</text>
+  <text x="135" y="52" font-size="13" font-weight="800" fill="var(--svg-blue)">x</text>
+  <text x="245" y="91" font-size="13" font-weight="800" fill="var(--svg-rose)">۴</text>
+  <text x="295" y="120" font-size="13" font-weight="800" fill="var(--svg-rose)">۳</text>
+  <text x="235" y="130" font-size="13" font-weight="800" fill="var(--svg-blue)">y</text>
+</svg>
+</div>
+     <p>ب) مثلث <span class="math">ABC</span> به ضلع‌های <span class="math">4, 5, 8</span> با مثلث <span class="math">DEF</span> به ضلع‌های <span class="math">8, 10, x + 7</span> متشابه است (ضلع‌ها از کوچک به بزرگ نوشته شده‌اند). مقدار <span class="math">x</span> را بیابید.</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> برای اثبات تشابه دو مثلث در شکل، هم برابری زوایای متناظر و هم برابری نسبت اضلاع متناظر را بررسی کنید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) با قضیه فیثاغورس: <span class="math">x = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6<sup>2</sup> + 8<sup>2</sup></span></span> = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">36 + 64</span></span> = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">100</span></span> = 10</span> و <span class="math">y = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3<sup>2</sup> + 4<sup>2</sup></span></span> = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">9 + 16</span></span> = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">25</span></span> = 5</span>.</li>
+          <li>بررسی نسبت اضلاع متناظر: <span class="math"><span class="frac"><span class="num">AB</span><span class="den">A′B′</span></span> = <span class="frac"><span class="num">6</span><span class="den">3</span></span> = 2</span> ، <span class="math"><span class="frac"><span class="num">BO</span><span class="den">B′O</span></span> = <span class="frac"><span class="num">8</span><span class="den">4</span></span> = 2</span> ، <span class="math"><span class="frac"><span class="num">AO</span><span class="den">A′O</span></span> = <span class="frac"><span class="num">10</span><span class="den">5</span></span> = 2</span>.</li>
+          <li>از طرفی زوایای B و B′ هر دو ۹۰°، زوایای رأس O متقابل به رأس (برابر) و در نتیجه زوایای سوم (A و A′) هم برابرند. پس دو مثلث <strong>متشابه‌اند</strong> و نسبت تشابه برابر ۲ (یا ۱/۲) است.</li>
+          <li>ب) تناسب اضلاع متناظر: <span class="math"><span class="frac"><span class="num">8</span><span class="den">4</span></span> = <span class="frac"><span class="num">10</span><span class="den">5</span></span> = <span class="frac"><span class="num">x + 7</span><span class="den">8</span></span> = 2</span>. پس <span class="math">x + 7 = 16 ⇒ x = 9</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> در نوشتن تناسب اضلاع متشابه، حتماً ترتیب کوچک به بزرگ اضلاع هر دو مثلث را با هم متناظر قرار دهید.</div>
+      </div>
+    </article>
+
+    <div class="chapter-nav-links">
+      <a href="chapter2.html">→ فصل ۲: عددهای حقیقی</a>
+      <a href="chapter4.html">فصل ۴: توان و ریشه ←</a>
+    </div>
+    
+
+    <footer class="site-footer">
+      <div>طراحی، تألیف و گردآوری: <strong>محمدحسن پورصالحی</strong></div>
+      <div>پایگاه آموزشی ریاضی پایه نهم &bull; <span class="domain-ltr">Azarakhshphotonic.ir</span></div>
+    </footer>
+  </main>
+
+  <nav class="bottom-nav" aria-label="ناوبری صفحات">
+    <div class="bottom-nav-inner">
+      <a class="nav-item" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>خانه</span></a>
+      <a class="nav-item" href="chapter1.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="9.5" cy="12" r="5.5"/><circle cx="14.5" cy="12" r="5.5"/></svg><span>فصل ۱</span></a>
+      <a class="nav-item" href="chapter2.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="3" y1="12" x2="21" y2="12"/><circle cx="8" cy="12" r="2.2" fill="currentColor"/><circle cx="16" cy="12" r="2.2"/></svg><span>فصل ۲</span></a>
+      <a class="nav-item active" href="chapter3.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="12 4 3.5 19 20.5 19"/></svg><span>فصل ۳</span></a>
+      <a class="nav-item" href="chapter4.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 13h3l3 6 4-14h8"/></svg><span>فصل ۴</span></a>
+      <a class="nav-item" href="final-exam.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>آزمون</span></a>
+    </div>
+  </nav>
+
+  <div class="modal-backdrop" id="attendanceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-star-wrap"><svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M12 1.5L14.6 9.4L22.5 12L14.6 14.6L12 22.5L9.4 14.6L1.5 12L9.4 9.4L12 1.5Z"/>
+</svg></div>
+        <h2 id="modalTitle">پایگاه تمرین فرمانده‌ی نور</h2>
+        <p>برای ثبت حضور و ذخیره پیشرفت درسی، مشخصات خود را وارد کنید</p>
+      </div>
+      <div class="form-group">
+        <label for="studentNameInput">نام و نام خانوادگی</label>
+        <input type="text" id="studentNameInput" class="text-input" placeholder="مثلاً: علی رضایی" autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label>انتخاب کلاس</label>
+        <div class="class-grid">
+          <button type="button" class="class-btn" data-cls="۹۰۱">۹۰۱</button>
+          <button type="button" class="class-btn" data-cls="۹۰۲">۹۰۲</button>
+          <button type="button" class="class-btn" data-cls="سایر">سایر</button>
+        </div>
+      </div>
+      <div class="form-error" id="attendanceError"></div>
+      <button type="button" class="btn-primary-lg" id="attendanceSubmit" style="max-width:none;">ثبت حضور و ورود به تمرین</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

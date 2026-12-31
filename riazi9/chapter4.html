@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1e3a8a">
+  <title>فصل ۴ - توان و ریشه | ریاضی پایه نهم</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="chapter4" data-page-title="ریاضی نهم - فصل ۴ - توان و ریشه">
+
+  <header class="top-bar" id="topBar">
+    <div class="top-bar-inner">
+      <a class="brand-link" href="index.html">
+        <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M12 1.5L14.6 9.4L22.5 12L14.6 14.6L12 22.5L9.4 14.6L1.5 12L9.4 9.4L12 1.5Z"/>
+</svg>
+        <span>فصل ۴ • توان و ریشه</span>
+      </a>
+      <div class="top-controls">
+        <button type="button" class="ctrl-btn" id="btnFontDec" title="کوچک کردن متن" aria-label="کوچک کردن متن">A-</button>
+        <button type="button" class="ctrl-btn" id="btnFontInc" title="بزرگ کردن متن" aria-label="بزرگ کردن متن">A+</button>
+        <button type="button" class="ctrl-btn" id="btnTheme" title="تغییر حالت شب و روز" aria-label="تغییر حالت شب و روز">🌙</button>
+        <button type="button" class="ctrl-btn" id="btnFullscreen" title="تمام‌صفحه" aria-label="تمام‌صفحه">⛶</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="page-banner">
+      <h1>فصل ۴: توان و ریشه</h1>
+      <p>۱۲ سوال منتخب از دروس توان صحیح، نماد علمی، ریشه‌گیری، و جمع و تفریق و گویا کردن رادیکال‌ها</p>
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;margin-bottom:5px;">
+        <span id="chapterProgressLabel">۰ از ۱۲ سوال تسلط یافتید (۰٪)</span>
+        <span>۱۲ سوال استاندارد</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="chapterProgressFill"></div></div>
+    </section>
+
+    <div class="filter-bar" role="tablist" aria-label="فیلتر مرور شب امتحان">
+      <button type="button" class="filter-chip active" data-filter="all">همه سوالات <span class="chip-count" id="cntAll">۱۲</span></button>
+      <button type="button" class="filter-chip" data-filter="review">🔁 مرور شب امتحان <span class="chip-count" id="cntReview">۰</span></button>
+      <button type="button" class="filter-chip" data-filter="pending">⏳ حل‌نشده <span class="chip-count" id="cntPending">۱۲</span></button>
+      <button type="button" class="filter-chip" data-filter="mastered">✅ بلد بودم <span class="chip-count" id="cntMastered">۰</span></button>
+    </div>
+
+    <div class="empty-filter" id="emptyFilterMsg">سوالی در این فیلتر وجود ندارد. برای دیدن همه سوالات روی «همه سوالات» بزنید.</div>
+
+    
+    <article class="q-card" data-qid="ch4_q1">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱</span>
+          <span class="q-topic">درس ۱ • مفهوم توان منفی و صفر</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>حاصل هر یک از عبارت‌های زیر را به ساده‌ترین صورت محاسبه کنید:</p>
+     <ul class="sub-list cols-2">
+       <li>الف) <span class="math">(<span class="frac"><span class="num">2</span><span class="den">3</span></span>)<sup>-3</sup></span></li>
+       <li>ب) <span class="math">3<sup>-1</sup> + 4<sup>-1</sup></span></li>
+       <li>ج) <span class="math">-5<sup>-2</sup></span> و <span class="math">(-5)<sup>-2</sup></span></li>
+       <li>د) <span class="math">(-2)<sup>0</sup> + (3<sup>-1</sup>)<sup>-1</sup></span></li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> توان منفی پایه را معکوس می‌کند (مثبت یا منفی بودن خود پایه را عوض نمی‌کند!). همچنین دقت کنید در −5⁻² علامت منفی زیر توان نیست.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) معکوس کردن کسر و مثبت کردن توان: <span class="math">(<span class="frac"><span class="num">2</span><span class="den">3</span></span>)<sup>-3</sup> = (<span class="frac"><span class="num">3</span><span class="den">2</span></span>)<sup>3</sup> = <span class="frac"><span class="num">27</span><span class="den">8</span></span></span>.</li>
+          <li>ب) ابتدا توان‌های منفی را به کسر تبدیل می‌کنیم و مخرج مشترک می‌گیریم: <span class="math"><span class="frac"><span class="num">1</span><span class="den">3</span></span> + <span class="frac"><span class="num">1</span><span class="den">4</span></span> = <span class="frac"><span class="num">4 + 3</span><span class="den">12</span></span> = <span class="frac"><span class="num">7</span><span class="den">12</span></span></span>.</li>
+          <li>ج) <span class="math">-5<sup>-2</sup> = -<span class="frac"><span class="num">1</span><span class="den">25</span></span></span> (منفی بیرون از توان است) اما <span class="math">(-5)<sup>-2</sup> = <span class="frac"><span class="num">1</span><span class="den">(-5)<sup>2</sup></span></span> = +<span class="frac"><span class="num">1</span><span class="den">25</span></span></span>.</li>
+          <li>د) هر عدد غیرصفر به توان صفر برابر ۱ است و توان در توان ضرب می‌شود: <span class="math">1 + 3<sup>(-1)×(-1)</sup> = 1 + 3<sup>1</sup> = 4</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> اشتباه بسیار رایج: 3⁻¹ + 4⁻¹ هرگز برابر 7⁻¹ نیست! برای جمع اعداد توان‌دار حتماً آن‌ها را به کسر تبدیل کرده و مخرج مشترک بگیرید.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q2">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۲</span>
+          <span class="q-topic">درس ۱ • قوانین ضرب، تقسیم و توانِ توان</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>عبارت‌های زیر را به صورت یک عبارت توان‌دار ساده بنویسید (<span class="math">x, y, z ≠ 0</span>):</p>
+     <ul class="sub-list">
+       <li>الف) <span class="math"><span class="frac"><span class="num">2<sup>8</sup> × 5<sup>10</sup></span><span class="den">2<sup>6</sup> × 5<sup>9</sup></span></span></span></li>
+       <li>ب) <span class="math"><span class="frac"><span class="num">x<sup>5</sup> · y<sup>3</sup> · z</span><span class="den">x<sup>-2</sup> · y<sup>7</sup> · z<sup>2</sup></span></span></span></li>
+       <li>ج) <span class="math">[(-<span class="frac"><span class="num">2</span><span class="den">5</span></span>)<sup>-2</sup>]<sup>-1</sup></span></li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در تقسیم توان‌های هم‌پایه، توان مخرج را از توان صورت کم می‌کنیم (مراقب دو منفی پشت سر هم باشید!). در توانِ توان، توان‌ها در هم ضرب می‌شوند.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) تفریق توان‌های هم‌پایه: <span class="math">2<sup>8-6</sup> × 5<sup>10-9</sup> = 2<sup>2</sup> × 5<sup>1</sup> = 4 × 5 = 20</span>.</li>
+          <li>ب) <span class="math">x<sup>5 - (-2)</sup> · y<sup>3 - 7</sup> · z<sup>1 - 2</sup> = x<sup>7</sup> · y<sup>-4</sup> · z<sup>-1</sup> = <span class="frac"><span class="num">x<sup>7</sup></span><span class="den">y<sup>4</sup> z</span></span></span>.</li>
+          <li>ج) ضرب توان‌ها: <span class="math">(-2) × (-1) = +2</span> پس داریم: <span class="math">(-<span class="frac"><span class="num">2</span><span class="den">5</span></span>)<sup>2</sup> = <span class="frac"><span class="num">4</span><span class="den">25</span></span></span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> در کسرهای جبری، تفریق توان منفی یعنی جمع! مثلاً x⁵ ÷ x⁻² می‌شود x⁵⁻⁽⁻²⁾ = x⁷ نه x³!</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q3">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۳</span>
+          <span class="q-topic">درس ۱ • معادلات توانی و مقایسه اعداد توان‌دار</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) در هر تساوی مقدار <span class="math">x</span> را پیدا کنید:</p>
+     <ul class="sub-list cols-2">
+       <li>۱) <span class="math">5<sup>x</sup> × 5<sup>-4</sup> = 5<sup>6</sup></span></li>
+       <li>۲) <span class="math">5<sup>x</sup> ÷ 5<sup>-2</sup> = 5<sup>6</sup></span></li>
+     </ul>
+     <p>ب) سه عدد <span class="math">16<sup>2</sup></span>، <span class="math">8<sup>4</sup></span> و <span class="math">2<sup>11</sup></span> را با هم مقایسه کنید و از کوچک به بزرگ بنویسید.</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> برای مقایسه اعداد توان‌دار با پایه‌های مختلف (۱۶، ۸ و ۲)، همه آن‌ها را به یک پایه مشترک یعنی پایه ۲ تبدیل کنید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف-۱) در ضرب هم‌پایه‌ها توان‌ها جمع می‌شوند: <span class="math">x + (-4) = 6 ⇒ x = 10</span>.</li>
+          <li>الف-۲) در تقسیم هم‌پایه‌ها توان‌ها کم می‌شوند: <span class="math">x - (-2) = 6 ⇒ x + 2 = 6 ⇒ x = 4</span>.</li>
+          <li>ب) تبدیل همه پایه‌ها به پایه ۲: <span class="math">16<sup>2</sup> = (2<sup>4</sup>)<sup>2</sup> = 2<sup>8</sup></span> و <span class="math">8<sup>4</sup> = (2<sup>3</sup>)<sup>4</sup> = 2<sup>12</sup></span> و عدد سوم <span class="math">2<sup>11</sup></span>.</li>
+          <li>مقایسه توان‌ها (<span class="math">8 < 11 < 12</span>): پس <span class="math">16<sup>2</sup> < 2<sup>11</sup> < 8<sup>4</sup></span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> برای مقایسه دو عدد مثل (0/5)⁻² و (0/4)⁻²، ابتدا توان منفی را با معکوس کردن کسرها مثبت کنید: (2)² = 4 در برابر (2/5)² = 6/25.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q4">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۴</span>
+          <span class="q-topic">درس ۱ • ساده‌سازی عبارت‌های ترکیبی توان صحیح</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>حاصل هر یک از عبارت‌های زیر را با تجزیه پایه‌ها به دست آورید:</p>
+     <ul class="sub-list cols-2">
+       <li>الف) <span class="math">(<span class="frac"><span class="num">1</span><span class="den">3</span></span>)<sup>-10</sup> × 27<sup>-3</sup></span></li>
+       <li>ب) <span class="math"><span class="frac"><span class="num">3<sup>-5</sup> × 10<sup>-5</sup> × 25</span><span class="den">2<sup>-5</sup> × 15<sup>-5</sup></span></span></span></li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> از قانون aᵐ × bᵐ = (a × b)ᵐ استفاده کنید تا ضرب و تقسیم عددهایی که توان یکسان (مثلاً ۵-) دارند بسیار سریع ساده شود!</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) <span class="math">(<span class="frac"><span class="num">1</span><span class="den">3</span></span>)<sup>-10</sup> = 3<sup>10</sup></span> و <span class="math">27<sup>-3</sup> = (3<sup>3</sup>)<sup>-3</sup> = 3<sup>-9</sup></span>. پس حاصل ضرب برابر است با: <span class="math">3<sup>10</sup> × 3<sup>-9</sup> = 3<sup>1</sup> = 3</span>.</li>
+          <li>ب) در صورت و مخرج، توان‌های ۵- را ترکیب می‌کنیم: <span class="math">3<sup>-5</sup> × 10<sup>-5</sup> = 30<sup>-5</sup></span> و <span class="math">2<sup>-5</sup> × 15<sup>-5</sup> = 30<sup>-5</sup></span>.</li>
+          <li>کسر می‌شود: <span class="math"><span class="frac"><span class="num">30<sup>-5</sup> × 25</span><span class="den">30<sup>-5</sup></span></span> = 25</span> (عامل <span class="math">30<sup>-5</sup></span> از صورت و مخرج ساده می‌شود!).</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> وقتی در یک کسر چندین عدد توان یکسان دارند (مثل ۵-)، آن‌ها را زیر یک توان مشترک جمع کنید تا بلافاصله با هم ساده شوند.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q5">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۵</span>
+          <span class="q-topic">درس ۲ • نماد علمی و نمایش اعشاری</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) عددهای زیر را با نماد علمی نمایش دهید:</p>
+     <ul class="sub-list cols-2">
+       <li>۱) شعاع خورشید: <span class="math">695,000</span> کیلومتر</li>
+       <li>۲) اندازه یک باکتری: <span class="math">0/0000005</span> متر</li>
+       <li>۳) <span class="math">0/0137</span></li>
+       <li>۴) <span class="math">125/39</span></li>
+     </ul>
+     <p>ب) نمایش اعشاری عددهای <span class="math">5/2 × 10<sup>-3</sup></span> و <span class="math">6/18 × 10<sup>7</sup></span> را بنویسید.</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در نماد علمی a × 10ⁿ، عدد a باید دقیقاً یک رقم صحیح غیرصفر داشته باشد (1 ≤ a < 10). حرکت ممیز به چپ توان را مثبت و به راست توان را منفی می‌کند.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>۱) ممیز ۵ رقم به چپ می‌رود: <span class="math">6/95 × 10<sup>5</sup></span>.</li>
+          <li>۲) ممیز ۷ رقم به راست می‌رود: <span class="math">5 × 10<sup>-7</sup></span>.</li>
+          <li>۳) ممیز ۲ رقم به راست می‌رود: <span class="math">1/37 × 10<sup>-2</sup></span>.</li>
+          <li>۴) ممیز ۲ رقم به چپ می‌رود: <span class="math">1/2539 × 10<sup>2</sup></span>.</li>
+          <li>ب) <span class="math">5/2 × 10<sup>-3</sup> = 0/0052</span> (ممیز ۳ رقم به چپ) و <span class="math">6/18 × 10<sup>7</sup> = 61,800,000</span> (ممیز ۷ رقم به راست).</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> برای اعداد کوچک‌تر از ۱، توان ۱۰ همیشه منفی است و برای اعداد بزرگ‌تر یا مساوی ۱۰، توان ۱۰ همیشه مثبت است.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q6">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۶</span>
+          <span class="q-topic">درس ۲ • محاسبات و مسائل کاربردی با نماد علمی</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) حاصل عبارت‌های زیر را محاسبه کرده و پاسخ نهایی را با <strong>نماد علمی</strong> بنویسید:</p>
+     <ul class="sub-list cols-2">
+       <li>۱) <span class="math">(3 × 10<sup>8</sup>) × (3/6 × 10<sup>5</sup>)</span></li>
+       <li>۲) <span class="math"><span class="frac"><span class="num">12/5 × 10<sup>-3</sup></span><span class="den">25 × 10<sup>-19</sup></span></span></span></li>
+     </ul>
+     <p>ب) جرم یک اتم هیدروژن حدود <span class="math">10<sup>-24</sup></span> گرم است. جرم یک وزنه <span class="math">100</span> کیلوگرمی چند برابر جرم یک اتم هیدروژن است؟</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> ابتدا عددهای اعشاری را در هم ضرب/تقسیم کنید و توان‌های ۱۰ را جداگانه حساب کنید؛ در نهایت اگر عدد اول بین ۱ تا ۱۰ نبود، ممیز آن را اصلاح کنید!</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف-۱) <span class="math">(3 × 3/6) × 10<sup>8+5</sup> = 10/8 × 10<sup>13</sup></span>. چون ۱۰/۸ بزرگ‌تر از ۱۰ است، یک رقم به چپ می‌بریم و به توان ۱ اضافه می‌کنیم: <span class="math">1/08 × 10<sup>14</sup></span>.</li>
+          <li>الف-۲) <span class="math"><span class="frac"><span class="num">12/5</span><span class="den">25</span></span> × 10<sup>-3 - (-19)</sup> = 0/5 × 10<sup>16</sup></span>. چون ۰/۵ کوچک‌تر از ۱ است، ممیز را یک رقم به راست می‌بریم و از توان ۱ کم می‌کنیم: <span class="math">5 × 10<sup>15</sup></span>.</li>
+          <li>ب) تبدیل واحد: <span class="math">100</span> کیلوگرم برابر <span class="math">100 × 1000 = 100,000 = 10<sup>5</sup></span> گرم است.</li>
+          <li>نسبت دو جرم: <span class="math"><span class="frac"><span class="num">10<sup>5</sup></span><span class="den">10<sup>-24</sup></span></span> = 10<sup>5 - (-24)</sup> = 10<sup>29</sup></span> برابر.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> فراموش نکنید در مسائل فیزیکی (کیلوگرم و گرم)، ابتدا واحدها را یکسان کنید و در پایان حتماً چک کنید جواب نهایی شرط 1 ≤ a < 10 را داشته باشد.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q7">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۷</span>
+          <span class="q-topic">درس ۳ • ریشه دوم و ریشه سوم</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) حاصل هر یک از ریشه‌های زیر را به دست آورید:</p>
+     <ul class="sub-list cols-2">
+       <li>۱) <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">-27</span></span></span></li>
+       <li>۲) <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">-<span class="frac"><span class="num">8</span><span class="den">1000</span></span></span></span></span></li>
+       <li>۳) <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body"><span class="frac"><span class="num">27</span><span class="den">125</span></span></span></span></span></li>
+       <li>۴) ریشه‌های دوم عدد <span class="math"><span class="frac"><span class="num">49</span><span class="den">16</span></span></span></li>
+     </ul>
+     <p>ب) درستی یا نادرستی عبارت‌های جدول زیر را مشخص کنید:</p><div class="data-table-wrap">
+<table class="math-table">
+  <thead>
+    <tr><th>عبارت</th><th><span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">(-5)<sup>2</sup></span></span> = -5</span></th><th><span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">-8</span></span> = -2</span></th><th><span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">(-5)<sup>3</sup></span></span> = -5</span></th><th><span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">1/44</span></span> = 1/2</span></th></tr>
+  </thead>
+  <tbody>
+    <tr><th>درست / نادرست</th><td>؟</td><td>؟</td><td>؟</td><td>؟</td></tr>
+  </tbody>
+</table>
+</div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> اعداد منفی ریشه دوم حقیقی ندارند، اما هر عدد حقیقی (مثبت، منفی یا صفر) دقیقاً یک ریشه سوم دارد. همچنین ریشه دومِ یک عدد مثبت دو مقدار قرینه دارد.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) ۱) <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">-27</span></span> = -3</span> &nbsp;|&nbsp; ۲) <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">-<span class="frac"><span class="num">8</span><span class="den">1000</span></span></span></span> = -<span class="frac"><span class="num">2</span><span class="den">10</span></span> = -0/2</span> &nbsp;|&nbsp; ۳) <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body"><span class="frac"><span class="num">27</span><span class="den">125</span></span></span></span> = <span class="frac"><span class="num">3</span><span class="den">5</span></span></span>.</li>
+          <li>۴) ریشه‌های دوم <span class="math"><span class="frac"><span class="num">49</span><span class="den">16</span></span></span> دو عدد <span class="math">+<span class="frac"><span class="num">7</span><span class="den">4</span></span></span> و <span class="math">-<span class="frac"><span class="num">7</span><span class="den">4</span></span></span> هستند.</li>
+          <li>ب) <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">(-5)<sup>2</sup></span></span> = -5</span>: <strong>نادرست</strong> (حاصل <span class="math"><span class="abs">-5</span> = +5</span> است).</li>
+          <li><span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">-8</span></span> = -2</span>: <strong>درست</strong> &nbsp;|&nbsp; <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">(-5)<sup>3</sup></span></span> = -5</span>: <strong>درست</strong> &nbsp;|&nbsp; <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">1/44</span></span> = 1/2</span>: <strong>درست</strong> (چون <span class="math">(1/2)<sup>2</sup> = 1/44</span>).</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> تفاوت مهم: وقتی می‌پرسند «ریشه‌های دوم ۹ چیست؟» هر دو عدد <span class="math">+3</span> و <span class="math">-3</span> را بنویسید، ولی وقتی می‌نویسند <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">9</span></span></span>، حاصل فقط <span class="math">+3</span> است!</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q8">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۸</span>
+          <span class="q-topic">درس ۳ • ساده‌سازی جبری رادیکال با شرط علامت</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) اگر <span class="math">x > 0</span> و <span class="math">y < 0</span> باشد، عبارت <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">x<sup>2</sup></span></span> - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">y<sup>2</sup></span></span></span> را بدون رادیکال و قدر مطلق ساده کنید.</p>
+     <p>ب) اگر <span class="math">x < 0</span> باشد، حاصل <span class="math">2<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">x<sup>2</sup></span></span> - x</span> را به دست آورید.</p>
+     <p>ج) تساوی <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">x<sup>2</sup></span></span> = (<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">x</span></span>)<sup>2</sup></span> به چه شرطی برقرار است؟</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> همیشه اول √(x²) را برابر |x| قرار دهید و سپس با توجه به علامت داده‌شده در سوال، قدر مطلق را باز کنید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">x<sup>2</sup></span></span> - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">y<sup>2</sup></span></span> = <span class="abs">x</span> - <span class="abs">y</span></span>. چون <span class="math">x > 0</span> پس <span class="math"><span class="abs">x</span> = x</span> و چون <span class="math">y < 0</span> پس <span class="math"><span class="abs">y</span> = -y</span>.</li>
+          <li>جای‌گذاری: <span class="math">x - (-y) = x + y</span>.</li>
+          <li>ب) <span class="math">2<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">x<sup>2</sup></span></span> - x = 2<span class="abs">x</span> - x</span>. چون <span class="math">x < 0</span>، داریم <span class="math"><span class="abs">x</span> = -x</span>، پس: <span class="math">2(-x) - x = -2x - x = -3x</span>.</li>
+          <li>ج) سمت راست (<span class="math">(<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">x</span></span>)<sup>2</sup></span>) فقط زمانی معنی دارد که <span class="math">x ≥ 0</span> باشد (عدد منفی زیر رادیکال فرجه ۲ تعریف نمی‌شود). پس تساوی فقط به شرط <span class="math">x ≥ 0</span> درست است.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> هنگام جای‌گذاری قدر مطلق منفی مثل |y| = -y بعد از علامت منها، حتماً پرانتز بگذارید (−(−y) = +y) تا علامت اشتباه نشود.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q9">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۹</span>
+          <span class="q-topic">درس ۳ • ضرب و تقسیم رادیکال‌ها</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) حاصل عبارت‌های زیر را به ساده‌ترین صورت بیابید:</p>
+     <ul class="sub-list">
+       <li>۱) <span class="math">2<span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">-2</span></span> × 5<span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">4</span></span></span></li>
+       <li>۲) <span class="math"><span class="frac"><span class="num"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">18</span></span> × <span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">60</span></span></span><span class="den"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span></span></span></span></li>
+       <li>۳) <span class="math"><span class="frac"><span class="num"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">8</span></span> × <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span></span><span class="den"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">10</span></span></span></span></span></li>
+     </ul>
+     <p>ب) توضیح دهید چرا تساوی <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">8</span></span> + <span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">27</span></span> = <span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">8 + 27</span></span></span> نادرست است؟</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> ضرب و تقسیم رادیکال‌های هم‌فرجه را می‌توان زیر یک رادیکال برد، اما این قانون برای جمع و تفریق هرگز برقرار نیست!</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف-۱) ضرب عددهای بیرون و داخل رادیکال: <span class="math">(2 × 5)<span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">(-2) × 4</span></span> = 10<span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">-8</span></span> = 10 × (-2) = -20</span>.</li>
+          <li>الف-۲) همه را زیر یک رادیکال فرجه ۳ می‌بریم: <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body"><span class="frac"><span class="num">18 × 60</span><span class="den">5</span></span></span></span> = <span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">18 × 12</span></span> = <span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">216</span></span> = 6</span>.</li>
+          <li>الف-۳) زیر یک رادیکال فرجه ۲: <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body"><span class="frac"><span class="num">8 × 5</span><span class="den">10</span></span></span></span> = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">4</span></span> = 2</span>.</li>
+          <li>ب) سمت چپ برابر <span class="math">2 + 3 = 5</span> است، در حالی که سمت راست برابر <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">35</span></span></span> است که از ۴ هم کوچک‌تر است (<span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">64</span></span> = 4</span>)؛ پس <span class="math">5 ≠ <span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">35</span></span></span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> قانون طلایی: رادیکال روی ضرب و تقسیم پخش می‌شود، ولی روی جمع و تفریق هرگز پخش نمی‌شود!</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q10">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۰</span>
+          <span class="q-topic">درس ۴ • جمع، تفریق و ضرب عبارت‌های رادیکالی</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>عبارت‌های زیر را ساده کنید:</p>
+     <ul class="sub-list">
+       <li>الف) <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">72</span></span> - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">32</span></span> + <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">18</span></span></span></li>
+       <li>ب) <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">50</span></span> + <span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">24</span></span> + <span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">81</span></span></span></li>
+       <li>ج) <span class="math">(<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span> + <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span>)(2<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span> - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span>)</span></li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> ابتدا هر رادیکال را با خارج کردن بزرگ‌ترین مربع کامل (برای فرجه ۲) یا مکعب کامل (برای فرجه ۳) ساده کنید، سپس جملات متشابه را جمع ببندید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">72</span></span> = 6<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span></span> ، <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">32</span></span> = 4<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span></span> ، <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">18</span></span> = 3<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span></span>. پس حاصل: <span class="math">(6 - 4 + 3)<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span> = 5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span></span>.</li>
+          <li>ب) <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">50</span></span> = 5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span></span> ، <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">24</span></span> = <span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">8 × 3</span></span> = 2<span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span></span> ، <span class="math"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">81</span></span> = <span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">27 × 3</span></span> = 3<span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span></span>.</li>
+          <li>جمع بخش‌های متشابه: <span class="math">5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span> + 5<span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span></span> (این دو جمله فرجه متفاوت دارند و دیگر جمع نمی‌شوند).</li>
+          <li>ج) ضرب پرانتزها: <span class="math">2<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6</span></span> - 2 + 6 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6</span></span> = 4 + <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6</span></span></span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> برای ساده‌سازی سریع، مربع‌های کامل (۴، ۹، ۱۶، ۲۵، ۳۶، ۴۹، ۶۴) و مکعب‌های کامل (۸، ۲۷، ۶۴، ۱۲۵) را در ذهن داشته باشید.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q11">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۱</span>
+          <span class="q-topic">درس ۴ • گویا کردن مخرج کسرها (فرجه ۲ و ۳)</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>مخرج هر یک از کسرهای زیر را گویا کنید (<span class="math">a ≠ 0</span>):</p>
+     <ul class="sub-list cols-2">
+       <li>الف) <span class="math"><span class="frac"><span class="num">5</span><span class="den">2<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span></span></span></span></li>
+       <li>ب) <span class="math"><span class="frac"><span class="num">12</span><span class="den"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6</span></span></span></span></span></li>
+       <li>ج) <span class="math"><span class="frac"><span class="num">3</span><span class="den"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span></span></span></span></li>
+       <li>د) <span class="math"><span class="frac"><span class="num">2</span><span class="den"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">a<sup>2</sup></span></span></span></span></span></li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> برای گویا کردن مخرج با فرجه ۲ صورت و مخرج را در همان رادیکال ضرب می‌کنیم؛ اما برای فرجه ۳ باید توان زیر رادیکال در مخرج به ۳ کامل شود!</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) ضرب در <span class="math"><span class="frac"><span class="num"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span></span><span class="den"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span></span></span></span>: <span class="math"><span class="frac"><span class="num">5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span></span><span class="den">2 × 3</span></span> = <span class="frac"><span class="num">5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span></span><span class="den">6</span></span></span>.</li>
+          <li>ب) ضرب در <span class="math"><span class="frac"><span class="num"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6</span></span></span><span class="den"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6</span></span></span></span></span>: <span class="math"><span class="frac"><span class="num">12<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6</span></span></span><span class="den">6</span></span> = 2<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6</span></span></span>.</li>
+          <li>ج) چون <span class="math">5 = 5<sup>1</sup></span> است، دو عامل ۵ دیگر لازم دارد؛ ضرب در <span class="math"><span class="frac"><span class="num"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">5<sup>2</sup></span></span></span><span class="den"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">5<sup>2</sup></span></span></span></span></span>: <span class="math"><span class="frac"><span class="num">3<span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">25</span></span></span><span class="den">5</span></span></span>.</li>
+          <li>د) چون <span class="math">a<sup>2</sup></span> یک عامل <span class="math">a</span> کم دارد تا <span class="math">a<sup>3</sup></span> شود، ضرب در <span class="math"><span class="frac"><span class="num"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">a</span></span></span><span class="den"><span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">a</span></span></span></span></span>: <span class="math"><span class="frac"><span class="num">2<span class="rad"><span class="rad-idx">3</span><span class="rad-sym">&radic;</span><span class="rad-body">a</span></span></span><span class="den">a</span></span></span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> اشتباه رایج در فرجه ۳: برای گویا کردن 1/∛5، ضرب در ∛5 کافی نیست (می‌شود ∛25)! حتماً باید در ∛(5²) ضرب کنید تا مخرج شود ∛(5³) = 5.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch4_q12">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۲</span>
+          <span class="q-topic">درس ۴ • کاربرد رادیکال‌ها در مسائل هندسی</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>با توجه به دو شکل زیر پاسخ دهید:</p><div class="figure-box">
+<svg viewBox="0 0 340 155" width="340" aria-label="مثلث متساوی‌الاضلاع و مربع محاطی MNPQ">
+  <!-- مثلث متساوی‌الاضلاع به ضلع a -->
+  <polygon points="88,20 26,128 150,128" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <line x1="88" y1="20" x2="88" y2="128" stroke="var(--svg-rose)" stroke-width="2" stroke-dasharray="5 3"/>
+  <rect x="88" y="118" width="10" height="10" fill="none" stroke="var(--svg-rose)" stroke-width="1.5"/>
+  <text x="48" y="74" font-size="13" font-weight="800" fill="var(--svg-blue)">a</text>
+  <text x="128" y="74" font-size="13" font-weight="800" fill="var(--svg-blue)">a</text>
+  <text x="98" y="80" font-size="13" font-weight="800" fill="var(--svg-rose)">h</text>
+  <text x="56" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-text)">a/۲</text>
+  <text x="120" y="144" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-text)">a/۲</text>
+
+  <!-- مربع ABCD و مربع محاطی MNPQ -->
+  <rect x="200" y="22" width="106" height="106" fill="var(--svg-amber-fill)" stroke="var(--svg-amber)" stroke-width="2.2"/>
+  <polygon points="253,22 306,75 253,128 200,75" fill="var(--svg-green-fill)" stroke="var(--svg-green)" stroke-width="2.2"/>
+  <text x="190" y="20" font-size="12" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="311" y="20" font-size="12" font-weight="800" fill="var(--svg-text)">B</text>
+  <text x="311" y="138" font-size="12" font-weight="800" fill="var(--svg-text)">C</text>
+  <text x="190" y="138" font-size="12" font-weight="800" fill="var(--svg-text)">D</text>
+  <text x="253" y="16" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-green)">M</text>
+  <text x="317" y="79" font-size="12" font-weight="800" fill="var(--svg-green)">N</text>
+  <text x="253" y="144" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-green)">P</text>
+  <text x="187" y="79" font-size="12" font-weight="800" fill="var(--svg-green)">Q</text>
+</svg>
+<div class="figure-caption">شکل (الف): مثلث متساوی‌الاضلاع به ضلع a &nbsp;|&nbsp; شکل (ب): مربع محاطی MNPQ</div>
+</div>
+     <ul class="sub-list">
+       <li>الف) در مثلث متساوی‌الاضلاع به ضلع <span class="math">a</span>، اندازه ارتفاع <span class="math">h</span> و مساحت مثلث را بر حسب <span class="math">a</span> به دست آورید.</li>
+       <li>ب) نقاط <span class="math">M, N, P, Q</span> وسط‌های اضلاع مربع <span class="math">ABCD</span> هستند. اگر مساحت مربع <span class="math">ABCD</span> برابر <span class="math">100</span> متر مربع باشد، محیط مربع <span class="math">MNPQ</span> چقدر است؟</li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در هر دو شکل از قضیه فیثاغورس در مثلث قائم‌الزاویه استفاده کنید و پاسخ نهایی را به ساده ترین صورت رادیکالی بنویسید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) در مثلث قائم‌الزاویه (نصف مثلث متساوی‌الاضلاع): <span class="math">h<sup>2</sup> + (<span class="frac"><span class="num">a</span><span class="den">2</span></span>)<sup>2</sup> = a<sup>2</sup> ⇒ h<sup>2</sup> = a<sup>2</sup> - <span class="frac"><span class="num">a<sup>2</sup></span><span class="den">4</span></span> = <span class="frac"><span class="num">3a<sup>2</sup></span><span class="den">4</span></span></span>.</li>
+          <li>با جذر گرفتن (<span class="math">a > 0</span>): <span class="math">h = <span class="frac"><span class="num"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span> a</span><span class="den">2</span></span></span>. مساحت مثلث: <span class="math">S = <span class="frac"><span class="num">a × h</span><span class="den">2</span></span> = <span class="frac"><span class="num"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span> a<sup>2</sup></span><span class="den">4</span></span></span>.</li>
+          <li>ب) مساحت مربع بزرگ ۱۰۰ است، پس ضلع آن <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">100</span></span> = 10</span> متر و نصف هر ضلع (<span class="math">AM = AQ</span>) برابر ۵ متر است.</li>
+          <li>در مثلث قائم‌الزاویه <span class="math">AMQ</span>: <span class="math">MQ = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5<sup>2</sup> + 5<sup>2</sup></span></span> = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">50</span></span> = 5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span></span> متر.</li>
+          <li>محیط مربع <span class="math">MNPQ</span> برابر است با: <span class="math">4 × 5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span> = 20<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span></span> متر.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> پاسخ مسائل هندسی رادیکالی را در پایان بدون تقریب اعشاری و به شکل ساده (مثلاً 20√2) نگه دارید، مگر اینکه سوال مقدار تقریبی خواسته باشد.</div>
+      </div>
+    </article>
+
+    <div class="chapter-nav-links">
+      <a href="chapter3.html">→ فصل ۳: استدلال و هندسه</a>
+      <a href="final-exam.html">آزمون جامع ۲۰ نمره‌ای ←</a>
+    </div>
+    
+
+    <footer class="site-footer">
+      <div>طراحی، تألیف و گردآوری: <strong>محمدحسن پورصالحی</strong></div>
+      <div>پایگاه آموزشی ریاضی پایه نهم &bull; <span class="domain-ltr">Azarakhshphotonic.ir</span></div>
+    </footer>
+  </main>
+
+  <nav class="bottom-nav" aria-label="ناوبری صفحات">
+    <div class="bottom-nav-inner">
+      <a class="nav-item" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>خانه</span></a>
+      <a class="nav-item" href="chapter1.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="9.5" cy="12" r="5.5"/><circle cx="14.5" cy="12" r="5.5"/></svg><span>فصل ۱</span></a>
+      <a class="nav-item" href="chapter2.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="3" y1="12" x2="21" y2="12"/><circle cx="8" cy="12" r="2.2" fill="currentColor"/><circle cx="16" cy="12" r="2.2"/></svg><span>فصل ۲</span></a>
+      <a class="nav-item" href="chapter3.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="12 4 3.5 19 20.5 19"/></svg><span>فصل ۳</span></a>
+      <a class="nav-item active" href="chapter4.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 13h3l3 6 4-14h8"/></svg><span>فصل ۴</span></a>
+      <a class="nav-item" href="final-exam.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>آزمون</span></a>
+    </div>
+  </nav>
+
+  <div class="modal-backdrop" id="attendanceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-star-wrap"><svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M12 1.5L14.6 9.4L22.5 12L14.6 14.6L12 22.5L9.4 14.6L1.5 12L9.4 9.4L12 1.5Z"/>
+</svg></div>
+        <h2 id="modalTitle">پایگاه تمرین فرمانده‌ی نور</h2>
+        <p>برای ثبت حضور و ذخیره پیشرفت درسی، مشخصات خود را وارد کنید</p>
+      </div>
+      <div class="form-group">
+        <label for="studentNameInput">نام و نام خانوادگی</label>
+        <input type="text" id="studentNameInput" class="text-input" placeholder="مثلاً: علی رضایی" autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label>انتخاب کلاس</label>
+        <div class="class-grid">
+          <button type="button" class="class-btn" data-cls="۹۰۱">۹۰۱</button>
+          <button type="button" class="class-btn" data-cls="۹۰۲">۹۰۲</button>
+          <button type="button" class="class-btn" data-cls="سایر">سایر</button>
+        </div>
+      </div>
+      <div class="form-error" id="attendanceError"></div>
+      <button type="button" class="btn-primary-lg" id="attendanceSubmit" style="max-width:none;">ثبت حضور و ورود به تمرین</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

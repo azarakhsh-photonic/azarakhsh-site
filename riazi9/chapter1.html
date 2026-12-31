@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1e3a8a">
+  <title>فصل ۱ - مجموعه‌ها | ریاضی پایه نهم</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="chapter1" data-page-title="ریاضی نهم - فصل ۱ - مجموعه‌ها">
+
+  <header class="top-bar" id="topBar">
+    <div class="top-bar-inner">
+      <a class="brand-link" href="index.html">
+        <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M12 1.5L14.6 9.4L22.5 12L14.6 14.6L12 22.5L9.4 14.6L1.5 12L9.4 9.4L12 1.5Z"/>
+</svg>
+        <span>فصل ۱ • مجموعه‌ها</span>
+      </a>
+      <div class="top-controls">
+        <button type="button" class="ctrl-btn" id="btnFontDec" title="کوچک کردن متن" aria-label="کوچک کردن متن">A-</button>
+        <button type="button" class="ctrl-btn" id="btnFontInc" title="بزرگ کردن متن" aria-label="بزرگ کردن متن">A+</button>
+        <button type="button" class="ctrl-btn" id="btnTheme" title="تغییر حالت شب و روز" aria-label="تغییر حالت شب و روز">🌙</button>
+        <button type="button" class="ctrl-btn" id="btnFullscreen" title="تمام‌صفحه" aria-label="تمام‌صفحه">⛶</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="page-banner">
+      <h1>فصل ۱: مجموعه‌ها</h1>
+      <p>۱۲ سوال منتخب از دروس معرفی مجموعه، زیرمجموعه‌ها، اجتماع و اشتراک و تفاضل، و احتمال</p>
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;margin-bottom:5px;">
+        <span id="chapterProgressLabel">۰ از ۱۲ سوال تسلط یافتید (۰٪)</span>
+        <span>۱۲ سوال استاندارد</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="chapterProgressFill"></div></div>
+    </section>
+
+    <div class="filter-bar" role="tablist" aria-label="فیلتر مرور شب امتحان">
+      <button type="button" class="filter-chip active" data-filter="all">همه سوالات <span class="chip-count" id="cntAll">۱۲</span></button>
+      <button type="button" class="filter-chip" data-filter="review">🔁 مرور شب امتحان <span class="chip-count" id="cntReview">۰</span></button>
+      <button type="button" class="filter-chip" data-filter="pending">⏳ حل‌نشده <span class="chip-count" id="cntPending">۱۲</span></button>
+      <button type="button" class="filter-chip" data-filter="mastered">✅ بلد بودم <span class="chip-count" id="cntMastered">۰</span></button>
+    </div>
+
+    <div class="empty-filter" id="emptyFilterMsg">سوالی در این فیلتر وجود ندارد. برای دیدن همه سوالات روی «همه سوالات» بزنید.</div>
+
+    
+    <article class="q-card" data-qid="ch1_q1">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱</span>
+          <span class="q-topic">درس ۱ • معرفی مجموعه و تهی</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) کدام‌یک از عبارت‌های زیر مشخص‌کننده یک مجموعه است؟ (با ذکر دلیل)</p>
+     <ul class="sub-list cols-2">
+       <li>۱) چهار شاعر بزرگ ایرانی</li>
+       <li>۲) عددهای اول یک‌رقمی</li>
+       <li>۳) عددهای طبیعی بین ۵ و ۶</li>
+       <li>۴) سه عدد فرد متوالی</li>
+     </ul>
+     <p>ب) تعداد عضوهای هر یک از مجموعه‌های <span class="math">A = {2, 3, 2, 5, 3}</span>، <span class="math">B = {∅}</span> و <span class="math">C = { }</span> را تعیین کنید.</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در ریاضی، اعضای یک مجموعه باید کاملاً مشخص، یکتا و غیرتکراری باشند. همچنین مجموعه تهی هیچ عضوی ندارد، اما اگر نماد تهی داخل آکولاد قرار گیرد، خودش یک عضو محسوب می‌شود.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>عبارت (۱) مجموعه نیست؛ زیرا مشخص نیست کدام چهار شاعر انتخاب شوند (یکتا نیست).</li>
+          <li>عبارت (۲) مجموعه است؛ زیرا اعضای آن کاملاً مشخص‌اند: <span class="math">{2, 3, 5, 7}</span>.</li>
+          <li>عبارت (۳) مجموعه است؛ این مجموعه هیچ عضوی ندارد و همان مجموعه تهی (<span class="math">∅</span> یا <span class="math">{ }</span>) است.</li>
+          <li>عبارت (۴) مجموعه نیست؛ زیرا عدد شروع آن معلوم نیست و هر کسی می‌تواند سه عدد فرد متوالی متفاوت بنویسد.</li>
+          <li>در بخش (ب): با حذف عضوهای تکراری داریم <span class="math">A = {2, 3, 5}</span> پس <span class="math">n(A) = 3</span>. مجموعه <span class="math">B = {∅}</span> دارای <strong>۱ عضو</strong> (عضو <span class="math">∅</span>) است و مجموعه <span class="math">C = { }</span> تهی است و <strong>۰ عضو</strong> دارد.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> تله پرتکرار امتحان: <span class="math">∅</span> و <span class="math">{ }</span> هر دو صفر عضو دارند، اما <span class="math">{∅}</span> و <span class="math">{0}</span> هر کدام دقیقاً <strong>یک عضو</strong> دارند!</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q2">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۲</span>
+          <span class="q-topic">درس ۱ • نمودار ون و نماد عضویت</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>با توجه به نمودار ون زیر:</p><div class="figure-box">
+<svg viewBox="0 0 320 175" width="320" aria-label="نمودار ون دو مجموعه A و B">
+  <circle cx="118" cy="95" r="64" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <circle cx="202" cy="95" r="64" fill="var(--svg-amber-fill)" stroke="var(--svg-amber)" stroke-width="2.2"/>
+  <text x="68" y="34" font-size="16" font-weight="800" fill="var(--svg-blue)">A</text>
+  <text x="242" y="34" font-size="16" font-weight="800" fill="var(--svg-amber)">B</text>
+  <text x="86" y="76" font-size="15" font-weight="700" fill="var(--svg-text)">۱</text>
+  <text x="108" y="102" font-size="15" font-weight="700" fill="var(--svg-text)">۲</text>
+  <text x="88" y="130" font-size="15" font-weight="700" fill="var(--svg-text)">۸</text>
+  <text x="160" y="76" text-anchor="middle" font-size="15" font-weight="700" fill="var(--svg-text)">۳</text>
+  <text x="160" y="102" text-anchor="middle" font-size="15" font-weight="700" fill="var(--svg-text)">۴</text>
+  <text x="160" y="128" text-anchor="middle" font-size="15" font-weight="700" fill="var(--svg-text)">۵</text>
+  <text x="225" y="82" font-size="15" font-weight="700" fill="var(--svg-text)">۶</text>
+  <text x="225" y="120" font-size="15" font-weight="700" fill="var(--svg-text)">۷</text>
+  <text x="285" y="155" font-size="14" font-weight="700" fill="var(--svg-muted)">۹</text>
+</svg>
+<div class="figure-caption">نمودار ون دو مجموعه A و B (عدد ۹ بیرون از هر دو مجموعه است)</div>
+</div>
+     <ul class="sub-list">
+       <li>الف) مجموعه‌های <span class="math">A</span> و <span class="math">B</span> را با عضوهایشان بنویسید.</li>
+       <li>ب) در جای خالی نماد <span class="math">∈</span> یا <span class="math">∉</span> قرار دهید: &nbsp; <span class="math">3 ... A</span> &nbsp;،&nbsp; <span class="math">6 ... A</span> &nbsp;،&nbsp; <span class="math">4 ... B</span> &nbsp;،&nbsp; <span class="math">9 ... B</span></li>
+       <li>ج) مقدار <span class="math">n(A)</span> و <span class="math">n(B)</span> را بیابید.</li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> تمامی اعدادی که درون دایره A قرار دارند (حتی قسمت مشترک با B) عضو A محسوب می‌شوند.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) اعضای درون دایره A برابرند با: <span class="math">A = {1, 2, 3, 4, 5, 8}</span>.</li>
+          <li>اعضای درون دایره B برابرند با: <span class="math">B = {3, 4, 5, 6, 7}</span>.</li>
+          <li>ب) <span class="math">3 ∈ A</span> (در بخش مشترک است)، <span class="math">6 ∉ A</span> (فقط در B است)، <span class="math">4 ∈ B</span> و <span class="math">9 ∉ B</span> (بیرون هر دو دایره است).</li>
+          <li>ج) شمارش اعضا: <span class="math">n(A) = 6</span> و <span class="math">n(B) = 5</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> اعضای ناحیه مشترک (اشتراک) هم متعلق به A هستند و هم متعلق به B؛ پس در شمارش n(A) و n(B) در هر دو مجموعه شمرده می‌شوند.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q3">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۳</span>
+          <span class="q-topic">درس ۲ • مجموعه‌های برابر</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>دو مجموعه زیر با یکدیگر برابرند. مقادیر <span class="math">x</span> و <span class="math">y</span> را به دست آورید:</p>
+     <div class="math-block">{0, x, <span class="frac"><span class="num">2</span><span class="den">5</span></span>, -3, <span class="frac"><span class="num">6</span><span class="den">3</span></span>} = {<span class="frac"><span class="num">4</span><span class="den">10</span></span>, 2, <span class="frac"><span class="num">-<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">144</span></span></span><span class="den">(-2)<sup>2</sup></span></span>, y, <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">25</span></span>}</div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> ابتدا هر کسر، توان و رادیکال را ساده کنید و سپس اعضای یکسان دو طرف تساوی را با هم تطبیق دهید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>ساده‌سازی مجموعه سمت چپ: <span class="math"><span class="frac"><span class="num">6</span><span class="den">3</span></span> = 2</span>، پس مجموعه چپ برابر است با <span class="math">{0, x, <span class="frac"><span class="num">2</span><span class="den">5</span></span>, -3, 2}</span>.</li>
+          <li>ساده‌سازی مجموعه سمت راست: <span class="math"><span class="frac"><span class="num">4</span><span class="den">10</span></span> = <span class="frac"><span class="num">2</span><span class="den">5</span></span></span>، <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">25</span></span> = 5</span> و <span class="math"><span class="frac"><span class="num">-<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">144</span></span></span><span class="den">(-2)<sup>2</sup></span></span> = <span class="frac"><span class="num">-12</span><span class="den">4</span></span> = -3</span>.</li>
+          <li>بنابراین مجموعه سمت راست برابر است با <span class="math">{<span class="frac"><span class="num">2</span><span class="den">5</span></span>, 2, -3, y, 5}</span>.</li>
+          <li>اعضای <span class="math"><span class="frac"><span class="num">2</span><span class="den">5</span></span></span>، <span class="math">2</span> و <span class="math">-3</span> در هر دو مجموعه مشترک‌اند. از مقایسه دو عضو باقی‌مانده نتیجه می‌گیریم: <span class="math">x = 5</span> و <span class="math">y = 0</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> در دو مجموعه برابر، ترتیب نوشتن اعضا هیچ اهمیتی ندارد؛ کافی است پس از ساده‌سازی، دقیقاً یک مجموعه عضو یکسان در دو طرف داشته باشیم.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q4">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۴</span>
+          <span class="q-topic">درس ۲ • زیرمجموعه و روابط مجموعه‌ای</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) با توجه به نمودار ون زیر، درستی یا نادرستی هر عبارت را مشخص کنید:</p><div class="figure-box">
+<svg viewBox="0 0 280 185" width="280" aria-label="نمودار ون زیرمجموعه‌های تودرتو">
+  <circle cx="140" cy="96" r="80" fill="var(--svg-amber-fill)" stroke="var(--svg-amber)" stroke-width="2.2"/>
+  <circle cx="140" cy="100" r="54" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <circle cx="140" cy="105" r="28" fill="var(--svg-green-fill)" stroke="var(--svg-green)" stroke-width="2.2"/>
+  <text x="195" y="34" font-size="15" font-weight="800" fill="var(--svg-amber)">C</text>
+  <text x="176" y="63" font-size="15" font-weight="800" fill="var(--svg-blue)">B</text>
+  <text x="140" y="110" text-anchor="middle" font-size="15" font-weight="800" fill="var(--svg-green)">A</text>
+</svg>
+<div class="figure-caption">وضعیت زیرمجموعه‌های A، B و C نسبت به یکدیگر</div>
+</div>
+     <ul class="sub-list cols-2">
+       <li>۱) <span class="math">A ⊆ B</span> و <span class="math">B ⊆ C</span></li>
+       <li>۲) <span class="math">C ⊆ A</span></li>
+       <li>۳) <span class="math">∅ ⊆ A</span></li>
+       <li>۴) <span class="math">A ⊆ C</span></li>
+     </ul>
+     <p>ب) اگر <span class="math">M = {1, 2, 3, 4}</span> باشد، کدام یک از عبارت‌های <span class="math">{1, 4} ∈ M</span> و <span class="math">{1, 4} ⊆ M</span> درست است؟ چرا؟</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> نماد زیرمجموعه (⊆) بین دو مجموعه به کار می‌رود، ولی نماد عضویت (∈) بین یک عضو و یک مجموعه. همچنین مجموعه تهی زیرمجموعه هر مجموعه‌ای است.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>۱) <strong>درست:</strong> تمام دایره A داخل B و تمام دایره B داخل C قرار دارد.</li>
+          <li>۲) <strong>نادرست:</strong> در C اعضایی وجود دارند که داخل A نیستند، پس <span class="math">C ⊈ A</span>.</li>
+          <li>۳) <strong>درست:</strong> مجموعه تهی (<span class="math">∅</span>) زیرمجموعه هر مجموعه دلخواه است.</li>
+          <li>۴) <strong>درست:</strong> چون <span class="math">A ⊆ B</span> و <span class="math">B ⊆ C</span>، پس هر عضو A عضو C نیز هست (<span class="math">A ⊆ C</span>).</li>
+          <li>ب) عبارت <span class="math">{1, 4} ⊆ M</span> <strong>درست</strong> است؛ زیرا <span class="math">{1, 4}</span> یک مجموعه است که هر دو عضوش (۱ و ۴) در M قرار دارند. اما <span class="math">{1, 4} ∈ M</span> نادرست است چون خود مجموعه <span class="math">{1, 4}</span> به عنوان یک عضو درون M نوشته نشده است.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> اشتباه رایج: بین یک مجموعه و مجموعه دیگر هرگز علامت ∈ نگذارید (مگر آنکه آن مجموعه دقیقاً با آکولادش جزو اعضای مجموعه بزرگ‌تر باشد).</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q5">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۵</span>
+          <span class="q-topic">درس ۲ • نوشتن همه زیرمجموعه‌ها</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) مجموعه <span class="math">A</span> شامل عددهای طبیعی بین ۸ و ۱۲ است. ابتدا <span class="math">A</span> را با اعضایش بنویسید و سپس تمام زیرمجموعه‌های آن را بنویسید.</p>
+     <p>ب) مجموعه <span class="math">B = {x ∈ <span class="set-bb">N</span> | 2x + 1 = 3}</span> چند زیرمجموعه دارد؟ همه آن‌ها را بنویسید.</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> برای نوشتن تمام زیرمجموعه‌ها، از ۰ عضوی (تهی) شروع کنید، سپس تک‌عضوی‌ها، دو عضوی‌ها و در نهایت خود مجموعه را بنویسید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) اعداد طبیعی بین ۸ و ۱۲ عبارت‌اند از: <span class="math">A = {9, 10, 11}</span> (۳ عضو دارد، پس <span class="math">2<sup>3</sup> = 8</span> زیرمجموعه دارد).</li>
+          <li>تمام زیرمجموعه‌های A عبارت‌اند از: <span class="math">∅</span> ، <span class="math">{9}</span> ، <span class="math">{10}</span> ، <span class="math">{11}</span> ، <span class="math">{9, 10}</span> ، <span class="math">{9, 11}</span> ، <span class="math">{10, 11}</span> ، <span class="math">{9, 10, 11}</span>.</li>
+          <li>ب) حل معادله: <span class="math">2x + 1 = 3 ⇒ 2x = 2 ⇒ x = 1</span>. پس <span class="math">B = {1}</span> یک عضو دارد.</li>
+          <li>تعداد زیرمجموعه‌های B برابر <span class="math">2<sup>1</sup> = 2</span> است که عبارت‌اند از: <span class="math">∅</span> و <span class="math">{1}</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> همیشه دو زیرمجموعه «تهی (<span class="math">∅</span>)» و «خود مجموعه» را فراموش نکنید! تعداد زیرمجموعه‌های یک مجموعه n عضوی برابر <span class="math">2<sup>n</sup></span> است.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q6">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۶</span>
+          <span class="q-topic">درس ۲ • نمایش مجموعه با نمادهای ریاضی</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) مجموعه‌های زیر را با نوشتن عضوهایشان مشخص کنید:</p>
+     <ul class="sub-list">
+       <li>۱) <span class="math">A = {5n + 3 | n ∈ <span class="set-bb">N</span> , n ≤ 4}</span></li>
+       <li>۲) <span class="math">B = {x ∈ <span class="set-bb">Z</span> | -3 ≤ x < 2}</span></li>
+     </ul>
+     <p>ب) مجموعه <span class="math">C = {3, 6, 9, 12, ...}</span> را با نمادهای ریاضی نمایش دهید.</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در زبان نمادین، سمت راست خط عمودی (|) شرط‌ها را مشخص می‌کند و سمت چپ، شکل اعضای مجموعه را می‌سازد.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>۱) مقادیر مجاز برای <span class="math">n</span> عبارت‌اند از <span class="math">1, 2, 3, 4</span>. با جای‌گذاری در <span class="math">5n + 3</span> داریم: <span class="math">5(1)+3=8</span>، <span class="math">5(2)+3=13</span>، <span class="math">5(3)+3=18</span>، <span class="math">5(4)+3=23</span>.</li>
+          <li>بنابراین: <span class="math">A = {8, 13, 18, 23}</span>.</li>
+          <li>۲) عددهای صحیح بزرگ‌تر یا مساوی ۳- و کوچک‌تر از ۲ عبارت‌اند از: <span class="math">B = {-3, -2, -1, 0, 1}</span> (توجه کنید خود ۲ به دلیل نداشتن علامت مساوی جزو مجموعه نیست).</li>
+          <li>ب) اعضای C مضرب‌های طبیعی عدد ۳ هستند؛ پس: <span class="math">C = {3k | k ∈ <span class="set-bb">N</span>}</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> به تفاوت علامت‌های < و ≤ در شرط مجموعه دقت ویژه داشته باشید؛ وجود خط مساوی زیر علامت یعنی خود عدد مرزی هم عضو مجموعه است.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q7">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۷</span>
+          <span class="q-topic">درس ۲ و ۳ • مجموعه‌های عددی N, W, Z, Q</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>با توجه به نمودار ون زیر که وضعیت مجموعه‌های <span class="math"><span class="set-bb">N</span></span>، <span class="math">W</span>، <span class="math"><span class="set-bb">Z</span></span> و <span class="math"><span class="set-bb">Q</span></span> را نشان می‌دهد:</p><div class="figure-box">
+<svg viewBox="0 0 320 175" width="320" aria-label="نمودار ون مجموعه‌های عددی N W Z Q">
+  <rect x="14" y="12" width="292" height="150" rx="14" fill="var(--svg-rose-fill)" stroke="var(--svg-rose)" stroke-width="2"/>
+  <rect x="36" y="32" width="248" height="114" rx="12" fill="var(--svg-amber-fill)" stroke="var(--svg-amber)" stroke-width="2"/>
+  <rect x="64" y="52" width="192" height="80" rx="10" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2"/>
+  <ellipse cx="160" cy="96" rx="68" ry="26" fill="var(--svg-green-fill)" stroke="var(--svg-green)" stroke-width="2"/>
+  <text x="30" y="30" font-size="14" font-weight="800" fill="var(--svg-rose)">①</text>
+  <text x="52" y="50" font-size="14" font-weight="800" fill="var(--svg-amber)">②</text>
+  <text x="80" y="70" font-size="15" font-weight="800" fill="var(--svg-blue)">W</text>
+  <text x="160" y="101" text-anchor="middle" font-size="15" font-weight="800" fill="var(--svg-green)">③</text>
+</svg>
+<div class="figure-caption">نمودار ون مجموعه‌های عددی (جای شماره‌های ①، ② و ③ را نام‌گذاری کنید)</div>
+</div>
+     <ul class="sub-list">
+       <li>الف) جای شماره‌های ①، ② و ③ نام مجموعه مناسب را بنویسید و رابطه زیرمجموعگی آن‌ها را با نماد <span class="math">⊆</span> بیان کنید.</li>
+       <li>ب) حاصل مجموعه‌های <span class="math">W - <span class="set-bb">N</span></span>، <span class="math"><span class="set-bb">N</span> - W</span> و <span class="math"><span class="set-bb">Z</span> ∩ W</span> را به دست آورید.</li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> کوچک‌ترین مجموعه در این نمودار، اعداد طبیعی (شروع از ۱) است و پس از آن حسابی (با اضافه شدن صفر)، صحیح (با اعداد منفی) و گویا (کسرها) قرار می‌گیرند.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) ① مجموعه <span class="math"><span class="set-bb">Q</span></span> (گویا)، ② مجموعه <span class="math"><span class="set-bb">Z</span></span> (صحیح) و ③ مجموعه <span class="math"><span class="set-bb">N</span></span> (طبیعی).</li>
+          <li>رابطه زیرمجموعگی: <span class="math"><span class="set-bb">N</span> ⊆ W ⊆ <span class="set-bb">Z</span> ⊆ <span class="set-bb">Q</span></span>.</li>
+          <li>ب) <span class="math">W - <span class="set-bb">N</span> = {0}</span> (تنها عددی که حسابی است اما طبیعی نیست، صفر است).</li>
+          <li><span class="math"><span class="set-bb">N</span> - W = ∅</span> (چون هر عدد طبیعی، حسابی هم هست، پس هیچ عضوی باقی نمی‌ماند).</li>
+          <li><span class="math"><span class="set-bb">Z</span> ∩ W = W</span> (چون <span class="math">W ⊆ <span class="set-bb">Z</span></span>، اشتراک آن‌ها برابر مجموعه کوچک‌تر یعنی W است).</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> قانون طلایی: هرگاه <span class="math">A ⊆ B</span> باشد، آنگاه <span class="math">A ∩ B = A</span>، <span class="math">A ∪ B = B</span> و <span class="math">A - B = ∅</span> خواهد بود.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q8">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۸</span>
+          <span class="q-topic">درس ۳ • اجتماع، اشتراک و تفاضل مجموعه‌ها</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>سه مجموعه <span class="math">A = {2, 3, 6, 8, 9}</span>، <span class="math">B = {1, 5, 7, 3, 9}</span> و <span class="math">C = {1, 7, 10, 11}</span> را در نظر بگیرید. مجموعه‌های زیر را با اعضایش بنویسید:</p>
+     <ul class="sub-list cols-2">
+       <li>الف) <span class="math">A ∪ B</span></li>
+       <li>ب) <span class="math">A ∩ B</span></li>
+       <li>ج) <span class="math">A - B</span></li>
+       <li>د) <span class="math">(A ∪ B) - C</span></li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در اجتماع همه اعضا را بدون تکرار می‌آوریم، در اشتراک فقط اعضای مشترک را می‌نویسیم، و در تفاضل A - B اعضای مشترک با B را از A حذف می‌کنیم.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) اجتماع A و B (بدون تکرار): <span class="math">A ∪ B = {1, 2, 3, 5, 6, 7, 8, 9}</span>.</li>
+          <li>ب) اشتراک A و B (اعضای مشترک): <span class="math">A ∩ B = {3, 9}</span>.</li>
+          <li>ج) تفاضل A منهای B (اعضایی که در A هستند ولی در B نیستند): <span class="math">A - B = {2, 6, 8}</span>.</li>
+          <li>د) اعضای مشترک با <span class="math">C = {1, 7, 10, 11}</span> یعنی ۱ و ۷ را از <span class="math">A ∪ B</span> حذف می‌کنیم: <span class="math">(A ∪ B) - C = {2, 3, 5, 6, 8, 9}</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> در تفاضل A - B هرگز اعضای اضافی B را نمی‌نویسیم؛ فقط از مجموعه اول (A) اعضای مشترک با دومی را خط می‌زنیم.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q9">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۹</span>
+          <span class="q-topic">درس ۳ • تفسیر نمودار ون و خواص اعمال</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) در هر یک از نمودارهای ون زیر، ناحیه هاشورخورده یا رنگ‌شده نشان‌دهنده چه مجموعه‌ای است؟</p><div class="figure-box">
+<svg viewBox="0 0 360 130" width="360" aria-label="سه نمودار ون هاشورخورده">
+  <defs>
+    <pattern id="hatchBlue" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="var(--svg-blue)" stroke-width="1.8"/>
+    </pattern>
+    <pattern id="hatchAmber" width="6" height="6" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="var(--svg-amber)" stroke-width="1.8"/>
+    </pattern>
+    <clipPath id="clipA1"><circle cx="46" cy="68" r="32"/></clipPath>
+    <mask id="maskBminusA">
+      <rect width="360" height="130" fill="white"/>
+      <circle cx="164" cy="68" r="32" fill="black"/>
+    </mask>
+  </defs>
+  <circle cx="46" cy="68" r="32" fill="none" stroke="var(--svg-stroke)" stroke-width="1.8"/>
+  <circle cx="76" cy="68" r="32" fill="url(#hatchBlue)" clip-path="url(#clipA1)"/>
+  <circle cx="76" cy="68" r="32" fill="none" stroke="var(--svg-stroke)" stroke-width="1.8"/>
+  <text x="32" y="31" font-size="12" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="86" y="31" font-size="12" font-weight="800" fill="var(--svg-text)">B</text>
+  <text x="61" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-muted)">شکل (الف)</text>
+
+  <circle cx="194" cy="68" r="32" fill="url(#hatchAmber)" mask="url(#maskBminusA)"/>
+  <circle cx="164" cy="68" r="32" fill="none" stroke="var(--svg-stroke)" stroke-width="1.8"/>
+  <circle cx="194" cy="68" r="32" fill="none" stroke="var(--svg-stroke)" stroke-width="1.8"/>
+  <text x="150" y="31" font-size="12" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="204" y="31" font-size="12" font-weight="800" fill="var(--svg-text)">B</text>
+  <text x="179" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-muted)">شکل (ب)</text>
+
+  <circle cx="282" cy="68" r="32" fill="var(--svg-green-fill)" stroke="var(--svg-green)" stroke-width="1.8"/>
+  <circle cx="312" cy="68" r="32" fill="var(--svg-green-fill)" stroke="var(--svg-green)" stroke-width="1.8"/>
+  <text x="268" y="31" font-size="12" font-weight="800" fill="var(--svg-text)">A</text>
+  <text x="322" y="31" font-size="12" font-weight="800" fill="var(--svg-text)">C</text>
+  <text x="297" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="var(--svg-muted)">شکل (ج)</text>
+</svg>
+</div>
+     <p>ب) درستی یا نادرستی دو رابطه زیر را برای هر دو مجموعه دلخواه <span class="math">A</span> و <span class="math">B</span> بررسی کنید:</p>
+     <ul class="sub-list">
+       <li>۱) <span class="math">(A - B) ∪ (A ∩ B) = A</span></li>
+       <li>۲) <span class="math">A - B = B - A</span></li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> ناحیه مشترک بین دو دایره همان اشتراک، بخش هلالی سمت راست همان B منهای A و کل هر دو دایره همان اجتماع است.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) شکل (الف): <span class="math">A ∩ B</span> &nbsp;|&nbsp; شکل (ب): <span class="math">B - A</span> &nbsp;|&nbsp; شکل (ج): <span class="math">A ∪ C</span> (که برابر <span class="math">(A - C) ∪ C</span> نیز هست).</li>
+          <li>ب-۱) <strong>درست:</strong> اگر بخش «فقط A» یعنی <span class="math">A - B</span> را با بخش مشترک <span class="math">A ∩ B</span> اجتماع بگیریم، دقیقاً کل مجموعه <span class="math">A</span> ساخته می‌شود.</li>
+          <li>ب-۲) <strong>نادرست:</strong> تفاضل مجموعه‌ها خاصیت جابه‌جایی ندارد (مثلاً اگر <span class="math">A={1,2}</span> و <span class="math">B={2,3}</span>، آنگاه <span class="math">A-B={1}</span> ولی <span class="math">B-A={3}</span>).</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> برای رد کردن یک گزاره کلی در ریاضی، آوردن حتی یک مثال نقض ساده کاملاً کافی است.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q10">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۰</span>
+          <span class="q-topic">درس ۳ • مسئله کاربردی با نمودار ون</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>در یک کلاس، نمودار ون زیر تعداد دانش‌آموزان عضو تیم والیبال (<span class="math">V</span>) و تیم فوتبال (<span class="math">F</span>) را نشان می‌دهد:</p><div class="figure-box">
+<svg viewBox="0 0 330 165" width="330" aria-label="نمودار ون تیم والیبال و فوتبال">
+  <circle cx="115" cy="88" r="62" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <circle cx="215" cy="88" r="62" fill="var(--svg-green-fill)" stroke="var(--svg-green)" stroke-width="2.2"/>
+  <text x="72" y="24" font-size="13" font-weight="800" fill="var(--svg-blue)">والیبال (V)</text>
+  <text x="210" y="24" font-size="13" font-weight="800" fill="var(--svg-green)">فوتبال (F)</text>
+  <text x="95" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="var(--svg-text)">۴ نفر</text>
+  <text x="95" y="102" text-anchor="middle" font-size="11" fill="var(--svg-muted)">فقط والیبال</text>
+  <text x="165" y="84" text-anchor="middle" font-size="14" font-weight="800" fill="var(--svg-amber)">۲ نفر</text>
+  <text x="165" y="102" text-anchor="middle" font-size="10.5" fill="var(--svg-muted)">هر دو تیم</text>
+  <text x="235" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="var(--svg-text)">۳ نفر</text>
+  <text x="235" y="102" text-anchor="middle" font-size="11" fill="var(--svg-muted)">فقط فوتبال</text>
+</svg>
+</div>
+     <ul class="sub-list cols-2">
+       <li>الف) <span class="math">n(V)</span> و <span class="math">n(F)</span> چند نفر است؟</li>
+       <li>ب) <span class="math">n(V ∩ F)</span> و <span class="math">n(V ∪ F)</span> را بیابید.</li>
+       <li>ج) چند نفر فقط در تیم والیبال بازی می‌کنند؟ (با نماد ریاضی بنویسید)</li>
+       <li>د) آیا رابطه <span class="math">n(V ∪ F) = n(V) + n(F) - n(V ∩ F)</span> برقرار است؟ بررسی کنید.</li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> تعداد کل اعضای هر دایره برابر جمع بخش اختصاصی آن دایره با بخش مشترک وسط است.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) کل تیم والیبال: <span class="math">n(V) = 4 + 2 = 6</span> نفر. کل تیم فوتبال: <span class="math">n(F) = 3 + 2 = 5</span> نفر.</li>
+          <li>ب) اعضای مشترک هر دو تیم: <span class="math">n(V ∩ F) = 2</span> نفر. اعضای حداقل یکی از دو تیم: <span class="math">n(V ∪ F) = 4 + 2 + 3 = 9</span> نفر.</li>
+          <li>ج) فقط والیبال یعنی <span class="math">V - F</span> و تعدادشان برابر است با <span class="math">n(V - F) = 4</span> نفر.</li>
+          <li>د) بررسی فرمول: <span class="math">n(V) + n(F) - n(V ∩ F) = 6 + 5 - 2 = 9 = n(V ∪ F)</span>. بله، کاملاً برقرار است.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> اگر <span class="math">n(V)</span> و <span class="math">n(F)</span> را مستقیم جمع کنید، افراد مشترک دو بار شمرده می‌شوند؛ به همین دلیل یک بار <span class="math">n(V ∩ F)</span> را کم می‌کنیم.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q11">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۱</span>
+          <span class="q-topic">درس ۴ • مجموعه‌ها و احتمال (چرخنده)</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>عقربه چرخنده مقابل را می‌چرخانیم و پس از توقف، عدد آن را یادداشت می‌کنیم:</p><div class="figure-box">
+<svg viewBox="0 0 210 170" width="210" aria-label="چرخنده ۴ بخشی هم‌اندازه">
+  <circle cx="105" cy="88" r="66" fill="var(--surface)" stroke="var(--svg-stroke)" stroke-width="2.4"/>
+  <path d="M105,88 L105,22 A66,66 0 0,1 171,88 Z" fill="var(--svg-blue-fill)" stroke="var(--svg-stroke)" stroke-width="1.6"/>
+  <path d="M105,88 L171,88 A66,66 0 0,1 105,154 Z" fill="var(--svg-amber-fill)" stroke="var(--svg-stroke)" stroke-width="1.6"/>
+  <path d="M105,88 L105,154 A66,66 0 0,1 39,88 Z" fill="var(--svg-green-fill)" stroke="var(--svg-stroke)" stroke-width="1.6"/>
+  <path d="M105,88 L39,88 A66,66 0 0,1 105,22 Z" fill="var(--svg-rose-fill)" stroke="var(--svg-stroke)" stroke-width="1.6"/>
+  <text x="133" y="64" text-anchor="middle" font-size="17" font-weight="800" fill="var(--svg-text)">۱</text>
+  <text x="133" y="122" text-anchor="middle" font-size="17" font-weight="800" fill="var(--svg-text)">۲</text>
+  <text x="77" y="122" text-anchor="middle" font-size="17" font-weight="800" fill="var(--svg-text)">۳</text>
+  <text x="77" y="64" text-anchor="middle" font-size="17" font-weight="800" fill="var(--svg-text)">۴</text>
+  <line x1="105" y1="88" x2="146" y2="54" stroke="var(--danger)" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="105" cy="88" r="5" fill="var(--svg-stroke)"/>
+</svg>
+<div class="figure-caption">چرخنده با ۴ ناحیه مساوی شماره‌گذاری‌شده از ۱ تا ۴</div>
+</div>
+     <ul class="sub-list">
+       <li>الف) مجموعه همه حالت‌های ممکن (<span class="math">S</span>) را بنویسید.</li>
+       <li>ب) اگر <span class="math">A</span> پیشامد «ایستادن عقربه روی عدد فرد» و <span class="math">B</span> پیشامد «ایستادن روی عدد اول» باشد، <span class="math">P(A)</span> و <span class="math">P(B)</span> را محاسبه کنید.</li>
+       <li>ج) آیا دو پیشامد <span class="math">A</span> و <span class="math">B</span> هم‌شانس هستند؟ چرا؟</li>
+       <li>د) احتمال ایستادن عقربه روی عددی بزرگ‌تر از ۴ چقدر است؟</li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> فرمول احتمال برابر است با تعداد اعضای پیشامد مطلوب تقسیم بر تعداد کل حالت‌های ممکن: P(A) = n(A) / n(S). دقت کنید عدد ۱ اول نیست!</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) فضای نمونه: <span class="math">S = {1, 2, 3, 4}</span> بنابراین <span class="math">n(S) = 4</span>.</li>
+          <li>ب) پیشامد عدد فرد: <span class="math">A = {1, 3}</span> پس <span class="math">n(A) = 2</span> و <span class="math">P(A) = <span class="frac"><span class="num">2</span><span class="den">4</span></span> = <span class="frac"><span class="num">1</span><span class="den">2</span></span></span>.</li>
+          <li>پیشامد عدد اول: <span class="math">B = {2, 3}</span> (عدد ۱ اول نیست و عدد ۲ اول است) پس <span class="math">n(B) = 2</span> و <span class="math">P(B) = <span class="frac"><span class="num">2</span><span class="den">4</span></span> = <span class="frac"><span class="num">1</span><span class="den">2</span></span></span>.</li>
+          <li>ج) بله، پیشامدهای A و B هم‌شانس‌اند؛ زیرا احتمال رخ دادن هر دو برابر (<span class="math"><span class="frac"><span class="num">1</span><span class="den">2</span></span></span>) است.</li>
+          <li>د) پیشامد عدد بزرگ‌تر از ۴ تهی است (<span class="math">C = ∅</span>)، پس <span class="math">P(C) = <span class="frac"><span class="num">0</span><span class="den">4</span></span> = 0</span> (پیشامد غیرممکن).</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> پرتکرارترین دام ریاضی نهم: عدد «۱» نه اول است و نه مرکب! و عدد «۲» تنها عدد اول زوج است.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch1_q12">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۲</span>
+          <span class="q-topic">درس ۴ • احتمال در مهره‌ها و پرتاب دو تاس</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) در جعبه‌ای ۳ مهره قرمز، ۴ مهره آبی و ۵ مهره سبز وجود دارد. یک مهره به تصادف بیرون می‌آوریم. چقدر احتمال دارد این مهره: ۱) آبی باشد؟ &nbsp; ۲) سبز نباشد؟</p>
+     <p>ب) دو تاس آبی و قرمز را با هم می‌اندازیم (<span class="math">n(S) = 36</span>). چقدر احتمال دارد:</p>
+     <ul class="sub-list cols-2">
+       <li>۱) مجموع دو عدد رو شده برابر ۷ باشد؟</li>
+       <li>۲) هر دو عدد رو شده، عدد اول باشند؟</li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در پرتاب دو تاس، حالت‌ها زوج‌های مرتب (تاس اول، تاس دوم) هستند. مثلاً (۲،۵) با (۵،۲) دو حالت متمایز محسوب می‌شوند.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) کل مهره‌ها: <span class="math">n(S) = 3 + 4 + 5 = 12</span>. احتمال آبی بودن: <span class="math">P = <span class="frac"><span class="num">4</span><span class="den">12</span></span> = <span class="frac"><span class="num">1</span><span class="den">3</span></span></span>.</li>
+          <li>سبز نبودن یعنی قرمز یا آبی باشد (<span class="math">3 + 4 = 7</span> مهره): <span class="math">P = <span class="frac"><span class="num">7</span><span class="den">12</span></span></span>.</li>
+          <li>ب-۱) حالت‌هایی که مجموعشان ۷ شود: <span class="math">A = {(1,6), (2,5), (3,4), (4,3), (5,2), (6,1)}</span> که <span class="math">n(A) = 6</span> است؛ پس <span class="math">P(A) = <span class="frac"><span class="num">6</span><span class="den">36</span></span> = <span class="frac"><span class="num">1</span><span class="den">6</span></span></span>.</li>
+          <li>ب-۲) اعداد اول تاس <span class="math">{2, 3, 5}</span> هستند. تعداد جفت‌های اول: <span class="math">3 × 3 = 9</span> حالت، یعنی <span class="math">{(2,2),(2,3),(2,5),(3,2),(3,3),(3,5),(5,2),(5,3),(5,5)}</span>. پس <span class="math">P(B) = <span class="frac"><span class="num">9</span><span class="den">36</span></span> = <span class="frac"><span class="num">1</span><span class="den">4</span></span></span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> همیشه در پایان محاسبه احتمال، کسر نهایی را تا حد امکان ساده کنید و مطمئن شوید مقدار آن بین ۰ و ۱ است.</div>
+      </div>
+    </article>
+
+    <div class="chapter-nav-links">
+      <a href="index.html">→ صفحه اصلی</a>
+      <a href="chapter2.html">فصل ۲: عددهای حقیقی ←</a>
+    </div>
+    
+
+    <footer class="site-footer">
+      <div>طراحی، تألیف و گردآوری: <strong>محمدحسن پورصالحی</strong></div>
+      <div>پایگاه آموزشی ریاضی پایه نهم &bull; <span class="domain-ltr">Azarakhshphotonic.ir</span></div>
+    </footer>
+  </main>
+
+  <nav class="bottom-nav" aria-label="ناوبری صفحات">
+    <div class="bottom-nav-inner">
+      <a class="nav-item" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>خانه</span></a>
+      <a class="nav-item active" href="chapter1.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="9.5" cy="12" r="5.5"/><circle cx="14.5" cy="12" r="5.5"/></svg><span>فصل ۱</span></a>
+      <a class="nav-item" href="chapter2.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="3" y1="12" x2="21" y2="12"/><circle cx="8" cy="12" r="2.2" fill="currentColor"/><circle cx="16" cy="12" r="2.2"/></svg><span>فصل ۲</span></a>
+      <a class="nav-item" href="chapter3.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="12 4 3.5 19 20.5 19"/></svg><span>فصل ۳</span></a>
+      <a class="nav-item" href="chapter4.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 13h3l3 6 4-14h8"/></svg><span>فصل ۴</span></a>
+      <a class="nav-item" href="final-exam.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>آزمون</span></a>
+    </div>
+  </nav>
+
+  <!-- پنجره ثبت حضور دانش‌آموز -->
+  <div class="modal-backdrop" id="attendanceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-star-wrap"><svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M12 1.5L14.6 9.4L22.5 12L14.6 14.6L12 22.5L9.4 14.6L1.5 12L9.4 9.4L12 1.5Z"/>
+</svg></div>
+        <h2 id="modalTitle">پایگاه تمرین فرمانده‌ی نور</h2>
+        <p>برای ثبت حضور و ذخیره پیشرفت درسی، مشخصات خود را وارد کنید</p>
+      </div>
+      <div class="form-group">
+        <label for="studentNameInput">نام و نام خانوادگی</label>
+        <input type="text" id="studentNameInput" class="text-input" placeholder="مثلاً: علی رضایی" autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label>انتخاب کلاس</label>
+        <div class="class-grid">
+          <button type="button" class="class-btn" data-cls="۹۰۱">۹۰۱</button>
+          <button type="button" class="class-btn" data-cls="۹۰۲">۹۰۲</button>
+          <button type="button" class="class-btn" data-cls="سایر">سایر</button>
+        </div>
+      </div>
+      <div class="form-error" id="attendanceError"></div>
+      <button type="button" class="btn-primary-lg" id="attendanceSubmit" style="max-width:none;">ثبت حضور و ورود به تمرین</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

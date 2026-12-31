@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1e3a8a">
+  <title>فصل ۲ - عددهای حقیقی | ریاضی پایه نهم</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="chapter2" data-page-title="ریاضی نهم - فصل ۲ - عددهای حقیقی">
+
+  <header class="top-bar" id="topBar">
+    <div class="top-bar-inner">
+      <a class="brand-link" href="index.html">
+        <svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M12 1.5L14.6 9.4L22.5 12L14.6 14.6L12 22.5L9.4 14.6L1.5 12L9.4 9.4L12 1.5Z"/>
+</svg>
+        <span>فصل ۲ • عددهای حقیقی</span>
+      </a>
+      <div class="top-controls">
+        <button type="button" class="ctrl-btn" id="btnFontDec" title="کوچک کردن متن" aria-label="کوچک کردن متن">A-</button>
+        <button type="button" class="ctrl-btn" id="btnFontInc" title="بزرگ کردن متن" aria-label="بزرگ کردن متن">A+</button>
+        <button type="button" class="ctrl-btn" id="btnTheme" title="تغییر حالت شب و روز" aria-label="تغییر حالت شب و روز">🌙</button>
+        <button type="button" class="ctrl-btn" id="btnFullscreen" title="تمام‌صفحه" aria-label="تمام‌صفحه">⛶</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <section class="page-banner">
+      <h1>فصل ۲: عددهای حقیقی</h1>
+      <p>۱۲ سوال منتخب از دروس عددهای گویا، عددهای گنگ و محور حقیقی، و قدر مطلق و محاسبه تقریبی</p>
+      <div style="display:flex;justify-content:space-between;align-items:center;font-size:0.78rem;margin-bottom:5px;">
+        <span id="chapterProgressLabel">۰ از ۱۲ سوال تسلط یافتید (۰٪)</span>
+        <span>۱۲ سوال استاندارد</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="chapterProgressFill"></div></div>
+    </section>
+
+    <div class="filter-bar" role="tablist" aria-label="فیلتر مرور شب امتحان">
+      <button type="button" class="filter-chip active" data-filter="all">همه سوالات <span class="chip-count" id="cntAll">۱۲</span></button>
+      <button type="button" class="filter-chip" data-filter="review">🔁 مرور شب امتحان <span class="chip-count" id="cntReview">۰</span></button>
+      <button type="button" class="filter-chip" data-filter="pending">⏳ حل‌نشده <span class="chip-count" id="cntPending">۱۲</span></button>
+      <button type="button" class="filter-chip" data-filter="mastered">✅ بلد بودم <span class="chip-count" id="cntMastered">۰</span></button>
+    </div>
+
+    <div class="empty-filter" id="emptyFilterMsg">سوالی در این فیلتر وجود ندارد. برای دیدن همه سوالات روی «همه سوالات» بزنید.</div>
+
+    
+    <article class="q-card" data-qid="ch2_q1">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱</span>
+          <span class="q-topic">درس ۱ • یافتن کسر بین دو کسر</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) بین دو کسر <span class="math"><span class="frac"><span class="num">1</span><span class="den">3</span></span></span> و <span class="math"><span class="frac"><span class="num">1</span><span class="den">2</span></span></span> سه کسر بنویسید.</p>
+     <p>ب) بین دو عدد <span class="math">-<span class="frac"><span class="num">1</span><span class="den">2</span></span></span> و <span class="math">-1</span> دو عدد گویا پیدا کنید.</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> می‌توانید ابتدا دو کسر را هم‌مخرج کنید و سپس صورت و مخرج هر دو را در عدد مناسبی (مثلاً ۴ یا ۵) ضرب کنید تا بین صورت‌ها فاصله کافی ایجاد شود.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) ابتدا هم‌مخرج می‌کنیم: <span class="math"><span class="frac"><span class="num">1</span><span class="den">3</span></span> = <span class="frac"><span class="num">2</span><span class="den">6</span></span></span> و <span class="math"><span class="frac"><span class="num">1</span><span class="den">2</span></span> = <span class="frac"><span class="num">3</span><span class="den">6</span></span></span>.</li>
+          <li>حالا صورت و مخرج هر دو را در ۴ ضرب می‌کنیم: <span class="math"><span class="frac"><span class="num">8</span><span class="den">24</span></span></span> و <span class="math"><span class="frac"><span class="num">12</span><span class="den">24</span></span></span>.</li>
+          <li>سه کسر بین آن‌ها عبارت‌اند از: <span class="math"><span class="frac"><span class="num">9</span><span class="den">24</span></span></span> ، <span class="math"><span class="frac"><span class="num">10</span><span class="den">24</span></span></span> ، <span class="math"><span class="frac"><span class="num">11</span><span class="den">24</span></span></span>.</li>
+          <li>ب) هم‌مخرج کردن: <span class="math">-1 = <span class="frac"><span class="num">-2</span><span class="den">2</span></span></span> و <span class="math"><span class="frac"><span class="num">-1</span><span class="den">2</span></span></span>. صورت و مخرج را در ۳ ضرب می‌کنیم: <span class="math"><span class="frac"><span class="num">-6</span><span class="den">6</span></span></span> و <span class="math"><span class="frac"><span class="num">-3</span><span class="den">6</span></span></span>.</li>
+          <li>دو عدد گویا بین آن‌ها: <span class="math"><span class="frac"><span class="num">-5</span><span class="den">6</span></span></span> و <span class="math"><span class="frac"><span class="num">-4</span><span class="den">6</span></span></span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> بین هر دو عدد گویا، بی‌شمار عدد گویا وجود دارد؛ به همین دلیل نمی‌توان مجموعه Q را با نوشتن عضوها نمایش داد.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q2">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۲</span>
+          <span class="q-topic">درس ۱ • مقایسه و مرتب‌سازی اعداد گویا</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>عددهای گویای زیر را از کوچک به بزرگ مرتب کنید:</p>
+     <div class="math-block"><span class="frac"><span class="num">7</span><span class="den">8</span></span> , -<span class="frac"><span class="num">2</span><span class="den">3</span></span> , <span class="frac"><span class="num">3</span><span class="den">4</span></span> , 2 , -2<span class="frac"><span class="num">5</span><span class="den">6</span></span> , -<span class="frac"><span class="num">5</span><span class="den">9</span></span></div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> ابتدا اعداد منفی را از اعداد مثبت جدا کنید. برای مقایسه کسرهای منفی یا مثبت، مخرج مشترک بگیرید و به جهت بزرگ‌تر شدن در اعداد منفی دقت کنید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>تفکیک اعداد منفی: <span class="math">-2<span class="frac"><span class="num">5</span><span class="den">6</span></span></span> ، <span class="math">-<span class="frac"><span class="num">2</span><span class="den">3</span></span></span> ، <span class="math">-<span class="frac"><span class="num">5</span><span class="den">9</span></span></span>.</li>
+          <li>واضح است که <span class="math">-2<span class="frac"><span class="num">5</span><span class="den">6</span></span></span> کوچک‌ترین عدد است. برای مقایسه <span class="math">-<span class="frac"><span class="num">2</span><span class="den">3</span></span></span> و <span class="math">-<span class="frac"><span class="num">5</span><span class="den">9</span></span></span> هم‌مخرج می‌کنیم: <span class="math">-<span class="frac"><span class="num">6</span><span class="den">9</span></span> < -<span class="frac"><span class="num">5</span><span class="den">9</span></span></span>.</li>
+          <li>تفکیک اعداد مثبت: <span class="math"><span class="frac"><span class="num">3</span><span class="den">4</span></span></span> ، <span class="math"><span class="frac"><span class="num">7</span><span class="den">8</span></span></span> ، <span class="math">2</span>. با هم‌مخرج کردن داریم: <span class="math"><span class="frac"><span class="num">6</span><span class="den">8</span></span> < <span class="frac"><span class="num">7</span><span class="den">8</span></span> < 2</span>.</li>
+          <li>ترتیب نهایی از کوچک به بزرگ: <span class="math">-2<span class="frac"><span class="num">5</span><span class="den">6</span></span> < -<span class="frac"><span class="num">2</span><span class="den">3</span></span> < -<span class="frac"><span class="num">5</span><span class="den">9</span></span> < <span class="frac"><span class="num">3</span><span class="den">4</span></span> < <span class="frac"><span class="num">7</span><span class="den">8</span></span> < 2</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> در اعداد منفی، هر عددی که قدر مطلق بزرگ‌تری داشته باشد، مقدارش کوچک‌تر است (در سمت چپ‌تر محور قرار می‌گیرد).</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q3">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۳</span>
+          <span class="q-topic">درس ۱ • نمایش اعشاری مختوم و متناوب</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) نمایش اعشاری کسرهای <span class="math"><span class="frac"><span class="num">7</span><span class="den">6</span></span></span> و <span class="math"><span class="frac"><span class="num">5</span><span class="den">11</span></span></span> را به دست آورید و با خط تناوب بنویسید.</p>
+     <p>ب) بدون انجام تقسیم مشخص کنید کدام‌یک از کسرهای <span class="math"><span class="frac"><span class="num">3</span><span class="den">40</span></span></span>، <span class="math"><span class="frac"><span class="num">7</span><span class="den">24</span></span></span> و <span class="math"><span class="frac"><span class="num">6</span><span class="den">15</span></span></span> نمایش اعشاری مختوم (متناهی) دارند؟</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> کسری نمایش اعشاری مختوم دارد که پس از ساده‌سازی کامل، مخرج آن هیچ شمارنده اولی به جز ۲ و ۵ نداشته باشد.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) تقسیم ۷ بر ۶ می‌شود <span class="math">1/1666... = 1/1<span style="text-decoration:overline">6</span></span> و تقسیم ۵ بر ۱۱ می‌شود <span class="math">0/4545... = 0/<span style="text-decoration:overline">45</span></span>.</li>
+          <li>ب) <span class="math"><span class="frac"><span class="num">3</span><span class="den">40</span></span></span> ساده است و <span class="math">40 = 2<sup>3</sup> × 5</span> فقط شمارنده‌های ۲ و ۵ دارد ← <strong>مختوم</strong>.</li>
+          <li><span class="math"><span class="frac"><span class="num">7</span><span class="den">24</span></span></span> ساده است و <span class="math">24 = 2<sup>3</sup> × 3</span> شمارنده ۳ دارد ← <strong>متناوب (نامختوم)</strong>.</li>
+          <li><span class="math"><span class="frac"><span class="num">6</span><span class="den">15</span></span></span> را اول ساده می‌کنیم! تقسیم بر ۳ می‌شود <span class="math"><span class="frac"><span class="num">2</span><span class="den">5</span></span></span> که مخرجش فقط شمارنده ۵ دارد ← <strong>مختوم</strong>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> تله مهم امتحان: قبل از تجزیه مخرج حتماً کسر را <strong>ساده کنید</strong>! اگر <span class="math"><span class="frac"><span class="num">6</span><span class="den">15</span></span></span> را ساده نکنید، به اشتباه فکر می‌کنید چون ۱۵ عامل ۳ دارد متناوب است!</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q4">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۴</span>
+          <span class="q-topic">درس ۱ • محاسبه عبارت‌های کسری</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>حاصل عبارت‌های زیر را به دست آورید و تا حد امکان ساده کنید:</p>
+     <ul class="sub-list">
+       <li>الف) <span class="math">(-2<span class="frac"><span class="num">5</span><span class="den">6</span></span> + 2<span class="frac"><span class="num">1</span><span class="den">6</span></span>) ÷ (-1 - <span class="frac"><span class="num">1</span><span class="den">3</span></span>)</span></li>
+       <li>ب) <span class="math"><span class="frac"><span class="num">1</span><span class="den">-1 - <span class="frac"><span class="num">1</span><span class="den">-1 - <span class="frac"><span class="num">1</span><span class="den">2</span></span></span></span></span></span></span></li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> در عبارت (الف) ابتدا داخل هر پرانتز را حساب کرده سپس تقسیم را به ضرب در معکوس تبدیل کنید. در کسر مرکب (ب) همیشه از پایین‌ترین مخرج شروع به ساده‌سازی کنید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) پرانتز اول: <span class="math">-<span class="frac"><span class="num">17</span><span class="den">6</span></span> + <span class="frac"><span class="num">13</span><span class="den">6</span></span> = -<span class="frac"><span class="num">4</span><span class="den">6</span></span> = -<span class="frac"><span class="num">2</span><span class="den">3</span></span></span>. پرانتز دوم: <span class="math">-<span class="frac"><span class="num">3</span><span class="den">3</span></span> - <span class="frac"><span class="num">1</span><span class="den">3</span></span> = -<span class="frac"><span class="num">4</span><span class="den">3</span></span></span>.</li>
+          <li>تقسیم دو پرانتز: <span class="math">(-<span class="frac"><span class="num">2</span><span class="den">3</span></span>) × (-<span class="frac"><span class="num">3</span><span class="den">4</span></span>) = +<span class="frac"><span class="num">2</span><span class="den">4</span></span> = <span class="frac"><span class="num">1</span><span class="den">2</span></span></span>.</li>
+          <li>ب) پایین‌ترین مخرج: <span class="math">-1 - <span class="frac"><span class="num">1</span><span class="den">2</span></span> = -<span class="frac"><span class="num">3</span><span class="den">2</span></span></span>.</li>
+          <li>معکوس کردن بخش میانی: <span class="math"><span class="frac"><span class="num">1</span><span class="den">-<span class="frac"><span class="num">3</span><span class="den">2</span></span></span></span> = -<span class="frac"><span class="num">2</span><span class="den">3</span></span></span>. پس مخرج اصلی می‌شود: <span class="math">-1 - (-<span class="frac"><span class="num">2</span><span class="den">3</span></span>) = -1 + <span class="frac"><span class="num">2</span><span class="den">3</span></span> = -<span class="frac"><span class="num">1</span><span class="den">3</span></span></span>.</li>
+          <li>حاصل نهایی: <span class="math"><span class="frac"><span class="num">1</span><span class="den">-<span class="frac"><span class="num">1</span><span class="den">3</span></span></span></span> = -3</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> در عدد مخلوط منفی مانند −2 5/6، علامت منفی متعلق به کل عدد است؛ یعنی −(2 + 5/6) = −17/6.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q5">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۵</span>
+          <span class="q-topic">درس ۲ • طبقه‌بندی اعداد گویا، گنگ و حقیقی</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>جدول زیر را با علامت ✓ (عضو هست) و × (عضو نیست) کامل کنید:</p><div class="data-table-wrap">
+<table class="math-table">
+  <thead>
+    <tr><th>مجموعه</th><th><span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">25</span></span></span></th><th><span class="math">-10</span></th><th><span class="math"><span class="frac"><span class="num">1</span><span class="den">3</span></span></span></th><th><span class="math">π</span></th><th><span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">0/49</span></span></span></th><th><span class="math">0/292292229...</span></th></tr>
+  </thead>
+  <tbody>
+    <tr><th>طبیعی (<span class="math"><span class="set-bb">N</span></span>)</th><td>؟</td><td>؟</td><td>؟</td><td>؟</td><td>؟</td><td>؟</td></tr>
+    <tr><th>صحیح (<span class="math"><span class="set-bb">Z</span></span>)</th><td>؟</td><td>؟</td><td>؟</td><td>؟</td><td>؟</td><td>؟</td></tr>
+    <tr><th>گویا (<span class="math"><span class="set-bb">Q</span></span>)</th><td>؟</td><td>؟</td><td>؟</td><td>؟</td><td>؟</td><td>؟</td></tr>
+    <tr><th>گنگ (<span class="math"><span class="set-bb">Q</span>′</span>)</th><td>؟</td><td>؟</td><td>؟</td><td>؟</td><td>؟</td><td>؟</td></tr>
+    <tr><th>حقیقی (<span class="math"><span class="set-bb">R</span></span>)</th><td>؟</td><td>؟</td><td>؟</td><td>؟</td><td>؟</td><td>؟</td></tr>
+  </tbody>
+</table>
+</div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> ابتدا هر رادیکال را در صورت امکان حساب کنید (مثلاً √25 = 5 و √0/49 = 0/7). اعدادی که نمایش اعشاری نامتناهی و بدون دوره تناوب دارند (مثل π و 0/292292229...) گنگ هستند.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li><span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">25</span></span> = 5</span>: طبیعی ✓، صحیح ✓، گویا ✓، گنگ ×، حقیقی ✓.</li>
+          <li><span class="math">-10</span>: طبیعی ×، صحیح ✓، گویا ✓، گنگ ×، حقیقی ✓.</li>
+          <li><span class="math"><span class="frac"><span class="num">1</span><span class="den">3</span></span></span>: طبیعی ×، صحیح ×، گویا ✓، گنگ ×، حقیقی ✓.</li>
+          <li><span class="math">π</span> و <span class="math">0/292292229...</span>: طبیعی ×، صحیح ×، گویا ×، گنگ ✓، حقیقی ✓.</li>
+          <li><span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">0/49</span></span> = 0/7 = <span class="frac"><span class="num">7</span><span class="den">10</span></span></span>: طبیعی ×، صحیح ×، گویا ✓، گنگ ×، حقیقی ✓.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> همه اعداد این جدول (چه گویا و چه گنگ) حتماً عضو مجموعه اعداد حقیقی (R) هستند، اما هیچ عددی نمی‌تواند هم‌زمان هم گویا و هم گنگ باشد.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q6">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۶</span>
+          <span class="q-topic">درس ۲ • تقریب و یافتن اعداد گنگ میانی</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) عدد <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">105</span></span></span> بین کدام دو عدد صحیح متوالی قرار دارد؟ (با استدلال)</p>
+     <p>ب) بین دو عدد <span class="math">2</span> و <span class="math">3</span> سه عدد گنگ بنویسید.</p>
+     <p>ج) بین <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span></span> و <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6</span></span></span> دو عدد گنگ بنویسید.</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> برای قرار دادن عدد بین رادیکال‌ها، دو عدد ۲ و ۳ را به شکل √4 و √9 بنویسید؛ آنگاه هر عدد غیرمربع کامل بین ۴ و ۹ زیر رادیکال، گنگ است.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) دو مربع کامل قبل و بعد از ۱۰۵، عددهای ۱۰۰ و ۱۲۱ هستند: <span class="math">100 < 105 < 121 ⇒ <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">100</span></span> < <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">105</span></span> < <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">121</span></span> ⇒ 10 < <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">105</span></span> < 11</span>. پس بین ۱۰ و ۱۱ قرار دارد.</li>
+          <li>ب) چون <span class="math">2 = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">4</span></span></span> و <span class="math">3 = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">9</span></span></span>، سه عدد گنگ بین آن‌ها مثلاً: <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span></span> ، <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">6</span></span></span> ، <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">7</span></span></span> (یا <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">8</span></span></span>).</li>
+          <li>ج) هر عدد اعشاری غیرمربع کامل بین ۵ و ۶ را زیر رادیکال می‌گذاریم؛ مثلاً <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5/1</span></span></span> و <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5/3</span></span></span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> دقت کنید که <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5/29</span></span> = 2/3</span> گویا است! برای اطمینان از گنگ بودن، اعداد اعشاری با یک رقم اعشار مثل <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5/2</span></span></span> یا <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5/3</span></span></span> انتخاب کنید که هرگز مربع کامل نیستند.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q7">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۷</span>
+          <span class="q-topic">درس ۲ • نمایش عدد گنگ روی محور با پرگار</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>با توجه به شکل زیر که روش نمایش <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">10</span></span></span> روی محور را نشان می‌دهد:</p><div class="figure-box">
+<svg viewBox="0 0 360 155" width="360" aria-label="رسم هندسی رادیکال ۱۰ روی محور اعداد">
+  <line x1="25" y1="115" x2="340" y2="115" stroke="var(--svg-axis)" stroke-width="2"/>
+  <polygon points="340,115 331,110 331,120" fill="var(--svg-axis)"/>
+  <polygon points="25,115 34,110 34,120" fill="var(--svg-axis)"/>
+  <line x1="60" y1="109" x2="60" y2="121" stroke="var(--svg-axis)" stroke-width="2"/>
+  <line x1="125" y1="110" x2="125" y2="120" stroke="var(--svg-axis)" stroke-width="1.6"/>
+  <line x1="190" y1="110" x2="190" y2="120" stroke="var(--svg-axis)" stroke-width="1.6"/>
+  <line x1="255" y1="109" x2="255" y2="121" stroke="var(--svg-axis)" stroke-width="2"/>
+  <line x1="320" y1="110" x2="320" y2="120" stroke="var(--svg-axis)" stroke-width="1.6"/>
+  <text x="60" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="var(--svg-text)">۰</text>
+  <text x="125" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="var(--svg-text)">۱</text>
+  <text x="190" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="var(--svg-text)">۲</text>
+  <text x="255" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="var(--svg-text)">۳</text>
+  <text x="320" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="var(--svg-text)">۴</text>
+  <polygon points="60,115 255,115 255,50" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <rect x="245" y="105" width="10" height="10" fill="none" stroke="var(--svg-blue)" stroke-width="1.6"/>
+  <path d="M 255,50 A 205.55,205.55 0 0,1 265.55,115" fill="none" stroke="var(--svg-amber)" stroke-width="2.2" stroke-dasharray="5 3"/>
+  <circle cx="265.55" cy="115" r="4.5" fill="var(--svg-amber)"/>
+  <circle cx="60" cy="115" r="3.5" fill="var(--svg-blue)"/>
+  <text x="54" y="105" font-size="13" font-weight="800" fill="var(--svg-blue)">O</text>
+  <text x="263" y="46" font-size="13" font-weight="800" fill="var(--svg-blue)">A</text>
+  <text x="275" y="105" font-size="13" font-weight="800" fill="var(--svg-amber)">B</text>
+  <text x="264" y="86" font-size="12" font-weight="700" fill="var(--svg-blue)">۱</text>
+  <text x="155" y="72" font-size="13" font-weight="800" fill="var(--svg-blue)">√۱۰</text>
+  <text x="282" y="148" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-amber)">√۱۰</text>
+</svg>
+<div class="figure-caption">نمایش عدد گنگ √۱۰ روی محور اعداد حقیقی با مثلث قائم‌الزاویه به اضلاع ۳ و ۱</div>
+</div>
+     <ul class="sub-list">
+       <li>الف) توضیح دهید چرا نقطه <span class="math">B</span> دقیقاً نمایش‌دهنده عدد <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">10</span></span></span> است؟</li>
+       <li>ب) چگونه می‌توان عدد <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span></span> را روی محور اعداد حقیقی مشخص کرد؟ طول اضلاع قائم مثلث مورد نیاز را بنویسید.</li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> عدد زیر رادیکال را به صورت مجموع دو عدد مربع کامل بنویسید و از قضیه فیثاغورس استفاده کنید.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) در مثلث قائم‌الزاویه، طول دو ضلع قائم برابر ۳ و ۱ است. طبق قضیه فیثاغورس: <span class="math">OA<sup>2</sup> = 3<sup>2</sup> + 1<sup>2</sup> = 9 + 1 = 10 ⇒ OA = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">10</span></span></span>.</li>
+          <li>چون کمان به مرکز O و شعاع OA رسم شده است، داریم <span class="math">OB = OA = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">10</span></span></span>؛ پس نقطه B عدد <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">10</span></span></span> را نشان می‌دهد.</li>
+          <li>ب) برای <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span></span> می‌نویسیم: <span class="math">5 = 2<sup>2</sup> + 1<sup>2</sup></span>. پس از نقطه ۲ روی محور، عمودی به طول ۱ واحد رسم می‌کنیم، وتر به طول <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span></span> را به مرکز مبدأ (۰) با پرگار روی محور می‌آوریم.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> برای رسم رادیکال‌های منفی (مثل −√5)، کافی است کمان پرگار را به جای سمت راست، به سمت چپ مبدأ روی محور بزنیم.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q8">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۸</span>
+          <span class="q-topic">درس ۲ • اعمال روی مجموعه‌های عددی حقیقی</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>با توجه به نمودار ون مجموعه اعداد حقیقی:</p><div class="figure-box">
+<svg viewBox="0 0 320 150" width="320" aria-label="نمودار ون مجموعه اعداد حقیقی R">
+  <rect x="14" y="12" width="292" height="126" rx="14" fill="var(--svg-blue-fill)" stroke="var(--svg-blue)" stroke-width="2.2"/>
+  <line x1="210" y1="12" x2="210" y2="138" stroke="var(--svg-blue)" stroke-width="2" stroke-dasharray="5 3"/>
+  <rect x="26" y="34" width="170" height="92" rx="10" fill="var(--svg-amber-fill)" stroke="var(--svg-amber)" stroke-width="1.8"/>
+  <rect x="44" y="54" width="134" height="62" rx="9" fill="var(--svg-green-fill)" stroke="var(--svg-green)" stroke-width="1.8"/>
+  <ellipse cx="111" cy="88" rx="44" ry="20" fill="var(--svg-rose-fill)" stroke="var(--svg-rose)" stroke-width="1.8"/>
+  <text x="160" y="28" text-anchor="middle" font-size="14" font-weight="800" fill="var(--svg-blue)">R (عددهای حقیقی)</text>
+  <text x="258" y="80" text-anchor="middle" font-size="16" font-weight="800" fill="var(--svg-blue)">Q′</text>
+  <text x="258" y="100" text-anchor="middle" font-size="11" fill="var(--svg-muted)">عددهای گنگ</text>
+  <text x="38" y="50" font-size="13" font-weight="800" fill="var(--svg-amber)">Q</text>
+  <text x="56" y="70" font-size="13" font-weight="800" fill="var(--svg-green)">Z</text>
+  <text x="111" y="93" text-anchor="middle" font-size="13" font-weight="800" fill="var(--svg-rose)">N</text>
+</svg>
+</div>
+     <p>الف) طرف دوم تساوی‌های زیر را کامل کنید:</p>
+     <ul class="sub-list cols-2">
+       <li>۱) <span class="math"><span class="set-bb">Q</span> ∪ <span class="set-bb">Q</span>′ = ...</span></li>
+       <li>۲) <span class="math"><span class="set-bb">Q</span> ∩ <span class="set-bb">Q</span>′ = ...</span></li>
+       <li>۳) <span class="math"><span class="set-bb">R</span> - <span class="set-bb">Q</span>′ = ...</span></li>
+       <li>۴) <span class="math"><span class="set-bb">R</span> ∩ <span class="set-bb">Q</span>′ = ...</span></li>
+     </ul>
+     <p>ب) در نمایش اعشاری دو عدد <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">10</span></span></span> و <span class="math"><span class="frac"><span class="num">2</span><span class="den">11</span></span></span> چه تفاوتی وجود دارد؟</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> مجموعه اعداد حقیقی دقیقاً از کنار هم قرار گرفتن دو مجموعه جدا از همِ گویا (Q) و گنگ (Q′) تشکیل می‌شود.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>۱) <span class="math"><span class="set-bb">Q</span> ∪ <span class="set-bb">Q</span>′ = <span class="set-bb">R</span></span> (اجتماع گویا و گنگ برابر اعداد حقیقی است).</li>
+          <li>۲) <span class="math"><span class="set-bb">Q</span> ∩ <span class="set-bb">Q</span>′ = ∅</span> (هیچ عددی هم‌زمان گویا و گنگ نیست).</li>
+          <li>۳) <span class="math"><span class="set-bb">R</span> - <span class="set-bb">Q</span>′ = <span class="set-bb">Q</span></span> (اگر گنگ‌ها را از حقیقی‌ها برداریم، گویاها می‌مانند).</li>
+          <li>۴) <span class="math"><span class="set-bb">R</span> ∩ <span class="set-bb">Q</span>′ = <span class="set-bb">Q</span>′</span> (چون <span class="math"><span class="set-bb">Q</span>′ ⊆ <span class="set-bb">R</span></span>).</li>
+          <li>ب) هر دو نمایش اعشاری نامتناهی دارند، اما <span class="math"><span class="frac"><span class="num">2</span><span class="den">11</span></span> = 0/<span style="text-decoration:overline">18</span></span> <strong>متناوب</strong> (گویا) است، در حالی که <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">10</span></span></span> <strong>بدون دوره تناوب</strong> (گنگ) است.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> پرتکرار در سوالات صحیح و غلط: هر عدد اعشاری نامتناهی لزوماً گنگ نیست؛ نامتناهی‌های متناوب، گویا هستند!</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q9">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۹</span>
+          <span class="q-topic">درس ۲ • نمایش مجموعه‌های حقیقی روی محور</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) مجموعه متناظر با هر یک از دو محور زیر را به زبان نمادین بنویسید:</p><div class="figure-box">
+<svg viewBox="0 0 360 125" width="360" aria-label="نمایش بازه‌های حقیقی روی محور">
+  <text x="348" y="22" text-anchor="end" font-size="12" font-weight="700" fill="var(--svg-muted)">محور (الف):</text>
+  <line x1="25" y1="42" x2="335" y2="42" stroke="var(--svg-axis)" stroke-width="1.8"/>
+  <polygon points="335,42 327,38 327,46" fill="var(--svg-axis)"/>
+  <polygon points="25,42 33,38 33,46" fill="var(--svg-axis)"/>
+  <line x1="84" y1="37" x2="84" y2="47" stroke="var(--svg-axis)" stroke-width="1.4"/>
+  <line x1="122" y1="37" x2="122" y2="47" stroke="var(--svg-axis)" stroke-width="1.4"/>
+  <line x1="160" y1="37" x2="160" y2="47" stroke="var(--svg-axis)" stroke-width="1.4"/>
+  <line x1="198" y1="37" x2="198" y2="47" stroke="var(--svg-axis)" stroke-width="1.4"/>
+  <line x1="236" y1="37" x2="236" y2="47" stroke="var(--svg-axis)" stroke-width="1.4"/>
+  <line x1="274" y1="37" x2="274" y2="47" stroke="var(--svg-axis)" stroke-width="1.4"/>
+  <line x1="122" y1="42" x2="274" y2="42" stroke="var(--svg-blue)" stroke-width="4.5"/>
+  <circle cx="122" cy="42" r="5" fill="var(--svg-blue)"/>
+  <circle cx="274" cy="42" r="5" fill="var(--surface)" stroke="var(--svg-blue)" stroke-width="2.4"/>
+  <text x="84" y="61" text-anchor="middle" font-size="11.5" fill="var(--svg-text)">۲-</text>
+  <text x="122" y="61" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--svg-blue)">۱-</text>
+  <text x="160" y="61" text-anchor="middle" font-size="11.5" fill="var(--svg-text)">۰</text>
+  <text x="198" y="61" text-anchor="middle" font-size="11.5" fill="var(--svg-text)">۱</text>
+  <text x="236" y="61" text-anchor="middle" font-size="11.5" fill="var(--svg-text)">۲</text>
+  <text x="274" y="61" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--svg-blue)">۳</text>
+
+  <text x="348" y="84" text-anchor="end" font-size="12" font-weight="700" fill="var(--svg-muted)">محور (ب):</text>
+  <line x1="25" y1="100" x2="335" y2="100" stroke="var(--svg-axis)" stroke-width="1.8"/>
+  <polygon points="335,100 327,96 327,104" fill="var(--svg-axis)"/>
+  <polygon points="25,100 33,96 33,104" fill="var(--svg-axis)"/>
+  <line x1="84" y1="100" x2="328" y2="100" stroke="var(--svg-amber)" stroke-width="4.5"/>
+  <polygon points="335,100 324,94 324,106" fill="var(--svg-amber)"/>
+  <circle cx="84" cy="100" r="5" fill="var(--surface)" stroke="var(--svg-amber)" stroke-width="2.4"/>
+  <text x="84" y="119" text-anchor="middle" font-size="11.5" font-weight="800" fill="var(--svg-amber)">۲-</text>
+  <text x="122" y="119" text-anchor="middle" font-size="11.5" fill="var(--svg-text)">۱-</text>
+  <text x="160" y="119" text-anchor="middle" font-size="11.5" fill="var(--svg-text)">۰</text>
+  <text x="198" y="119" text-anchor="middle" font-size="11.5" fill="var(--svg-text)">۱</text>
+  <text x="236" y="119" text-anchor="middle" font-size="11.5" fill="var(--svg-text)">۲</text>
+</svg>
+</div>
+     <p>ب) دو مجموعه <span class="math">A = {x ∈ <span class="set-bb">R</span> | 1/5 < x < 5}</span> و <span class="math">B = {x ∈ <span class="set-bb">Q</span> | 1/5 < x < 5}</span> چه تفاوتی با یکدیگر دارند؟</p>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> دایره توپر نشان‌دهنده عضویت عدد مرزی (علامت ≤ یا ≥) و دایره توخالی نشان‌دهنده عدم عضویت آن (علامت < یا >) است.</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) محور (الف): نقطه ۱- توپر و نقطه ۳ توخالی است و کل خط بین آن‌ها پررنگ شده (پس متعلق به <span class="math"><span class="set-bb">R</span></span> است): <span class="math">{x ∈ <span class="set-bb">R</span> | -1 ≤ x < 3}</span>.</li>
+          <li>محور (ب): نقطه ۲- توخالی است و به سمت مثبت بی‌نهایت ادامه دارد: <span class="math">{x ∈ <span class="set-bb">R</span> | x > -2}</span>.</li>
+          <li>ب) مجموعه <span class="math">A</span> هم شامل اعداد گویا و هم شامل اعداد <strong>گنگ</strong> بین ۱/۵ و ۵ است (مثلاً <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span> ∈ A</span>) و روی محور یک پاره‌خط کامل می‌سازد؛ اما مجموعه <span class="math">B</span> فقط اعداد گویای این بازه را دارد و شامل اعداد گنگ نیست (مثلاً <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span> ∉ B</span>).</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> فقط زیرمجموعه‌های پیوسته از R را می‌توان با خط ضخیم ممتد روی محور نمایش داد؛ اعداد گویا روی محور سوراخ‌های بی‌شماری (جای اعداد گنگ) دارند!</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q10">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۰</span>
+          <span class="q-topic">درس ۳ • مفهوم قدر مطلق و تعیین علامت</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>با توجه به مفهوم فاصله از مبدأ در شکل زیر:</p><div class="figure-box">
+<svg viewBox="0 0 340 86" width="340" aria-label="محور مفهوم قدر مطلق">
+  <line x1="20" y1="54" x2="320" y2="54" stroke="var(--svg-axis)" stroke-width="2"/>
+  <polygon points="320,54 312,50 312,58" fill="var(--svg-axis)"/>
+  <polygon points="20,54 28,50 28,58" fill="var(--svg-axis)"/>
+  <circle cx="170" cy="54" r="3.5" fill="var(--svg-axis)"/>
+  <circle cx="86" cy="54" r="4.5" fill="var(--svg-rose)"/>
+  <circle cx="254" cy="54" r="4.5" fill="var(--svg-green)"/>
+  <path d="M 86,44 Q 128,16 170,44" fill="none" stroke="var(--svg-rose)" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <path d="M 170,44 Q 212,16 254,44" fill="none" stroke="var(--svg-green)" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <text x="128" y="23" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-rose)">فاصله = ۲</text>
+  <text x="212" y="23" text-anchor="middle" font-size="12" font-weight="800" fill="var(--svg-green)">فاصله = ۲</text>
+  <text x="86" y="75" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--svg-rose)">۲-</text>
+  <text x="170" y="75" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--svg-text)">۰ (O)</text>
+  <text x="254" y="75" text-anchor="middle" font-size="12.5" font-weight="800" fill="var(--svg-green)">۲+</text>
+</svg>
+</div>
+     <ul class="sub-list">
+       <li>الف) اگر <span class="math">a < 0</span> و <span class="math">b < 0</span> باشد، عبارات <span class="math"><span class="abs">a</span></span> و <span class="math"><span class="abs">a + b</span></span> را بدون قدر مطلق بنویسید.</li>
+       <li>ب) اگر <span class="math">a = 2</span>، <span class="math">b = -<span class="frac"><span class="num">1</span><span class="den">4</span></span></span> و <span class="math">c = 0/25</span> باشد، حاصل <span class="math"><span class="abs">a + b</span> + 2<span class="abs">a - b - c</span></span> را بیابید.</li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> اگر عبارت داخل قدر مطلق منفی باشد، هنگام برداشتن قدر مطلق باید قرینه آن را بنویسیم (یعنی در یک منفی ضرب کنیم).</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) چون <span class="math">a < 0</span> است، <span class="math"><span class="abs">a</span> = -a</span>. همچنین مجموع دو عدد منفی منفی است (<span class="math">a + b < 0</span>)، پس <span class="math"><span class="abs">a + b</span> = -(a + b) = -a - b</span>.</li>
+          <li>ب) توجه کنید <span class="math">b = -0/25</span> و <span class="math">c = 0/25</span>. ابتدا داخل قدر مطلق‌ها را حساب می‌کنیم: <span class="math">a + b = 2 - 0/25 = 1/75</span>.</li>
+          <li>دومی: <span class="math">a - b - c = 2 - (-0/25) - 0/25 = 2 + 0/25 - 0/25 = 2</span>.</li>
+          <li>حاصل نهایی: <span class="math"><span class="abs">1/75</span> + 2<span class="abs">2</span> = 1/75 + 4 = 5/75</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> عبارت −a وقتی a منفی است، خودش یک عدد <strong>مثبت</strong> است! پس هرگز از دیدن علامت منفی جلوی متغیر تعجب نکنید.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q11">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۱</span>
+          <span class="q-topic">درس ۳ • حذف قدر مطلق با محاسبه تقریبی</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>عبارت‌های زیر را بدون استفاده از قدر مطلق بنویسید و در صورت امکان ساده کنید (با ذکر دلیل علامت):</p>
+     <ul class="sub-list">
+       <li>الف) <span class="math"><span class="abs">1 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span></span></span></li>
+       <li>ب) <span class="math"><span class="abs">3 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span></span> + <span class="abs">-2 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span></span></span></li>
+       <li>ج) <span class="math"><span class="abs">7 - 5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span></span></span></li>
+     </ul>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> برای تشخیص مثبت یا منفی بودن عبارت، دو عدد را مقایسه کنید (یا هر دو را به توان ۲ برسانید تا دقیق مقایسه شوند).</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) چون <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span> ≈ 1/4 > 1</span>، پس <span class="math">1 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span> < 0</span> (منفی است). با قرینه کردن: <span class="math"><span class="abs">1 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span></span> = -(1 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span>) = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span> - 1</span>.</li>
+          <li>ب) <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span> ≈ 2/2</span>؛ پس <span class="math">3 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span> > 0</span> (مثبت) و <span class="math">-2 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span> < 0</span> (مجموع دو عدد منفی، منفی است).</li>
+          <li>پس داریم: <span class="math">(3 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span>) + (-(-2 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span>)) = 3 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span> + 2 + <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">5</span></span> = 5</span>.</li>
+          <li>ج) مقایسه با توان دو: <span class="math">7<sup>2</sup> = 49</span> و <span class="math">(5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span>)<sup>2</sup> = 25 × 2 = 50</span>. چون <span class="math">49 < 50</span>، پس <span class="math">7 - 5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span> < 0</span> است و حاصل می‌شود <span class="math">5<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">2</span></span> - 7</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> بهترین روش برای مقایسه عددی مثل ۷ با ۵√۲، مقایسه مربع آن‌هاست (۴۹ در برابر ۵۰) تا خطای تقریب رخ ندهد.</div>
+      </div>
+    </article>
+
+    <article class="q-card" data-qid="ch2_q12">
+      <div class="q-header">
+        <div class="q-num-wrap">
+          <span class="q-num">سوال ۱۲</span>
+          <span class="q-topic">درس ۳ • رابطه کلیدی رادیکال مربع</span>
+        </div>
+      </div>
+      <div class="q-body">
+        <p>الف) با ارائه یک مثال نشان دهید تساوی <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">a<sup>2</sup></span></span> = a</span> همیشه درست نیست.</p>
+     <p>ب) حاصل عبارت زیر را بدون قدر مطلق و به ساده‌ترین صورت به دست آورید:</p>
+     <div class="math-block"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">(1 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span>)<sup>2</sup></span></span> + <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">(2 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span>)<sup>2</sup></span></span> - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">(-4)<sup>2</sup></span></span></div>
+      </div>
+      <div class="q-actions">
+        <button type="button" class="btn btn-hint">💡 راهنمایی</button>
+        <button type="button" class="btn btn-sol">✅ مشاهده پاسخ تشریحی</button>
+        <div class="btn-status-wrap">
+          <button type="button" class="btn btn-mastered">بلد بودم ✅</button>
+          <button type="button" class="btn btn-review">نیاز به مرور 🔁</button>
+        </div>
+      </div>
+      <div class="hint-box"><strong>💡 راهنمایی:</strong> قانون اصلی این درس را به یاد آورید: √(a²) همیشه برابر |a| است، نه خود a!</div>
+      <div class="sol-box">
+        <div class="sol-title">✅ پاسخ تشریحی گام‌به‌گام</div>
+        <ol class="sol-steps">
+          <li>الف) مثال نقض: اگر <span class="math">a = -3</span> باشد، سمت چپ <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">(-3)<sup>2</sup></span></span> = <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">9</span></span> = 3</span> است، ولی سمت راست <span class="math">-3</span> است و <span class="math">3 ≠ -3</span>.</li>
+          <li>ب) ابتدا با استفاده از <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">a<sup>2</sup></span></span> = <span class="abs">a</span></span> می‌نویسیم: <span class="math"><span class="abs">1 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span></span> + <span class="abs">2 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span></span> - <span class="abs">-4</span></span>.</li>
+          <li>تعیین علامت (<span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span> ≈ 1/7</span>): عبارت <span class="math">1 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span> < 0</span> (منفی) و <span class="math">2 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span> > 0</span> (مثبت) است.</li>
+          <li>حذف قدر مطلق‌ها: <span class="math">(<span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span> - 1) + (2 - <span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">3</span></span>) - 4 = -1 + 2 - 4 = -3</span>.</li>
+        </ol>
+        <div class="exam-tip"><strong>📌 نکته امتحانی:</strong> حتماً اول <span class="math"><span class="rad"><span class="rad-sym">&radic;</span><span class="rad-body">(...)<sup>2</sup></span></span></span> را به <span class="math"><span class="abs">...</span></span> تبدیل کنید و در خط بعد علامت داخل قدر مطلق را بررسی نمایید؛ این کار نمره کامل مرحله‌ای را تضمین می‌کند.</div>
+      </div>
+    </article>
+
+    <div class="chapter-nav-links">
+      <a href="chapter1.html">→ فصل ۱: مجموعه‌ها</a>
+      <a href="chapter3.html">فصل ۳: استدلال و هندسه ←</a>
+    </div>
+    
+
+    <footer class="site-footer">
+      <div>طراحی، تألیف و گردآوری: <strong>محمدحسن پورصالحی</strong></div>
+      <div>پایگاه آموزشی ریاضی پایه نهم &bull; <span class="domain-ltr">Azarakhshphotonic.ir</span></div>
+    </footer>
+  </main>
+
+  <nav class="bottom-nav" aria-label="ناوبری صفحات">
+    <div class="bottom-nav-inner">
+      <a class="nav-item" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h14V9.5"/></svg><span>خانه</span></a>
+      <a class="nav-item" href="chapter1.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="9.5" cy="12" r="5.5"/><circle cx="14.5" cy="12" r="5.5"/></svg><span>فصل ۱</span></a>
+      <a class="nav-item active" href="chapter2.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><line x1="3" y1="12" x2="21" y2="12"/><circle cx="8" cy="12" r="2.2" fill="currentColor"/><circle cx="16" cy="12" r="2.2"/></svg><span>فصل ۲</span></a>
+      <a class="nav-item" href="chapter3.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><polygon points="12 4 3.5 19 20.5 19"/></svg><span>فصل ۳</span></a>
+      <a class="nav-item" href="chapter4.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 13h3l3 6 4-14h8"/></svg><span>فصل ۴</span></a>
+      <a class="nav-item" href="final-exam.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span>آزمون</span></a>
+    </div>
+  </nav>
+
+  <!-- پنجره ثبت حضور دانش‌آموز -->
+  <div class="modal-backdrop" id="attendanceModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-top">
+        <div class="modal-star-wrap"><svg class="star-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+  <path d="M12 1.5L14.6 9.4L22.5 12L14.6 14.6L12 22.5L9.4 14.6L1.5 12L9.4 9.4L12 1.5Z"/>
+</svg></div>
+        <h2 id="modalTitle">پایگاه تمرین فرمانده‌ی نور</h2>
+        <p>برای ثبت حضور و ذخیره پیشرفت درسی، مشخصات خود را وارد کنید</p>
+      </div>
+      <div class="form-group">
+        <label for="studentNameInput">نام و نام خانوادگی</label>
+        <input type="text" id="studentNameInput" class="text-input" placeholder="مثلاً: علی رضایی" autocomplete="name">
+      </div>
+      <div class="form-group">
+        <label>انتخاب کلاس</label>
+        <div class="class-grid">
+          <button type="button" class="class-btn" data-cls="۹۰۱">۹۰۱</button>
+          <button type="button" class="class-btn" data-cls="۹۰۲">۹۰۲</button>
+          <button type="button" class="class-btn" data-cls="سایر">سایر</button>
+        </div>
+      </div>
+      <div class="form-error" id="attendanceError"></div>
+      <button type="button" class="btn-primary-lg" id="attendanceSubmit" style="max-width:none;">ثبت حضور و ورود به تمرین</button>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
