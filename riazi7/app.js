@@ -387,7 +387,7 @@
 
   overlay.innerHTML = `
     <div class="checkin-modal" role="dialog" aria-modal="true" aria-labelledby="checkin-title">
-      <div class="checkin-badge">✦ ایستگاه آموزشی فرمانده نور</div>
+      <div class="checkin-badge">✦ ایستگاه آموزشی فرمانده‌ی نور</div>
       <h2 id="checkin-title">ثبت حضور دانش‌آموز</h2>
       <p>نام و نام خانوادگی خودت را یک بار وارد کن تا حضورت در لیست مطالعه دبیر ثبت شود (در بازدیدهای بعدی خودکار ذخیره می‌ماند).</p>
       <form id="checkin-form" novalidate>
@@ -624,7 +624,7 @@
         if (Object.keys(scores).length === 0) {
           scoreMsgEl.textContent = 'پس از حل هر سوال، پاسخ تشریحی را ببینید و نمره خود را در پایین هر کارت انتخاب کنید.';
         } else if (total >= 18) {
-          scoreMsgEl.textContent = '🌟 درخشان! فرمانده نور به این تلاش و پشتکار افتخار می‌کنه.';
+          scoreMsgEl.textContent = '🌟 درخشان! فرمانده‌ی نور به این تلاش و پشتکار افتخار می‌کنه.';
         } else if (total >= 15) {
           scoreMsgEl.textContent = '👏 بسیار خوب! با مرور چند نکته کوچک به نمره ۲۰ می‌رسی.';
         } else if (total >= 12) {
