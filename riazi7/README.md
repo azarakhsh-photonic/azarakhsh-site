@@ -46,3 +46,4 @@ function handleRequest(e) {
 }
 ```
 پس از دریافت لینک Web App از گوگل، آن را داخل فایل `config.js` روبه‌روی `trackerUrl` قرار دهید.
+
